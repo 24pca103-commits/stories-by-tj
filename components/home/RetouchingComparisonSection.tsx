@@ -85,7 +85,7 @@ export default function RetouchingComparisonSection() {
                 fill
                 priority
                 sizes="(max-width: 1200px) 100vw, 1100px"
-                className="object-cover object-top filter saturate-[1.15] contrast-[1.05] brightness-[1.02]"
+                className="object-cover object-top scale-[1.08] filter saturate-[1.15] contrast-[1.05] brightness-[1.02]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </div>
@@ -104,7 +104,7 @@ export default function RetouchingComparisonSection() {
                 fill
                 priority
                 sizes="(max-width: 1200px) 100vw, 1100px"
-                className="object-cover object-top filter saturate-[0.6] contrast-[0.85] brightness-[0.92]"
+                className="object-cover object-top scale-[1.08] filter saturate-[0.6] contrast-[0.85] brightness-[0.92]"
               />
               <div className="absolute inset-0 bg-neutral-900/10 pointer-events-none" />
             </div>
