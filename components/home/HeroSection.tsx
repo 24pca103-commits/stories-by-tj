@@ -59,8 +59,11 @@ export default function HeroSection() {
   const current = HERO_SLIDES[activeSlide];
 
   return (
-    <section className="relative min-h-[100svh] w-full flex items-end justify-center overflow-hidden bg-[#121110]">
-      {/* Background Slides with Luminous, Natural Golden Hour Lighting */}
+    // Mobile: stacked — photo band on top, headline + buttons on a dark band below it.
+    // md+: full-screen photo with the content overlaid at the bottom.
+    <section className="relative w-full flex flex-col overflow-hidden bg-[#121110] md:min-h-[100svh] md:flex-row md:items-end md:justify-center">
+      {/* Photo area: its own band on mobile, full-bleed background from md up */}
+      <div className="relative w-full h-[58svh] min-h-[340px] max-h-[560px] md:absolute md:inset-0 md:h-auto md:min-h-0 md:max-h-none">
       <AnimatePresence mode="wait">
         <motion.div
           key={activeSlide}
@@ -85,8 +88,27 @@ export default function HeroSection() {
         </motion.div>
       </AnimatePresence>
 
+        {/* Mobile: soft fade from the photo into the dark content band */}
+        <div className="md:hidden absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#121110] to-transparent z-10" />
+
+        {/* Slide progress dashes — bottom of the photo on mobile, bottom of the hero on md+ */}
+        <div className="absolute bottom-5 md:bottom-10 left-1/2 -translate-x-1/2 z-20 flex items-center space-x-2.5 pointer-events-auto">
+          {HERO_SLIDES.map((slide, idx) => (
+            <button
+              key={slide.title}
+              type="button"
+              onClick={() => setActiveSlide(idx)}
+              className={`relative h-1.5 after:absolute after:-inset-x-1 after:-inset-y-4 after:content-[""] transition-all duration-500 cursor-pointer rounded-full ${
+                activeSlide === idx ? 'w-8 bg-[#A5282C]' : 'w-3 bg-white/40 hover:bg-white/80'
+              }`}
+              aria-label={`Go to slide ${idx + 1}`}
+            />
+          ))}
+        </div>
+      </div>
+
       {/* Hero Central Content */}
-      <div className="relative z-20 max-w-5xl mx-auto px-6 sm:px-8 text-center flex flex-col items-center justify-end pt-28 pb-20 sm:pb-24 md:pb-28">
+      <div className="relative z-20 w-full max-w-5xl mx-auto px-5 sm:px-8 text-center flex flex-col items-center justify-end pt-6 pb-10 md:w-auto md:pt-28 md:pb-28">
         
         {/* Classic Kicker Line */}
         <motion.div
@@ -107,7 +129,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.35 }}
-          className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[4.5rem] xl:text-[5rem] font-normal text-white tracking-[-0.01em] leading-[1.08] drop-shadow-[0_4px_28px_rgba(0,0,0,0.7)]"
+          className="font-serif text-[1.85rem] min-[400px]:text-4xl sm:text-6xl md:text-7xl lg:text-[4.5rem] xl:text-[5rem] font-normal text-white tracking-[-0.01em] leading-[1.08] drop-shadow-[0_4px_28px_rgba(0,0,0,0.7)]"
         >
           Capturing <span className="font-serif italic font-light text-[#FFFFFF]">Moments</span>,
           <span className="block mt-2 sm:mt-3 font-serif font-normal text-white">
@@ -162,21 +184,6 @@ export default function HeroSection() {
           <span>•</span>
           <span className="text-[#FFD6D8]">{current.genre}</span>
         </div>
-      </div>
-
-      {/* Bottom Center: Slide Progress Dash Indicators */}
-      <div className="absolute bottom-8 sm:bottom-10 left-1/2 -translate-x-1/2 z-20 flex items-center space-x-2.5 pointer-events-auto">
-        {HERO_SLIDES.map((slide, idx) => (
-          <button
-            key={slide.title}
-            type="button"
-            onClick={() => setActiveSlide(idx)}
-            className={`relative h-1.5 after:absolute after:-inset-x-1 after:-inset-y-4 after:content-[""] transition-all duration-500 cursor-pointer rounded-full ${
-              activeSlide === idx ? 'w-8 bg-[#A5282C]' : 'w-3 bg-white/40 hover:bg-white/80'
-            }`}
-            aria-label={`Go to slide ${idx + 1}`}
-          />
-        ))}
       </div>
     </section>
   );
