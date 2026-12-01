@@ -96,9 +96,10 @@ export default function ClientLoginPage() {
 
   // Slideshow
   useEffect(() => {
-    const t = setInterval(() => setSlide((s) => (s + 1) % SHOWCASE.length), 6000);
-    return () => clearInterval(t);
-  }, []);
+    // Restarts on every slide change so a clicked indicator gets a full 6s.
+    const t = setTimeout(() => setSlide((s) => (s + 1) % SHOWCASE.length), 6000);
+    return () => clearTimeout(t);
+  }, [slide]);
 
   // Lockout countdown
   useEffect(() => {

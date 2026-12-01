@@ -46,15 +46,14 @@ const HERO_SLIDES = [
 export default function HeroSection() {
   const [activeSlide, setActiveSlide] = useState(0);
 
+  // Advance after 3.5s; restarts on every slide change so a tapped dot gets a full turn.
   useEffect(() => {
-    const interval = setInterval(() => {
+    const timer = setTimeout(() => {
       setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
     }, 3500);
-    return () => clearInterval(interval);
-  }, []);
+    return () => clearTimeout(timer);
+  }, [activeSlide]);
 
-  const nextSlide = () => setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-  const prevSlide = () => setActiveSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
 
   const current = HERO_SLIDES[activeSlide];
 
@@ -144,7 +143,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.55 }}
           className="mt-4 sm:mt-8 px-1 sm:px-0 text-[13px] sm:text-base md:text-lg text-neutral-100 font-light max-w-2xl mx-auto leading-relaxed tracking-wide drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]"
         >
-          Every photograph tells an enduring story of human connection. We document intimate destination celebrations, sacred vows, and timeless family heirlooms across the world's most romantic landscapes.
+          Every photograph tells an enduring story of human connection. We document intimate destination celebrations, sacred vows, and timeless family heirlooms across the world&apos;s most romantic landscapes.
         </motion.p>
 
         {/* Classic Luxury Action Buttons */}
