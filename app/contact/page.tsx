@@ -37,9 +37,9 @@ export default function ContactPage() {
   )}`;
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Private Consultations
         </span>
@@ -56,8 +56,8 @@ export default function ContactPage() {
           
           {/* Left Column: Contact Dossier & Map */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="p-8 bg-white border border-[#EAE4DC] shadow-md space-y-6">
-              <h3 className="font-serif text-2xl text-[#171717] font-semibold">
+            <div className="p-6 sm:p-8 bg-white border border-[#EAE4DC] shadow-md space-y-6">
+              <h3 className="text-center lg:text-left font-serif text-2xl text-[#171717] font-semibold">
                 Studio Atelier
               </h3>
 
@@ -69,14 +69,14 @@ export default function ContactPage() {
 
                 <div className="flex items-center space-x-3">
                   <Phone className="w-4 h-4 text-[#A5282C] shrink-0" />
-                  <a href={`tel:${STUDIO_INFO.phone}`} className="hover:text-[#A5282C] transition-colors text-[#171717]">
+                  <a href={`tel:${STUDIO_INFO.phone}`} className="inline-block py-2 lg:py-0 hover:text-[#A5282C] transition-colors text-[#171717]">
                     {STUDIO_INFO.phone}
                   </a>
                 </div>
 
                 <div className="flex items-center space-x-3">
                   <Mail className="w-4 h-4 text-[#A5282C] shrink-0" />
-                  <a href={`mailto:${STUDIO_INFO.email}`} className="hover:text-[#A5282C] transition-colors text-[#171717]">
+                  <a href={`mailto:${STUDIO_INFO.email}`} className="inline-block py-2 lg:py-0 hover:text-[#A5282C] transition-colors text-[#171717]">
                     {STUDIO_INFO.email}
                   </a>
                 </div>
@@ -93,7 +93,7 @@ export default function ContactPage() {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 bg-[#171717] text-white hover:bg-[#A5282C] text-xs uppercase tracking-[0.2em] font-semibold transition-colors flex items-center justify-center space-x-2 shadow-sm"
+                  className="w-full px-4 py-3.5 bg-[#171717] text-white hover:bg-[#A5282C] text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.2em] font-semibold transition-colors flex items-center justify-center space-x-2 shadow-sm"
                 >
                   <MessageSquare className="w-4 h-4 text-[#A5282C]" />
                   <span>Direct WhatsApp Line to TJ</span>
@@ -102,8 +102,8 @@ export default function ContactPage() {
             </div>
 
             {/* Aesthetic Studio Cartography */}
-            <div className="relative aspect-[16/10] w-full bg-white border border-[#EAE4DC] overflow-hidden shadow-sm group">
-              <div className="absolute inset-0 bg-[#FAF8F5] flex flex-col items-center justify-center p-6 text-center">
+            <div className="relative w-full sm:aspect-[16/7] lg:aspect-[16/10] bg-white border border-[#EAE4DC] overflow-hidden shadow-sm group">
+              <div className="sm:absolute sm:inset-0 bg-[#FAF8F5] flex flex-col items-center justify-center px-6 py-10 sm:py-6 text-center">
                 <div className="w-12 h-12 rounded-full border border-[#A5282C] bg-white flex items-center justify-center text-[#A5282C] mb-3 shadow-sm animate-pulse">
                   <MapPin className="w-5 h-5" />
                 </div>
@@ -118,14 +118,14 @@ export default function ContactPage() {
                   href="https://www.google.com/maps/place/Stories+by+TJ/@11.0434,76.9214251,741m/data=!3m1!1e3!4m12!1m5!3m4!2zMTHCsDAyJzM2LjIiTiA3NsKwNTUnMjYuNCJF!8m2!3d11.0433889!4d76.924!3m5!1s0x3ba859fd63e1c783:0x260bf3421eb9ff35!8m2!3d11.0431464!4d76.9236625!16s%2Fg%2F11vm122tht"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-3 inline-flex items-center space-x-1.5 px-4 py-1.5 bg-[#171717] hover:bg-[#A5282C] text-white text-[10px] uppercase tracking-widest font-medium transition-colors shadow-sm"
+                  className="mt-3 inline-flex items-center space-x-1.5 px-4 py-2.5 bg-[#171717] hover:bg-[#A5282C] text-white text-[10px] uppercase tracking-widest font-medium transition-colors shadow-sm"
                 >
                   <span>Open in Google Maps</span>
                   <span>↗</span>
                 </a>
               </div>
 
-              <div className="absolute bottom-3 right-3 text-[10px] uppercase tracking-widest text-neutral-400 font-mono">
+              <div className="hidden sm:block absolute bottom-3 right-3 text-[10px] uppercase tracking-widest text-neutral-400 font-mono">
                 11.0431° N, 76.9237° E
               </div>
             </div>
@@ -133,7 +133,7 @@ export default function ContactPage() {
 
           {/* Right Column: Contact Inquiry Form */}
           <div className="lg:col-span-7">
-            <div className="p-8 sm:p-12 bg-white border border-[#EAE4DC] shadow-xl relative">
+            <div className="p-5 sm:p-8 lg:p-12 bg-white border border-[#EAE4DC] shadow-xl relative">
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#A5282C] to-transparent" />
 
               {submitted ? (
@@ -157,7 +157,7 @@ export default function ContactPage() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
-                  <div>
+                  <div className="text-center lg:text-left">
                     <span className="text-[10px] uppercase tracking-[0.25em] text-[#A5282C] font-mono font-medium block">
                       General Inquiry & Consultation
                     </span>
@@ -177,7 +177,7 @@ export default function ContactPage() {
                         required
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="e.g. Eleanor Vance"
+                        placeholder="e.g. Priya & Arjun"
                         className="w-full bg-[#FAF8F5] border border-[#E2DBD1] px-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                       />
                     </div>
@@ -192,7 +192,7 @@ export default function ContactPage() {
                         required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="e.g. eleanor@vance.com"
+                        placeholder="e.g. priya@email.com"
                         className="w-full bg-[#FAF8F5] border border-[#E2DBD1] px-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                       />
                     </div>
@@ -208,7 +208,7 @@ export default function ContactPage() {
                         type="tel"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="+1 (310) 000-0000"
+                        placeholder="+91 98765 43210"
                         className="w-full bg-[#FAF8F5] border border-[#E2DBD1] px-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                       />
                     </div>
@@ -222,7 +222,7 @@ export default function ContactPage() {
                         type="text"
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                        placeholder="e.g. Wedding Date Availability"
+                        placeholder="e.g. Wedding date availability"
                         className="w-full bg-[#FAF8F5] border border-[#E2DBD1] px-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                       />
                     </div>
@@ -246,9 +246,9 @@ export default function ContactPage() {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.25em] font-semibold transition-all active:scale-95 disabled:opacity-50 shadow-md"
+                    className="w-full px-4 py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.25em] font-semibold transition-all active:scale-95 disabled:opacity-50 shadow-md"
                   >
-                    {submitting ? 'Transmitting Message...' : 'Transmit Confidential Note to TJ'}
+                    {submitting ? 'Transmitting Message...' : 'Send Message'}
                   </button>
                 </form>
               )}

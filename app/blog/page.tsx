@@ -11,9 +11,9 @@ export const metadata = {
 
 export default function BlogPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Stories by TJ Chronicles
         </span>
@@ -26,7 +26,7 @@ export default function BlogPage() {
       </div>
 
       {/* Featured Lead Story */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
         {BLOG_POSTS.slice(0, 1).map((post) => (
           <Link
             key={post.id}
@@ -49,7 +49,7 @@ export default function BlogPage() {
               </div>
 
               <div className="lg:col-span-5 space-y-4">
-                <div className="flex items-center space-x-3 text-xs text-[#A5282C] uppercase tracking-wider font-medium font-mono">
+                <div className="flex items-center justify-center lg:justify-start space-x-3 text-xs text-[#A5282C] uppercase tracking-wider font-medium font-mono">
                   <span>{post.category}</span>
                   <span>•</span>
                   <span className="flex items-center space-x-1 text-[#5A5652]">
@@ -58,7 +58,7 @@ export default function BlogPage() {
                   </span>
                 </div>
 
-                <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#171717] font-normal group-hover:text-[#A5282C] transition-colors leading-tight">
+                <h2 className="text-center lg:text-left font-serif text-2xl sm:text-3xl md:text-4xl text-[#171717] font-normal group-hover:text-[#A5282C] transition-colors leading-tight">
                   {post.title}
                 </h2>
 

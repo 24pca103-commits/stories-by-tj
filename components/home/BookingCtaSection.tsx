@@ -11,7 +11,7 @@ export default function BookingCtaSection() {
   )}`;
 
   return (
-    <section className="relative py-28 md:py-36 bg-[#171717] overflow-hidden">
+    <section className="relative py-16 md:py-24 bg-[#171717] overflow-hidden">
       {/* Background Indian Cinematic Wedding Video with Film Vignette */}
       <div className="absolute inset-0 z-0">
         <video

@@ -271,8 +271,8 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Private Encrypted Cloud Gallery with Unlimited 4K Downloads',
       '48-Hour Signature Sneak Peek Preview (50 Curation Frames)'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/instagram/tj_insta_1.jpg',
+    heroImage: '/images/instagram/tj_insta_1.jpg',
     startingPrice: '$4,500',
     features: ['Custom Lighting Grid', 'Artisan Retouching', 'Film + Digital Dual Capture', 'Worldwide Travel Ready']
   },
@@ -289,8 +289,9 @@ export const SERVICES_DATA: ServiceItem[] = [
       '200+ Master Color-Graded Stills in Fine Art Profile',
       'Deluxe Archival Linen Keepsake Box with 25 Fine-Art Matted Prints'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/instagram/tj_insta_3.jpg',
+    heroImage: '/images/instagram/tj_insta_4.jpg',
+    heroPosition: 'center 0%',
     startingPrice: '$2,800',
     features: ['Location Scouting & Permits', 'Professional Makeup/Styling Partner', 'Sunset & Blue Hour Sessions']
   },
@@ -307,8 +308,8 @@ export const SERVICES_DATA: ServiceItem[] = [
       '40 Exhibition-Grade High Resolution Digital Files',
       'One 24x36 Museum Giclée Canvas Print with Archival Certificate'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/instagram/tj_insta_12.jpg',
+    heroImage: '/images/instagram/tj_insta_14.jpg',
     startingPrice: '$1,600',
     features: ['Medium Format 100MP Sensor', 'Custom Broncolor Studio Strobes', 'Print Consultation']
   },
@@ -325,8 +326,8 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Complete Color-Matched Deliverables in CMYK & RGB Color Profiles',
       'Behind-The-Scenes 4K Video Vignettes for Social Launch'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/instagram/tj_insta_5.jpg',
+    heroImage: '/images/instagram/tj_insta_6.jpg',
     startingPrice: '$5,200',
     features: ['Tethered Capture Station', 'Full Crew Coordination', 'Commercial Image Rights']
   },
@@ -343,8 +344,8 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Full Archival Gallery with Instant QR Code Guest Access',
       'Curated Executive Summary Presentation Book'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/instagram/tj_insta_7_cropped.jpg',
+    heroImage: '/images/instagram/tj_insta_13.jpg',
     startingPrice: '$3,200',
     features: ['Low-Light Specialists', 'Press Deliverables', 'Discreet Etiquette Protocol']
   },
@@ -361,8 +362,9 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Unrestricted Global Commercial Copyright Transfer',
       'Multiple Crop Ratios for Omni-Channel E-Commerce & Billboard'
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: '/images/gold_jhumka.jpg',
+    heroImage: '/images/temple-jewelry-authentic.jpg',
+    heroPosition: 'center 40%',
     startingPrice: '$2,500',
     features: ['Macro Specialist Optics', 'Focus Stacking Technique', 'Worldwide Perpetual Rights']
   }
@@ -507,7 +509,7 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
       '/images/instagram/tj_insta_10.jpg',
     ],
     synopsis: 'Adorned in bespoke pure Kanjeevaram silk drapes and white traditional veshti, Siddharth & Ananya exchanged sacred vows under floral garlands in Coimbatore, surrounded by warm familial blessings and golden hour radiance.',
-    ceremonyDetails: ' 전통 Kongu Wedding • 35mm Master Film Grade • Candid Family Emotions • 600 Guests',
+    ceremonyDetails: 'Traditional Kongu Wedding • 35mm Master Film Grade • Candid Family Emotions • 600 Guests',
     quote: 'Stories by TJ captured our wedding not just as photos, but as pure poetry. Every laugh, prayer, and tear of happiness was documented with unforgettable warmth.',
     vibe: 'Pure South Indian Heritage, Kanjeevaram Silks, Candid Emotions'
   },

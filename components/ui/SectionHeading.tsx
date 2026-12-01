@@ -14,7 +14,7 @@ export default function SectionHeading({
   center = true,
 }: SectionHeadingProps) {
   return (
-    <div className={`space-y-3 mb-12 md:mb-16 ${center ? 'text-center mx-auto max-w-3xl' : 'text-left max-w-2xl'}`}>
+    <div className={`space-y-3 mb-8 md:mb-10 ${center ? 'text-center mx-auto max-w-3xl' : 'text-left max-w-2xl'}`}>
       {kicker && (
         <div className={`inline-flex items-center space-x-2 ${center ? 'justify-center' : 'justify-start'}`}>
           <span className="h-[1px] w-6 bg-[#A5282C]" />

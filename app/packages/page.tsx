@@ -11,9 +11,9 @@ export const metadata = {
 
 export default function PackagesPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Stories by TJ Investment
         </span>
@@ -45,7 +45,7 @@ export default function PackagesPage() {
               )}
 
               <div>
-                <div className="border-b border-[#EAE4DC] pb-6 mb-6">
+                <div className="border-b border-[#EAE4DC] pb-6 mb-6 text-center lg:text-left">
                   {!pkg.isPopular && pkg.badge && (
                     <span className="text-[10px] uppercase tracking-[0.2em] text-[#7E1E22] font-mono block mb-1">
                       {pkg.badge}
@@ -58,7 +58,7 @@ export default function PackagesPage() {
                     {pkg.tagline}
                   </p>
 
-                  <div className="mt-6 flex items-baseline space-x-3">
+                  <div className="mt-6 flex items-baseline justify-center lg:justify-start space-x-3">
                     <span className="font-serif text-4xl text-[#171717] font-semibold">
                       {pkg.price}
                     </span>
@@ -119,7 +119,7 @@ export default function PackagesPage() {
         </div>
 
         {/* Deliverables Matrix */}
-        <div className="mt-24 bg-white border border-[#EAE4DC] p-8 sm:p-12 overflow-x-auto shadow-sm">
+        <div className="mt-14 md:mt-16 bg-white border border-[#EAE4DC] p-8 sm:p-12 overflow-x-auto shadow-sm">
           <div className="text-center mb-8">
             <h3 className="font-serif text-2xl sm:text-3xl text-[#171717]">
               Detailed Deliverables Matrix
@@ -189,7 +189,7 @@ export default function PackagesPage() {
         </div>
 
         {/* FAQs */}
-        <div className="mt-20 max-w-4xl mx-auto space-y-6">
+        <div className="mt-12 md:mt-14 max-w-4xl mx-auto space-y-6">
           <SectionHeading
             kicker="Clarity & Protocol"
             title="Investment Questions"

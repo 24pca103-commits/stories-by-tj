@@ -11,9 +11,9 @@ export const metadata = {
 
 export default function WeddingStoriesPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Stories by TJ • Love in Focus
         </span>
@@ -26,28 +26,28 @@ export default function WeddingStoriesPage() {
       </div>
 
       {/* Stories Editorial Grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 md:space-y-14">
         {WEDDING_STORIES_DATA.map((story) => (
           <article
             key={story.id}
             id={story.slug}
-            className="p-8 sm:p-12 md:p-16 bg-white border border-[#EAE4DC] shadow-md hover:shadow-xl transition-shadow space-y-10"
+            className="p-5 sm:p-10 md:p-14 bg-white border border-[#EAE4DC] shadow-md hover:shadow-xl transition-shadow space-y-7 sm:space-y-10"
           >
             {/* Story Header */}
-            <div className="space-y-4 max-w-3xl">
-              <div className="flex flex-wrap items-center gap-4 text-xs text-[#A5282C] uppercase tracking-widest font-medium font-mono">
+            <div className="space-y-4 max-w-3xl mx-auto lg:mx-0 text-center lg:text-left">
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-2 text-[11px] sm:text-xs text-[#A5282C] uppercase tracking-widest font-medium font-mono">
                 <span className="flex items-center space-x-1.5">
                   <MapPin className="w-3.5 h-3.5" />
                   <span>{story.location}</span>
                 </span>
-                <span>•</span>
+                <span className="hidden sm:inline">•</span>
                 <span className="flex items-center space-x-1.5 text-[#5A5652]">
                   <Calendar className="w-3.5 h-3.5" />
                   <span>{story.date}</span>
                 </span>
               </div>
 
-              <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
+              <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
                 {story.couple}: {story.title}
               </h2>
 
@@ -57,7 +57,7 @@ export default function WeddingStoriesPage() {
             </div>
 
             {/* Hero Cover Image */}
-            <div className="relative aspect-[16/9] w-full border border-[#EAE4DC] overflow-hidden shadow-lg">
+            <div className="relative aspect-[4/3] sm:aspect-[16/9] w-full border border-[#EAE4DC] overflow-hidden shadow-lg">
               <Image
                 src={story.coverImage}
                 alt={story.title}
@@ -68,12 +68,15 @@ export default function WeddingStoriesPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
               
-              <div className="absolute bottom-6 left-6 right-6 p-4 bg-white/95 backdrop-blur-md border border-[#EAE4DC] max-w-xl shadow-md text-[#171717]">
+              <div className="hidden sm:block absolute bottom-6 left-6 right-6 p-4 bg-white/95 backdrop-blur-md border border-[#EAE4DC] max-w-xl shadow-md text-[#171717]">
                 <p className="text-xs font-light text-[#3A3836]">
                   <strong className="text-[#171717] font-semibold">Ceremony Details:</strong> {story.ceremonyDetails}
                 </p>
               </div>
             </div>
+            <p className="sm:hidden -mt-3 p-4 bg-[#FAF8F5] border border-[#EAE4DC] text-xs font-light text-[#3A3836] leading-relaxed">
+              <strong className="text-[#171717] font-semibold">Ceremony Details:</strong> {story.ceremonyDetails}
+            </p>
 
             {/* Story Synopsis & Quote */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-4">
@@ -96,10 +99,10 @@ export default function WeddingStoriesPage() {
 
             {/* Story Photo Mosaic */}
             <div className="space-y-3">
-              <p className="text-[11px] uppercase tracking-widest text-[#5A5652] font-medium font-mono">
+              <p className="text-center sm:text-left text-[11px] uppercase tracking-widest text-[#5A5652] font-medium font-mono">
                 Photo Journal Highlights:
               </p>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
                 {story.gallery.map((img, idx) => (
                   <div
                     key={idx}
@@ -118,13 +121,13 @@ export default function WeddingStoriesPage() {
             </div>
 
             {/* Bottom Inquire Call */}
-            <div className="pt-6 border-t border-[#EAE4DC] flex items-center justify-between">
+            <div className="pt-6 border-t border-[#EAE4DC] flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
               <span className="text-xs text-[#5A5652] font-light">
                 Inspired by {story.couple}'s celebration?
               </span>
               <Link
                 href={`/booking?notes=Inspired by ${encodeURIComponent(story.couple)}`}
-                className="inline-flex items-center space-x-2 text-xs uppercase tracking-[0.2em] font-semibold text-[#A5282C] hover:text-[#171717]"
+                className="inline-flex items-center space-x-2 py-2 text-xs uppercase tracking-[0.2em] font-semibold text-[#A5282C] hover:text-[#171717]"
               >
                 <span>Plan Your Story with TJ</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />

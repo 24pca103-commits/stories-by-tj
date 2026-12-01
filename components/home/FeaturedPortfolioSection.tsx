@@ -36,7 +36,7 @@ export default function FeaturedPortfolioSection() {
   const currentLookbookItem = filteredItems[lookbookIndex % filteredItems.length] || filteredItems[0];
 
   return (
-    <section className="py-24 md:py-32 bg-[#FAF8F5] relative border-b border-[#EAE4DC] overflow-hidden">
+    <section className="py-14 md:py-20 bg-[#FAF8F5] relative border-b border-[#EAE4DC] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           kicker="Visual Archives"
@@ -180,7 +180,7 @@ export default function FeaturedPortfolioSection() {
         </div>
 
         {/* View All Portfolio CTA Button */}
-        <div className="mt-14 text-center">
+        <div className="mt-10 text-center">
           <Link
             href="/portfolio"
             className="inline-flex items-center space-x-2 px-10 py-4 border border-[#171717] bg-[#171717] text-white text-xs uppercase tracking-[0.24em] font-medium hover:bg-[#A5282C] hover:border-[#A5282C] transition-all duration-300 shadow-xl group"

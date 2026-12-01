@@ -8,7 +8,7 @@ import { STUDIO_INFO } from '@/data/studioData';
 
 export default function AboutSection() {
   return (
-    <section className="py-24 md:py-32 bg-[#FAF8F5] relative overflow-hidden border-b border-[#EAE4DC]">
+    <section className="py-14 md:py-20 bg-[#FAF8F5] relative overflow-hidden border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
@@ -57,14 +57,14 @@ export default function AboutSection() {
 
           {/* Right Column: Studio Introduction */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center space-x-2">
+            <div className="flex items-center justify-center lg:justify-start space-x-2">
               <span className="w-6 h-[1px] bg-[#A5282C]" />
               <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
                 Meet Stories by TJ
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
+            <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
               Crafting Soulful Wedding & Fine-Art Heirlooms.
             </h2>
 

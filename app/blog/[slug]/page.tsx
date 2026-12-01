@@ -34,7 +34,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const relatedPosts = BLOG_POSTS.filter((p) => p.id !== post.id);
 
   return (
-    <div className="bg-[#101010] min-h-screen pt-28 pb-24 text-white">
+    <div className="bg-[#101010] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-white">
       {/* Top Breadcrumb & Return */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8">
         <Link
@@ -141,7 +141,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </div>
 
         {/* More Articles */}
-        <div className="pt-16 space-y-6">
+        <div className="pt-10 space-y-6">
           <h3 className="font-serif text-2xl text-white text-center">
             Continue Reading in the Journal
           </h3>

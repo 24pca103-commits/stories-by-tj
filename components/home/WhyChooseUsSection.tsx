@@ -22,7 +22,7 @@ export default function WhyChooseUsSection() {
   };
 
   return (
-    <section className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#EAE4DC]">
+    <section className="py-14 md:py-20 bg-[#FFFFFF] relative border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           kicker="The TJ Standard"
@@ -35,7 +35,7 @@ export default function WhyChooseUsSection() {
           {WHY_CHOOSE_US.map((feature, index) => (
             <div
               key={feature.title}
-              className="relative p-8 bg-[#FAF8F5] border border-[#EAE4DC] transition-all duration-500 hover:border-[#A5282C] hover:shadow-xl hover:bg-white group flex flex-col justify-between"
+              className="relative p-6 sm:p-8 bg-[#FAF8F5] border border-[#EAE4DC] transition-all duration-500 hover:border-[#A5282C] hover:shadow-xl hover:bg-white group flex flex-col justify-between"
             >
               {/* Subtle Corner Number */}
               <span className="absolute top-4 right-6 font-serif text-3xl font-light text-[#D5CEBF] group-hover:text-[#A5282C]/30 transition-colors">

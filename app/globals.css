@@ -13,11 +13,39 @@
   box-sizing: border-box;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   background-color: #FAF8F6;
   color: #171717;
   font-family: var(--font-inter), sans-serif;
   overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+/* Mobile: iOS Safari zooms the page when a field under 16px is focused */
+@media (max-width: 767px) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Headings never overflow narrow screens with long words */
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 ::selection {
@@ -59,4 +87,11 @@ body {
 
 .soft-card-shadow {
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+}
+
+/* Login page: on short desktop screens drop the intro line so the card fits without scrolling */
+@media (min-width: 1024px) and (max-height: 760px) {
+  .login-short-hide {
+    display: none;
+  }
 }

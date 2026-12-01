@@ -30,6 +30,8 @@ export interface ServiceItem {
   deliverables: string[];
   imageUrl: string;
   heroImage: string;
+  /** CSS object-position for the hero crop (defaults to centered near the top) */
+  heroPosition?: string;
   startingPrice: string;
   features: string[];
 }

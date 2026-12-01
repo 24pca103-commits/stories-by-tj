@@ -8,7 +8,7 @@ import { PACKAGES_DATA } from '@/data/studioData';
 
 export default function PackagesSection() {
   return (
-    <section className="py-24 md:py-32 bg-[#FAF8F5] relative border-b border-[#EAE4DC]">
+    <section className="py-14 md:py-20 bg-[#FAF8F5] relative border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           kicker="Invest in Eternity"
@@ -111,7 +111,7 @@ export default function PackagesSection() {
           ))}
         </div>
 
-        <div className="mt-14 text-center">
+        <div className="mt-10 text-center">
           <Link
             href="/packages"
             className="text-xs uppercase tracking-[0.2em] text-[#A5282C] hover:text-[#171717] hover:underline font-semibold"

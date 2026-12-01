@@ -4,6 +4,7 @@ import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import WhatsAppButton from '@/components/ui/WhatsAppButton';
+import SiteChrome from '@/components/layout/SiteChrome';
 import { STUDIO_INFO } from '@/data/studioData';
 
 const playfair = Playfair_Display({
@@ -67,10 +68,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable} scroll-smooth`}>
       <body className="bg-[#FAF8F5] text-[#171717] min-h-screen flex flex-col font-sans selection:bg-[#A5282C] selection:text-white">
-        <Navbar />
+        <SiteChrome><Navbar /></SiteChrome>
         <main className="flex-grow pt-0">{children}</main>
-        <Footer />
-        <WhatsAppButton />
+        <SiteChrome>
+          <Footer />
+          <WhatsAppButton />
+        </SiteChrome>
       </body>
     </html>
   );

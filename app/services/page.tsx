@@ -12,9 +12,9 @@ export const metadata = {
 
 export default function ServicesPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Stories by TJ Services
         </span>
@@ -27,14 +27,14 @@ export default function ServicesPage() {
       </div>
 
       {/* Services List with Alternating Editorial Layouts */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 md:space-y-10">
         {SERVICES_DATA.map((service, index) => {
           const isEven = index % 2 === 0;
           return (
             <div
               key={service.id}
               id={service.id}
-              className="scroll-mt-32 p-8 sm:p-12 bg-white border border-[#EAE4DC] hover:border-[#A5282C] transition-all duration-500 shadow-sm hover:shadow-xl"
+              className="scroll-mt-32 p-5 sm:p-10 lg:p-12 bg-white border border-[#EAE4DC] hover:border-[#A5282C] transition-all duration-500 shadow-sm hover:shadow-xl"
             >
               <div className={`grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center`}>
                 
@@ -47,6 +47,7 @@ export default function ServicesPage() {
                     alt={service.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
+                    style={{ objectPosition: service.heroPosition ?? 'center 25%' }}
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
@@ -64,18 +65,18 @@ export default function ServicesPage() {
 
                 {/* Service Details */}
                 <div className={`lg:col-span-6 space-y-5 ${!isEven ? 'lg:order-1' : ''}`}>
-                  <div className="inline-flex items-center space-x-2">
+                  <div className="flex items-center justify-center lg:justify-start space-x-2">
                     <span className="w-5 h-[1px] bg-[#A5282C]" />
                     <span className="text-[10px] uppercase tracking-[0.25em] text-[#7E1E22] font-mono font-medium">
                       {service.category} Discipline
                     </span>
                   </div>
 
-                  <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#171717] font-normal leading-tight">
+                  <h2 className="text-center lg:text-left font-serif text-2xl sm:text-3xl md:text-4xl text-[#171717] font-normal leading-tight">
                     {service.title}
                   </h2>
 
-                  <p className="text-xs sm:text-sm text-[#A5282C] font-serif italic">
+                  <p className="text-center lg:text-left text-xs sm:text-sm text-[#A5282C] font-serif italic">
                     "{service.tagline}"
                   </p>
 
@@ -99,10 +100,10 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Action Link */}
-                  <div className="pt-4 flex items-center space-x-4">
+                  <div className="pt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
                     <Link
                       href={`/booking?category=${service.category}`}
-                      className="px-6 py-3 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-semibold transition-all inline-flex items-center space-x-2 shadow-md"
+                      className="px-5 sm:px-6 py-3 bg-[#171717] hover:bg-[#A5282C] text-white text-[11px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] font-semibold transition-all inline-flex items-center space-x-2 shadow-md"
                     >
                       <span>Inquire Regarding {service.category}</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
@@ -110,7 +111,7 @@ export default function ServicesPage() {
 
                     <Link
                       href={`/portfolio?category=${service.category}`}
-                      className="text-xs uppercase tracking-widest text-[#5A5652] hover:text-[#171717] transition-colors"
+                      className="py-2 text-xs uppercase tracking-widest text-[#5A5652] hover:text-[#171717] transition-colors"
                     >
                       View Samples →
                     </Link>
@@ -124,7 +125,7 @@ export default function ServicesPage() {
       </div>
 
       {/* Bespoke Production Callout */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-24">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-14 md:mt-16">
         <div className="p-8 sm:p-12 bg-white border border-[#A5282C]/40 shadow-xl text-center space-y-4">
           <Sparkles className="w-8 h-8 text-[#A5282C] mx-auto" />
           <h3 className="font-serif text-2xl sm:text-3xl text-[#171717]">
@@ -136,7 +137,7 @@ export default function ServicesPage() {
           <div className="pt-4">
             <Link
               href="/contact"
-              className="inline-flex items-center space-x-2 px-8 py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-medium transition-colors shadow-md"
+              className="inline-flex items-center space-x-2 px-6 sm:px-8 py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-medium transition-colors shadow-md"
             >
               <span>Schedule Direct Discussion with TJ</span>
               <ArrowUpRight className="w-3.5 h-3.5" />

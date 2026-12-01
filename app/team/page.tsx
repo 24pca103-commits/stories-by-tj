@@ -13,9 +13,9 @@ export const metadata = {
 
 export default function TeamPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           The Storytellers Behind the Lens
         </span>
@@ -33,15 +33,15 @@ export default function TeamPage() {
           {TEAM_MEMBERS.map((member) => (
             <div
               key={member.id}
-              className="p-8 bg-white border border-[#EAE4DC] shadow-sm hover:shadow-xl flex flex-col md:flex-row gap-8 items-start group hover:border-[#A5282C] transition-all duration-300"
+              className="p-5 sm:p-8 bg-white border border-[#EAE4DC] shadow-sm hover:shadow-xl flex flex-col xl:flex-row gap-6 sm:gap-8 items-start group hover:border-[#A5282C] transition-all duration-300"
             >
               {/* Member Portrait */}
-              <div className="relative aspect-[4/5] w-full md:w-56 shrink-0 border border-[#EAE4DC] overflow-hidden bg-neutral-100">
+              <div className="relative aspect-[4/5] w-full sm:max-w-xs md:max-w-none xl:w-56 shrink-0 mx-auto xl:mx-0 border border-[#EAE4DC] overflow-hidden bg-neutral-100">
                 <Image
                   src={member.imageUrl}
                   alt={member.name}
                   fill
-                  sizes="(max-width: 768px) 100vw, 250px"
+                  sizes="(max-width: 1280px) 50vw, 250px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
@@ -55,7 +55,7 @@ export default function TeamPage() {
               </div>
 
               {/* Bio & Details */}
-              <div className="space-y-3 flex-grow">
+              <div className="space-y-3 flex-grow min-w-0 w-full text-center xl:text-left">
                 <span className="text-[10px] uppercase tracking-[0.2em] text-[#7E1E22] font-mono font-medium block">
                   {member.experience}
                 </span>
@@ -77,7 +77,7 @@ export default function TeamPage() {
                   <p className="text-[10px] uppercase tracking-widest text-[#7E1E22] font-mono font-medium mb-1.5">
                     Disciplines & Specialties:
                   </p>
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex flex-wrap justify-center xl:justify-start gap-1.5">
                     {member.specialty.map((sp) => (
                       <span
                         key={sp}
@@ -90,7 +90,7 @@ export default function TeamPage() {
                 </div>
 
                 {/* Favorite Gear */}
-                <div className="pt-2 text-xs text-[#5A5652] flex items-center space-x-2">
+                <div className="pt-2 text-xs text-[#5A5652] flex items-center justify-center xl:justify-start space-x-2">
                   <Camera className="w-3.5 h-3.5 text-[#A5282C] shrink-0" />
                   <span className="text-[11px] font-mono text-[#171717]">
                     {member.favoriteGear}
@@ -102,7 +102,7 @@ export default function TeamPage() {
         </div>
 
         {/* Master Gear Bag Breakdown */}
-        <div className="mt-24 p-8 sm:p-12 bg-white border border-[#A5282C]/40 shadow-sm">
+        <div className="mt-14 md:mt-16 p-8 sm:p-12 bg-white border border-[#A5282C]/40 shadow-sm">
           <div className="max-w-3xl mx-auto text-center space-y-4">
             <span className="text-[10px] uppercase tracking-[0.3em] font-medium text-[#A5282C] font-mono">
               Stories by TJ Arsenal

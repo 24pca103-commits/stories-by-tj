@@ -34,7 +34,7 @@ export default function TestimonialsSection() {
 
   return (
     <section 
-      className="py-24 md:py-32 bg-[#FFFFFF] relative overflow-hidden border-b border-[#EAE4DC]"
+      className="py-14 md:py-20 bg-[#FFFFFF] relative overflow-hidden border-b border-[#EAE4DC]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -113,12 +113,12 @@ export default function TestimonialsSection() {
             {/* Pagination Dots & Navigation Controls */}
             <div className="flex items-center space-x-4 self-end sm:self-center">
               {/* Dot Indicators */}
-              <div className="flex items-center space-x-1.5">
+              <div className="flex items-center space-x-3">
                 {TESTIMONIALS_DATA.map((_, dotIdx) => (
                   <button
                     key={dotIdx}
                     onClick={() => setCurrentIndex(dotIdx)}
-                    className={`h-1.5 transition-all duration-300 ${
+                    className={`relative h-1.5 after:absolute after:-inset-x-1 after:-inset-y-4 after:content-[""] transition-all duration-300 ${
                       currentIndex === dotIdx ? 'w-6 bg-[#A5282C]' : 'w-2 bg-neutral-300 hover:bg-neutral-500'
                     }`}
                     aria-label={`Go to testimonial ${dotIdx + 1}`}

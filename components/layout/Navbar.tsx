@@ -56,7 +56,7 @@ export default function Navbar() {
             : 'bg-[#FFFFFF] py-4 border-b border-[#EAE4DC]'
         }`}
       >
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             {/* Brand Logo: STORIES by TJ Official Image Logo (Clean Transparent PNG, No Box) */}
             <Link
@@ -64,7 +64,7 @@ export default function Navbar() {
               className="group flex items-center focus:outline-none focus:ring-0 border-0 outline-none shrink-0"
               aria-label="Stories by TJ - Photography & Videography Studio"
             >
-              <div className="relative h-10 sm:h-11 w-[185px] sm:w-[215px] transition-transform duration-300 group-hover:scale-[1.02]">
+              <div className="relative h-9 min-[360px]:h-10 sm:h-11 w-[150px] min-[360px]:w-[185px] sm:w-[215px] transition-transform duration-300 group-hover:scale-[1.02]">
                 <Image
                   src={isScrolled || !isHome ? "/images/logo-transparent.png" : "/images/logo-white.png"}
                   alt="Stories by TJ - Photography & Videography Studio"
@@ -129,7 +129,7 @@ export default function Navbar() {
             <div className="flex items-center space-x-2 xl:hidden">
               <Link
                 href="/booking"
-                className="px-3.5 py-1.5 bg-[#A5282C] text-white text-[10px] uppercase tracking-wider font-semibold shadow-sm"
+                className="px-4 py-2.5 bg-[#A5282C] text-white text-[10px] uppercase tracking-wider font-semibold shadow-sm"
               >
                 Book
               </Link>

@@ -16,11 +16,20 @@ import {
   ShieldCheck, 
   MessageSquare 
 } from 'lucide-react';
-import { STUDIO_INFO, CATEGORIES_DATA, PACKAGES_DATA } from '@/data/studioData';
+import { STUDIO_INFO, CATEGORIES_DATA } from '@/data/studioData';
 import { BookingFormData, PhotographyCategory } from '@/types';
+
+// Today's date as YYYY-MM-DD in the visitor's local timezone (toISOString() is UTC and
+// would be "yesterday" for early-morning visitors in India).
+function getLocalToday() {
+  const d = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
 
 function BookingFormContent() {
   const searchParams = useSearchParams();
+  const [today] = useState(getLocalToday);
   const initialCategory = (searchParams.get('category') as PhotographyCategory) || '';
   const initialPackage = searchParams.get('package') || '';
   const initialNotes = searchParams.get('notes') || '';
@@ -65,6 +74,9 @@ function BookingFormContent() {
 
     if (!formData.eventDate) {
       errs.eventDate = 'Please select your intended event date.';
+    } else if (formData.eventDate < today) {
+      // Guards typed-in dates too — the picker's min attribute alone can be bypassed
+      errs.eventDate = 'Please choose today or a future date.';
     }
 
     if (!formData.eventLocation.trim()) {
@@ -118,8 +130,7 @@ Ref ID: ${submittedBookingId}
 Name: ${formData.fullName}
 Category: ${formData.category}
 Date: ${formData.eventDate}
-Location: ${formData.eventLocation}
-Package: ${formData.packageSelection || 'Bespoke Inquire'}
+Location: ${formData.eventLocation}${formData.packageSelection ? `\nPackage: ${formData.packageSelection}` : ''}
 Notes: ${formData.additionalRequirements || 'None'}`;
     return `https://wa.me/${STUDIO_INFO.whatsapp}?text=${encodeURIComponent(msg)}`;
   };
@@ -128,7 +139,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       {/* Submission Success Confirmation */}
       {submittedBookingId ? (
-        <div className="p-8 sm:p-12 md:p-16 bg-white border border-[#A5282C] shadow-2xl text-center space-y-6 animate-in fade-in duration-500">
+        <div className="p-6 sm:p-12 md:p-16 bg-white border border-[#A5282C] shadow-2xl text-center space-y-6 animate-in fade-in duration-500">
           <div className="w-16 h-16 rounded-full bg-[#FAF8F5] border-2 border-[#A5282C] flex items-center justify-center mx-auto text-[#A5282C]">
             <CheckCircle2 className="w-8 h-8" />
           </div>
@@ -150,7 +161,9 @@ Notes: ${formData.additionalRequirements || 'None'}`;
             <p><span className="text-[#7E1E22] font-medium">Service:</span> {formData.category}</p>
             <p><span className="text-[#7E1E22] font-medium">Date:</span> {formData.eventDate}</p>
             <p><span className="text-[#7E1E22] font-medium">Destination:</span> {formData.eventLocation}</p>
-            <p><span className="text-[#7E1E22] font-medium">Preferred Package:</span> {formData.packageSelection || 'Bespoke Consultation'}</p>
+            {formData.packageSelection && (
+              <p><span className="text-[#7E1E22] font-medium">Package:</span> {formData.packageSelection}</p>
+            )}
             <p><span className="text-[#7E1E22] font-medium">Contact:</span> {formData.email} • {formData.whatsappNumber}</p>
           </div>
 
@@ -190,7 +203,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
         </div>
       ) : (
         /* The Booking Form */
-        <div className="bg-white border border-[#EAE4DC] p-8 sm:p-12 md:p-16 shadow-xl relative">
+        <div className="bg-white border border-[#EAE4DC] p-5 sm:p-10 md:p-14 shadow-xl relative">
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#A5282C] to-transparent" />
 
           <div className="mb-10 text-center space-y-2">
@@ -231,7 +244,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                       type="text"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                      placeholder="e.g. Eleanor & Harrison Vance"
+                      placeholder="e.g. Priya & Arjun"
                       className={`w-full bg-[#FAF8F5] border pl-10 pr-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none transition-colors ${
                         errors.fullName ? 'border-red-500' : 'border-[#E2DBD1] focus:border-[#A5282C]'
                       }`}
@@ -257,7 +270,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                       type="email"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="e.g. eleanor@vance-estate.com"
+                      placeholder="e.g. priya@email.com"
                       className={`w-full bg-[#FAF8F5] border pl-10 pr-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none transition-colors ${
                         errors.email ? 'border-red-500' : 'border-[#E2DBD1] focus:border-[#A5282C]'
                       }`}
@@ -283,7 +296,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                       type="tel"
                       value={formData.whatsappNumber}
                       onChange={(e) => setFormData({ ...formData, whatsappNumber: e.target.value })}
-                      placeholder="e.g. +1 (310) 555-0199 or +44 7911 123456"
+                      placeholder="e.g. +91 98765 43210"
                       className={`w-full bg-[#FAF8F5] border pl-10 pr-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none transition-colors ${
                         errors.whatsappNumber ? 'border-red-500' : 'border-[#E2DBD1] focus:border-[#A5282C]'
                       }`}
@@ -336,6 +349,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                     <input
                       id="eventDate"
                       type="date"
+                      min={today}
                       value={formData.eventDate}
                       onChange={(e) => setFormData({ ...formData, eventDate: e.target.value })}
                       className="w-full bg-[#FAF8F5] border border-[#E2DBD1] pl-10 pr-4 py-3 text-xs text-[#171717] focus:outline-none focus:border-[#A5282C] transition-colors"
@@ -358,35 +372,14 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                       type="text"
                       value={formData.eventLocation}
                       onChange={(e) => setFormData({ ...formData, eventLocation: e.target.value })}
-                      placeholder="e.g. Villa Balbiano, Lake Como, Italy or The Beverly Hills Hotel, CA"
+                      placeholder="e.g. Codissia Hall, Coimbatore"
                       className="w-full bg-[#FAF8F5] border border-[#E2DBD1] pl-10 pr-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                     />
                   </div>
                 </div>
 
-                {/* Package Tier Selection */}
-                <div className="space-y-1.5">
-                  <label htmlFor="packageSelection" className="text-xs text-[#3A3836] font-medium">
-                    Preferred Package Tier
-                  </label>
-                  <select
-                    id="packageSelection"
-                    value={formData.packageSelection}
-                    onChange={(e) => setFormData({ ...formData, packageSelection: e.target.value })}
-                    className="w-full bg-[#FAF8F5] border border-[#E2DBD1] text-xs text-[#171717] px-4 py-3 focus:outline-none focus:border-[#A5282C] transition-colors"
-                  >
-                    <option value="">Select Package (or undecided)</option>
-                    {PACKAGES_DATA.map((p) => (
-                      <option key={p.id} value={p.id}>
-                        {p.name} ({p.price})
-                      </option>
-                    ))}
-                    <option value="bespoke">VIP Bespoke Multi-Day Production</option>
-                  </select>
-                </div>
-
                 {/* Estimated Guests */}
-                <div className="space-y-1.5">
+                <div className="space-y-1.5 sm:col-span-2">
                   <label htmlFor="guests" className="text-xs text-[#3A3836] font-medium">
                     Estimated Guest Count / Crew Size
                   </label>
@@ -395,7 +388,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                     type="text"
                     value={formData.estimatedGuests}
                     onChange={(e) => setFormData({ ...formData, estimatedGuests: e.target.value })}
-                    placeholder="e.g. 150 guests or Intimate Elopement"
+                    placeholder="e.g. 300 guests"
                     className="w-full bg-[#FAF8F5] border border-[#E2DBD1] px-4 py-3 text-xs text-[#171717] placeholder:text-neutral-400 focus:outline-none focus:border-[#A5282C] transition-colors"
                   />
                 </div>
@@ -428,13 +421,13 @@ Notes: ${formData.additionalRequirements || 'None'}`;
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-4 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.25em] font-semibold transition-all duration-300 shadow-lg active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
+                className="w-full px-4 py-4 bg-[#171717] hover:bg-[#A5282C] text-white text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.25em] font-semibold transition-all duration-300 shadow-lg active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
               >
                 {isSubmitting ? (
                   <span>Securing Calendar Dossier...</span>
                 ) : (
                   <>
-                    <span>Submit Private Commission Request to TJ</span>
+                    <span>Submit Booking Request</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </>
                 )}
@@ -454,9 +447,9 @@ Notes: ${formData.additionalRequirements || 'None'}`;
 
 export default function BookingPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
+    <div className="bg-[#FAF8F5] min-h-screen pt-24 md:pt-28 pb-14 md:pb-16 text-[#171717]">
       {/* Header Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8 pb-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
           Calendar Reservations
         </span>

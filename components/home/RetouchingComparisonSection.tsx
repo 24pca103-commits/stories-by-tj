@@ -29,7 +29,7 @@ export default function RetouchingComparisonSection() {
   };
 
   return (
-    <section className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#EAE4DC] overflow-hidden">
+    <section className="py-14 md:py-20 bg-[#FFFFFF] relative border-b border-[#EAE4DC] overflow-hidden">
       {/* Background Architectural Accent Lines */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.03]">
         <div className="w-full h-full bg-[radial-gradient(#171717_1px,transparent_1px)] [background-size:24px_24px]" />
@@ -67,12 +67,12 @@ export default function RetouchingComparisonSection() {
             className="relative w-full h-[520px] sm:h-[640px] md:h-[720px] overflow-hidden border border-[#DCD5CB] shadow-2xl cursor-ew-resize select-none bg-neutral-900"
           >
             {/* Stationary Unclipped Badges (Always fully visible, never cut off) */}
-            <div className="absolute top-5 left-5 z-30 px-3.5 py-1.5 bg-[#171717]/90 backdrop-blur-md border border-white/20 text-neutral-200 text-[11px] uppercase tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
+            <div className="absolute top-3 left-3 sm:top-5 sm:left-5 z-30 px-2 sm:px-3.5 py-1 sm:py-1.5 bg-[#171717]/90 backdrop-blur-md border border-white/20 text-neutral-200 text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-neutral-400" />
               <span>Raw Sensor Log</span>
             </div>
 
-            <div className="absolute top-5 right-5 z-30 px-3.5 py-1.5 bg-[#A5282C]/95 backdrop-blur-md border border-white/25 text-white text-[11px] uppercase tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
+            <div className="absolute top-3 right-3 sm:top-5 sm:right-5 z-30 px-2 sm:px-3.5 py-1 sm:py-1.5 bg-[#A5282C]/95 backdrop-blur-md border border-white/25 text-white text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-white" />
               <span>TJ Master Film Grade</span>
             </div>

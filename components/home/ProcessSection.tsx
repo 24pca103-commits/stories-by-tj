@@ -8,7 +8,7 @@ import { PROCESS_STEPS } from '@/data/studioData';
 
 export default function ProcessSection() {
   return (
-    <section className="py-24 md:py-32 bg-[#FAF8F6] relative border-b border-[#EAE4DC]">
+    <section className="py-14 md:py-20 bg-[#FAF8F6] relative border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           kicker="Artisanal Methodology"
@@ -17,7 +17,7 @@ export default function ProcessSection() {
         />
 
         {/* 4 Step Visual Timeline with Cards and Images */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mt-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mt-10">
           {PROCESS_STEPS.map((stepItem) => (
             <div
               key={stepItem.step}
@@ -68,10 +68,10 @@ export default function ProcessSection() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
+        <div className="mt-10 text-center">
           <p className="text-xs text-[#5A5652] tracking-wider">
             Have questions about our travel itinerary or turnaround schedules?{' '}
-            <Link href="/contact" className="text-[#A5282C] hover:underline font-medium">
+            <Link href="/contact" className="inline-block py-2 text-[#A5282C] hover:underline font-medium">
               Consult directly with TJ →
             </Link>
           </p>

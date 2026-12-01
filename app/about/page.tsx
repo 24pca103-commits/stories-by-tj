@@ -12,9 +12,9 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="bg-[#FAF8F5] min-h-screen pt-28 pb-24 text-[#171717]">
-      {/* Header Banner */}
-      <div className="relative py-20 border-b border-[#EAE4DC] overflow-hidden bg-white">
+    <div className="bg-[#FAF8F5] min-h-screen pt-[72px] sm:pt-[76px] pb-14 md:pb-16 text-[#171717]">
+      {/* Header Banner — starts directly under the fixed navbar */}
+      <div className="relative pt-10 pb-12 md:pt-12 md:pb-14 border-b border-[#EAE4DC] overflow-hidden bg-white">
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
             Stories by TJ • Heritage & Vision
@@ -29,10 +29,10 @@ export default function AboutPage() {
       </div>
 
       {/* Main Story & Philosophy */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-14 md:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-6 relative">
-            <div className="relative aspect-[4/5] w-full border border-[#E2DBD1] shadow-xl bg-white p-2">
+            <div className="relative aspect-[4/5] w-full max-w-md mx-auto lg:max-w-none border border-[#E2DBD1] shadow-xl bg-white p-2">
               <div className="relative w-full h-full overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85"
@@ -52,14 +52,14 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center space-x-2">
+            <div className="flex items-center justify-center lg:justify-start space-x-2">
               <span className="w-6 h-[1px] bg-[#A5282C]" />
               <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
                 The Story Behind the Lens
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#171717] font-normal leading-tight">
+            <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl text-[#171717] font-normal leading-tight">
               An Obsession with Authentic Connection & Timeless Light.
             </h2>
 
@@ -95,7 +95,7 @@ export default function AboutPage() {
       </section>
 
       {/* Equipment & Standards */}
-      <section className="py-20 bg-white border-y border-[#EAE4DC]">
+      <section className="py-14 md:py-16 bg-white border-y border-[#EAE4DC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             kicker="The Craft of Precision"
@@ -138,7 +138,7 @@ export default function AboutPage() {
       </section>
 
       {/* Booking Prompt */}
-      <div className="pt-20 text-center">
+      <div className="pt-14 text-center">
         <Link
           href="/booking"
           className="inline-flex items-center space-x-2 px-9 py-4 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.22em] font-semibold transition-all shadow-xl"
