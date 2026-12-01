@@ -64,7 +64,7 @@ export default function Navbar() {
               className="group flex items-center focus:outline-none focus:ring-0 border-0 outline-none shrink-0"
               aria-label="Stories by TJ - Photography & Videography Studio"
             >
-              <div className="relative h-9 min-[360px]:h-10 sm:h-11 w-[150px] min-[360px]:w-[185px] sm:w-[215px] transition-transform duration-300 group-hover:scale-[1.02]">
+              <div className="relative h-8 min-[375px]:h-9 sm:h-11 w-[130px] min-[375px]:w-[160px] sm:w-[215px] transition-transform duration-300 group-hover:scale-[1.02]">
                 <Image
                   src={isScrolled || !isHome ? "/images/logo-transparent.png" : "/images/logo-white.png"}
                   alt="Stories by TJ - Photography & Videography Studio"
@@ -126,12 +126,26 @@ export default function Navbar() {
             </div>
 
             {/* Mobile Hamburger Button */}
-            <div className="flex items-center space-x-2 xl:hidden">
+            <div className="flex items-center gap-2 xl:hidden">
               <Link
                 href="/booking"
                 className="px-4 py-2.5 bg-[#A5282C] text-white text-[10px] uppercase tracking-wider font-semibold shadow-sm"
               >
                 Book
+              </Link>
+
+              {/* Login — icon-only on small phones, icon + label from sm up */}
+              <Link
+                href="/login"
+                aria-label="Client login"
+                className={`h-[35px] min-w-[35px] px-2 sm:px-3 flex items-center justify-center gap-1.5 border text-[10px] uppercase tracking-wider font-semibold transition-colors ${
+                  isScrolled || !isHome
+                    ? 'text-neutral-700 border-neutral-300 hover:text-[#A5282C] hover:border-[#A5282C]'
+                    : 'text-white border-white/40 hover:border-white'
+                }`}
+              >
+                <User className="w-4 h-4" />
+                <span className="hidden sm:inline">Login</span>
               </Link>
 
               <button
