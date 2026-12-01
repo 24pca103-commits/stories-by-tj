@@ -28,6 +28,16 @@ export default function Navbar() {
     setMobileMenuOpen(false);
   }, [pathname]);
 
+  // Stop the page behind the open mobile drawer from scrolling
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [mobileMenuOpen]);
+
   const navLinks = [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
@@ -169,13 +179,13 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       <div
-        className={`fixed inset-0 z-40 bg-black/60 backdrop-blur-md transition-opacity duration-300 xl:hidden ${
+        className={`fixed inset-0 z-[70] bg-black/60 backdrop-blur-md transition-opacity duration-300 xl:hidden ${
           mobileMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
         onClick={() => setMobileMenuOpen(false)}
       >
         <div
-          className={`fixed top-0 right-0 bottom-0 w-full max-w-sm bg-[#FFFFFF] border-l border-[#EAE4DC] p-6 flex flex-col justify-between transition-transform duration-500 ease-in-out shadow-2xl ${
+          className={`fixed top-0 right-0 bottom-0 w-full max-w-sm bg-[#FFFFFF] border-l border-[#EAE4DC] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] flex flex-col justify-between overflow-y-auto overscroll-contain transition-transform duration-500 ease-in-out shadow-2xl ${
             mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
           onClick={(e) => e.stopPropagation()}
