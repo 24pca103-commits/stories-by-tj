@@ -59,11 +59,11 @@ export default function HeroSection() {
   const current = HERO_SLIDES[activeSlide];
 
   return (
-    // Mobile: stacked — photo band on top, headline + buttons on a dark band below it.
+    // Mobile: stacked — headline + buttons first (under the navbar), photo band below.
     // md+: full-screen photo with the content overlaid at the bottom.
     <section className="relative w-full flex flex-col overflow-hidden bg-[#121110] md:min-h-[100svh] md:flex-row md:items-end md:justify-center">
       {/* Photo area: its own band on mobile, full-bleed background from md up */}
-      <div className="relative w-full h-[58svh] min-h-[340px] max-h-[560px] md:absolute md:inset-0 md:h-auto md:min-h-0 md:max-h-none">
+      <div className="order-2 md:order-none relative w-full h-[52svh] min-h-[320px] max-h-[520px] md:absolute md:inset-0 md:h-auto md:min-h-0 md:max-h-none">
       <AnimatePresence mode="wait">
         <motion.div
           key={activeSlide}
@@ -88,8 +88,8 @@ export default function HeroSection() {
         </motion.div>
       </AnimatePresence>
 
-        {/* Mobile: soft fade from the photo into the dark content band */}
-        <div className="md:hidden absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#121110] to-transparent z-10" />
+        {/* Mobile: soft fade from the dark content band into the photo */}
+        <div className="md:hidden absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#121110] to-transparent z-10" />
 
         {/* Slide progress dashes — bottom of the photo on mobile, bottom of the hero on md+ */}
         <div className="absolute bottom-5 md:bottom-10 left-1/2 -translate-x-1/2 z-20 flex items-center space-x-2.5 pointer-events-auto">
@@ -108,7 +108,7 @@ export default function HeroSection() {
       </div>
 
       {/* Hero Central Content */}
-      <div className="relative z-20 w-full max-w-5xl mx-auto px-5 sm:px-8 text-center flex flex-col items-center justify-end pt-6 pb-10 md:w-auto md:pt-28 md:pb-28">
+      <div className="order-1 md:order-none relative z-20 w-full max-w-5xl mx-auto px-5 sm:px-8 text-center flex flex-col items-center justify-end pt-24 pb-6 md:w-auto md:pt-28 md:pb-28">
         
         {/* Classic Kicker Line */}
         <motion.div
