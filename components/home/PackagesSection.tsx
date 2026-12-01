@@ -13,7 +13,7 @@ export default function PackagesSection() {
         <SectionHeading
           kicker="Invest in Eternity"
           title="Signature Storytelling Collections"
-          subtitle="Transparent commissions designed to preserve your milestones in bespoke grandeur. Customized multi-day estimates available upon request."
+          subtitle="Simple, clear packages for weddings and events. Custom multi-day quotes are available on request."
         />
 
         {/* 3 Packages Cards */}
@@ -61,7 +61,7 @@ export default function PackagesSection() {
                       </span>
                     )}
                     <span className="text-[11px] text-[#5A5652] uppercase tracking-wider">
-                      / Commission
+                      / Package
                     </span>
                   </div>
                   <p className="text-[11px] text-[#7E1E22] mt-1 font-mono">
@@ -116,7 +116,7 @@ export default function PackagesSection() {
             href="/packages"
             className="text-xs uppercase tracking-[0.2em] text-[#A5282C] hover:text-[#171717] hover:underline font-semibold"
           >
-            Explore Complete Comparison Matrix & Custom Bespoke Add-ons →
+            Compare All Packages & Add-ons →
           </Link>
         </div>
       </div>

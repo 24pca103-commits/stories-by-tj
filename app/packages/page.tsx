@@ -6,7 +6,7 @@ import { PACKAGES_DATA, STUDIO_INFO } from '@/data/studioData';
 
 export const metadata = {
   title: `Packages & Investment | ${STUDIO_INFO.name}`,
-  description: 'Transparent investment tiers for luxury destination weddings and storytelling commissions by TJ.',
+  description: 'Wedding and event photography packages by Stories by TJ.',
 };
 
 export default function PackagesPage() {
@@ -21,7 +21,7 @@ export default function PackagesPage() {
           Our <span className="gold-gradient-text">Packages</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          Artisanal commissions crafted to preserve the soul of your celebrations in physical and digital perfection. Custom multi-day packages available.
+          Clear, simple packages for weddings and events. Custom multi-day packages are also available.
         </p>
       </div>
 
@@ -68,7 +68,7 @@ export default function PackagesPage() {
                       </span>
                     )}
                     <span className="text-[11px] text-[#5A5652] uppercase tracking-wider">
-                      / Commission
+                      / Package
                     </span>
                   </div>
                   <p className="text-[11px] text-[#7E1E22] mt-1 font-mono">
@@ -80,7 +80,7 @@ export default function PackagesPage() {
                 <div className="space-y-2 text-xs text-[#3A3836] pb-6 border-b border-[#EAE4DC] font-light">
                   <p><strong className="text-[#171717] font-medium">Duration:</strong> {pkg.duration}</p>
                   <p><strong className="text-[#171717] font-medium">Lead Photographers:</strong> {pkg.photographers}</p>
-                  <p><strong className="text-[#171717] font-medium">Hand-Retouched Heirlooms:</strong> {pkg.editedPhotos}</p>
+                  <p><strong className="text-[#171717] font-medium">Edited Photos:</strong> {pkg.editedPhotos}</p>
                   <p><strong className="text-[#171717] font-medium">Turnaround Time:</strong> {pkg.turnaroundTime}</p>
                   <p><strong className="text-[#171717] font-medium">Ideal For:</strong> {pkg.idealFor}</p>
                 </div>
@@ -110,7 +110,7 @@ export default function PackagesPage() {
                       : 'bg-white border border-[#171717] text-[#171717] hover:bg-[#171717] hover:text-white'
                   }`}
                 >
-                  <span>Commission {pkg.name.split(' ')[0]}</span>
+                  <span>Book {pkg.name.split(' ')[0]}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -137,8 +137,8 @@ export default function PackagesPage() {
               <tr className="border-b border-[#EAE4DC] text-[#A5282C] uppercase tracking-wider font-mono">
                 <th className="py-4 font-medium">Deliverable Feature</th>
                 <th className="py-4 font-medium">Silver Heritage</th>
-                <th className="py-4 font-medium text-[#171717]">Gold Opulence</th>
-                <th className="py-4 font-medium">Platinum Sovereign</th>
+                <th className="py-4 font-medium text-[#171717]">Gold</th>
+                <th className="py-4 font-medium">Platinum</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#EAE4DC] text-[#4A4744] font-light">
@@ -150,9 +150,9 @@ export default function PackagesPage() {
               </tr>
               <tr>
                 <td className="py-3.5 text-[#171717] font-medium">Lead Photographers</td>
-                <td className="py-3.5">1 Master Principal</td>
-                <td className="py-3.5 text-[#171717] font-medium">2 Master Photographers</td>
-                <td className="py-3.5 text-[#A5282C] font-semibold">TJ + 2 Masters + Aerial</td>
+                <td className="py-3.5">1 Lead Photographer</td>
+                <td className="py-3.5 text-[#171717] font-medium">2 Photographers</td>
+                <td className="py-3.5 text-[#A5282C] font-semibold">TJ + 2 Photographers + Drone</td>
               </tr>
               <tr>
                 <td className="py-3.5 text-[#171717] font-medium">Aerial Drone Stills</td>
@@ -200,14 +200,14 @@ export default function PackagesPage() {
             <div className="p-6 bg-white border border-[#EAE4DC] shadow-sm space-y-2">
               <h4 className="font-serif text-base text-[#171717] font-medium">How do booking deposits operate?</h4>
               <p className="leading-relaxed">
-                To reserve your exclusive calendar date with TJ, an initial 30% retainer is placed alongside a signed mutual commission agreement. The remaining balance is split into structured milestone installments prior to your celebration.
+                To book your date with TJ, we take a 30% advance along with a signed agreement. The remaining balance is split into structured milestone installments prior to your celebration.
               </p>
             </div>
 
             <div className="p-6 bg-white border border-[#EAE4DC] shadow-sm space-y-2">
               <h4 className="font-serif text-base text-[#171717] font-medium">What is your turnaround timeframe?</h4>
               <p className="leading-relaxed">
-                You receive a curated 50-image digital sneak peek within 48 hours for immediate social announcements. Your full high-resolution gallery and album proofs are delivered in 2 to 4 weeks.
+                You receive 50 preview photos within 48 hours for immediate social announcements. Your full high-resolution gallery and album proofs are delivered in 2 to 4 weeks.
               </p>
             </div>
           </div>

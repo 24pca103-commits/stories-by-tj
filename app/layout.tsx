@@ -22,21 +22,21 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: `STORIES BY TJ | Luxury Wedding & Storytelling Photography`,
-  description: `Where Every Frame Becomes Forever. Bespoke wedding stories, destination celebrations, and fine-art portraits by TJ.`,
+  title: `STORIES BY TJ | Wedding & Event Photography in Coimbatore`,
+  description: `Where Every Frame Becomes Forever. Wedding, pre-wedding, event and portrait photography by TJ in Coimbatore.`,
   keywords: [
     'Stories by TJ',
     'TJ photography',
-    'luxury wedding photography',
+    'wedding photography Coimbatore',
     'destination wedding photographer',
-    'fine art portrait photography',
-    'Lake Como wedding photographer',
-    'editorial wedding stories'
+    'portrait photography',
+    'event photographer Coimbatore',
+    'pre-wedding photography'
   ],
   authors: [{ name: 'Stories by TJ' }],
   openGraph: {
     title: `STORIES BY TJ — Where Every Frame Becomes Forever`,
-    description: 'International luxury wedding & fine-art photography stories by TJ.',
+    description: 'Wedding, event and portrait photography by TJ in Coimbatore.',
     url: 'https://storiesbytj.com',
     siteName: 'STORIES BY TJ',
     images: [

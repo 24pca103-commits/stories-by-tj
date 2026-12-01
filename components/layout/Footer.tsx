@@ -75,7 +75,7 @@ export default function Footer() {
                   </div>
                   <div>
                     <span className="font-medium text-white block">Lookbook Request Received</span>
-                    <span className="text-[11px] text-neutral-400">Our studio concierge will email your digital preview shortly.</span>
+                    <span className="text-[11px] text-neutral-400">Our team will email it to you shortly.</span>
                   </div>
                 </div>
               ) : (
@@ -118,7 +118,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/portfolio" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-                  Curated Portfolio
+                  Portfolio
                 </Link>
               </li>
               <li>
@@ -137,7 +137,7 @@ export default function Footer() {
           {/* Col 4: Services */}
           <div className="space-y-4">
             <h4 className="text-xs uppercase tracking-[0.25em] text-white font-semibold">
-              Disciplines
+              Services
             </h4>
             <ul className="space-y-0.5 lg:space-y-2.5 text-sm lg:text-xs text-neutral-400">
               {CATEGORIES_DATA.map((cat) => (
@@ -156,7 +156,7 @@ export default function Footer() {
           {/* Col 5: Contact Concierge */}
           <div className="space-y-4">
             <h4 className="text-xs uppercase tracking-[0.25em] text-white font-semibold">
-              Concierge Atelier
+              Contact Us
             </h4>
             <div className="space-y-1 lg:space-y-3 text-sm lg:text-xs text-neutral-300 font-light">
               <div className="flex items-start space-x-3">
@@ -244,7 +244,7 @@ export default function Footer() {
               Privacy Protocol
             </Link>
             <Link href="/contact" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-              Terms of Commission
+              Terms of Service
             </Link>
           </div>
         </div>

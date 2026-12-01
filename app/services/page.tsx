@@ -2,12 +2,12 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Check, ArrowUpRight, Sparkles } from 'lucide-react';
-import SectionHeading from '@/components/ui/SectionHeading';
+import EventCategoryGrid from '@/components/ui/EventCategoryGrid';
 import { SERVICES_DATA, STUDIO_INFO } from '@/data/studioData';
 
 export const metadata = {
-  title: `Photography Disciplines & Services | ${STUDIO_INFO.name}`,
-  description: 'Bespoke wedding and storytelling commissions: destination weddings, pre-weddings, portraits, and creative campaigns by TJ.',
+  title: `Photography Services | ${STUDIO_INFO.name}`,
+  description: 'Wedding, pre-wedding, event, portrait, fashion and product photography services by Stories by TJ in Coimbatore.',
 };
 
 export default function ServicesPage() {
@@ -19,11 +19,27 @@ export default function ServicesPage() {
           Stories by TJ Services
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
-          Storytelling <span className="gold-gradient-text">Disciplines</span>
+          Photography <span className="gold-gradient-text">Services</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          From multi-day destination celebrations to intimate pre-wedding romances, explore our dedicated disciplines of visual mastery.
+          From weddings and family functions to portraits and product shoots — here is everything we photograph.
         </p>
+      </div>
+
+      {/* All 18 event types we photograph */}
+      <section id="events" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-14 md:mb-16 scroll-mt-28">
+        <div className="text-center mb-8">
+          <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">Events We Cover</span>
+          <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mt-2">18 Types of Photography</h2>
+          <p className="mt-2 text-xs sm:text-sm text-[#5A5652] font-light">Tap any event to send us an enquiry.</p>
+        </div>
+        <EventCategoryGrid />
+      </section>
+
+      {/* Main Services in Detail */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-8">
+        <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">Packages & Details</span>
+        <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mt-2">Our Main Services</h2>
       </div>
 
       {/* Services List with Alternating Editorial Layouts */}
@@ -55,7 +71,7 @@ export default function ServicesPage() {
                   {/* Price Tag Overlay */}
                   <div className="absolute bottom-4 left-4 px-4 py-2 bg-white/95 backdrop-blur-md border border-[#EAE4DC] shadow-md">
                     <span className="text-[10px] uppercase tracking-widest text-[#5A5652] block font-mono">
-                      Starting Investment
+                      Starting From
                     </span>
                     <span className="font-serif text-xl text-[#A5282C] font-semibold">
                       {service.startingPrice}
@@ -68,7 +84,7 @@ export default function ServicesPage() {
                   <div className="flex items-center justify-center lg:justify-start space-x-2">
                     <span className="w-5 h-[1px] bg-[#A5282C]" />
                     <span className="text-[10px] uppercase tracking-[0.25em] text-[#7E1E22] font-mono font-medium">
-                      {service.category} Discipline
+                      {service.title}
                     </span>
                   </div>
 
@@ -87,7 +103,7 @@ export default function ServicesPage() {
                   {/* Highlights Grid */}
                   <div className="space-y-2 pt-2">
                     <p className="text-[11px] uppercase tracking-widest text-[#171717] font-medium">
-                      Deliverables & Scope:
+                      What You Get:
                     </p>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#3A3836]">
                       {service.deliverables.map((item, idx) => (
@@ -105,7 +121,7 @@ export default function ServicesPage() {
                       href={`/booking?category=${service.category}`}
                       className="px-5 sm:px-6 py-3 bg-[#171717] hover:bg-[#A5282C] text-white text-[11px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] font-semibold transition-all inline-flex items-center space-x-2 shadow-md"
                     >
-                      <span>Inquire Regarding {service.category}</span>
+                      <span>Enquire Now</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
 
@@ -129,10 +145,10 @@ export default function ServicesPage() {
         <div className="p-8 sm:p-12 bg-white border border-[#A5282C]/40 shadow-xl text-center space-y-4">
           <Sparkles className="w-8 h-8 text-[#A5282C] mx-auto" />
           <h3 className="font-serif text-2xl sm:text-3xl text-[#171717]">
-            Planning a Destination Wedding or Bespoke Project?
+            Planning a Destination Wedding or Custom Project?
           </h3>
           <p className="text-xs sm:text-sm text-[#5A5652] max-w-xl mx-auto font-light leading-relaxed">
-            TJ regularly coordinates multi-day celebrations, destination travel logistics, and private portrait sessions across the globe.
+            TJ regularly plans multi-day weddings, destination travel and private portrait sessions. Tell us what you need and we will plan it with you.
           </p>
           <div className="pt-4">
             <Link

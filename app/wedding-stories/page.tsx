@@ -6,7 +6,7 @@ import { WEDDING_STORIES_DATA, STUDIO_INFO } from '@/data/studioData';
 
 export const metadata = {
   title: `Real Wedding Stories & Journals | ${STUDIO_INFO.name}`,
-  description: 'Step inside real couple journals documented by TJ — Lake Como, Paris châteaux, and Tuscan vineyards immortalized in cinematic romance.',
+  description: 'Real wedding stories photographed by Stories by TJ.',
 };
 
 export default function WeddingStoriesPage() {
@@ -21,7 +21,7 @@ export default function WeddingStoriesPage() {
           Wedding <span className="gold-gradient-text">Stories</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          Intimate visual memoirs from grand European estates, historic basilicas, and sun-drenched coastal sanctuaries captured by TJ.
+          Real weddings we have photographed — the couples, the rituals and their favourite moments.
         </p>
       </div>
 

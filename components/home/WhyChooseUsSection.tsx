@@ -26,8 +26,8 @@ export default function WhyChooseUsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           kicker="The TJ Standard"
-          title="Why Discerning Couples Choose Us"
-          subtitle="We combine the precision of high-fashion production with the heartfelt sincerity of timeless emotional legacy."
+          title="Why Couples Choose Us"
+          subtitle="Professional photography, careful editing and friendly, personal service."
         />
 
         {/* 4 Feature Cards */}

@@ -125,7 +125,7 @@ function BookingFormContent() {
   };
 
   const generateWhatsAppConfirmation = () => {
-    const msg = `*STORIES BY TJ — RESERVATION DOSSIER*
+    const msg = `*STORIES BY TJ — BOOKING REQUEST*
 Ref ID: ${submittedBookingId}
 Name: ${formData.fullName}
 Category: ${formData.category}
@@ -145,7 +145,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
           </div>
 
           <span className="text-[10px] uppercase tracking-[0.3em] font-medium text-[#A5282C] font-mono">
-            Commission Requested
+            Booking Request Sent
           </span>
 
           <h2 className="font-serif text-3xl sm:text-4xl text-[#171717] font-normal">
@@ -153,7 +153,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
           </h2>
 
           <p className="text-xs sm:text-sm text-[#5A5652] max-w-lg mx-auto font-light leading-relaxed">
-            Your reservation dossier has been received by TJ under reference <strong className="text-[#A5282C] font-mono font-semibold">{submittedBookingId}</strong>. We review calendar availability within 4 business hours.
+            Your booking request has been received under reference <strong className="text-[#A5282C] font-mono font-semibold">{submittedBookingId}</strong>. We review calendar availability within 4 business hours.
           </p>
 
           {/* Booking Summary Card */}
@@ -176,7 +176,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
               className="w-full sm:w-auto px-7 py-3.5 bg-[#A5282C] hover:bg-[#8F6B38] text-white text-xs uppercase tracking-[0.2em] font-semibold transition-all inline-flex items-center justify-center space-x-2 shadow-md"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>Forward Dossier to TJ via WhatsApp</span>
+              <span>Send Details to TJ on WhatsApp</span>
             </a>
 
             <button
@@ -214,7 +214,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
               Book Your Session with TJ
             </h2>
             <p className="text-xs text-[#5A5652] font-light max-w-md mx-auto">
-              Please complete the commission brief below. All details are kept strictly confidential under our studio privacy protocol.
+              Fill in the details below and we will get back to you. Your information is kept private.
             </p>
           </div>
 
@@ -309,7 +309,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
             {/* Section 2: Event Details */}
             <div className="space-y-4">
               <h3 className="text-xs uppercase tracking-[0.2em] text-[#171717] font-semibold border-b border-[#EAE4DC] pb-2">
-                2. Event & Commission Scope
+                2. Event Details
               </h3>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -327,7 +327,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                     onChange={(e) => setFormData({ ...formData, category: e.target.value as PhotographyCategory })}
                     className="w-full bg-[#FAF8F5] border border-[#E2DBD1] text-xs text-[#171717] px-4 py-3 focus:outline-none focus:border-[#A5282C] transition-colors"
                   >
-                    <option value="">Select Photography Discipline</option>
+                    <option value="">Select Photography Type</option>
                     {CATEGORIES_DATA.map((cat) => (
                       <option key={cat.id} value={cat.id}>
                         {cat.title}
@@ -424,7 +424,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                 className="w-full px-4 py-4 bg-[#171717] hover:bg-[#A5282C] text-white text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.25em] font-semibold transition-all duration-300 shadow-lg active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
               >
                 {isSubmitting ? (
-                  <span>Securing Calendar Dossier...</span>
+                  <span>Sending Request...</span>
                 ) : (
                   <>
                     <span>Submit Booking Request</span>
@@ -454,16 +454,16 @@ export default function BookingPage() {
           Calendar Reservations
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
-          Commission <span className="gold-gradient-text">Stories by TJ</span>
+          Book <span className="gold-gradient-text">Stories by TJ</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          Begin your journey with TJ and our master storytelling atelier. We look forward to authoring your eternal family heirlooms.
+          Tell us about your event and we will check our availability and get back to you.
         </p>
       </div>
 
       <Suspense fallback={
         <div className="text-center py-20 text-[#5A5652] font-serif text-sm">
-          Loading reservation dossier...
+          Loading booking form...
         </div>
       }>
         <BookingFormContent />

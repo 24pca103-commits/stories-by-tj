@@ -60,34 +60,30 @@ export default function AboutPage() {
             </div>
 
             <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl text-[#171717] font-normal leading-tight">
-              An Obsession with Authentic Connection & Timeless Light.
+              Real Moments, Natural Light.
             </h2>
 
             <p className="text-sm text-[#3A3836] font-light leading-relaxed">
-              With over 14 years of capturing sacred celebrations across 22 countries, TJ established Stories by TJ with a clear purpose: to author wedding visual stories that feel as genuinely emotional, warm, and romantic decades from now as they felt on your wedding day.
+              With over 14 years of experience photographing weddings and events across 4 countries, TJ started Stories by TJ with a simple goal: photos that feel as real and emotional years from now as they did on the day.
             </p>
 
             <p className="text-sm text-[#5A5652] font-light leading-relaxed">
-              We travel worldwide — from cliffside ceremonies in Santorini to historic lakeside villas in Lake Como. We do not manufacture artificial poses; we cultivate effortless comfort so that every unscripted laugh, teardrop, and embrace is naturally immortalized.
+              We cover events across Tamil Nadu and travel for destination shoots. Instead of forced poses, we help you feel comfortable so every natural laugh, tear and hug is captured.
             </p>
 
             {/* Key Milestones */}
-            <div className="grid grid-cols-2 gap-4 pt-6 border-t border-[#EAE4DC]">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-[#EAE4DC]">
               <div className="p-4 bg-white border border-[#EAE4DC] shadow-sm">
                 <p className="text-3xl font-serif text-[#A5282C] font-semibold">900+</p>
                 <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">Weddings Captured</p>
               </div>
               <div className="p-4 bg-white border border-[#EAE4DC] shadow-sm">
-                <p className="text-3xl font-serif text-[#A5282C] font-semibold">22</p>
-                <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">Countries Documented</p>
-              </div>
-              <div className="p-4 bg-white border border-[#EAE4DC] shadow-sm">
-                <p className="text-3xl font-serif text-[#A5282C] font-semibold">45+</p>
-                <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">International Awards</p>
+                <p className="text-3xl font-serif text-[#A5282C] font-semibold">4</p>
+                <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">Countries Covered</p>
               </div>
               <div className="p-4 bg-white border border-[#EAE4DC] shadow-sm">
                 <p className="text-3xl font-serif text-[#A5282C] font-semibold">100%</p>
-                <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">Artisan Color Graded</p>
+                <p className="text-xs text-[#5A5652] uppercase tracking-wider mt-1">Hand Edited</p>
               </div>
             </div>
           </div>
@@ -98,9 +94,9 @@ export default function AboutPage() {
       <section className="py-14 md:py-16 bg-white border-y border-[#EAE4DC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            kicker="The Craft of Precision"
-            title="Our Technical & Optical Standards"
-            subtitle="Artistry requires uncompromising technical perfection. We deploy the pinnacle of full-frame sensors and cinema optics."
+            kicker="Our Equipment"
+            title="Professional Equipment & Editing"
+            subtitle="Good photos need reliable gear. We use professional full-frame cameras, quality lenses and backup systems at every event."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
@@ -108,9 +104,9 @@ export default function AboutPage() {
               <div className="w-12 h-12 bg-white border border-[#A5282C] flex items-center justify-center text-[#A5282C] shadow-sm">
                 <Camera className="w-6 h-6" />
               </div>
-              <h3 className="font-serif text-xl text-[#171717]">Flagship Sensors</h3>
+              <h3 className="font-serif text-xl text-[#171717]">Professional Cameras</h3>
               <p className="text-xs text-[#5A5652] font-light leading-relaxed">
-                We employ dual Sony A1 and Leica M-series systems to capture unbelievable tonal depth, creamy bokeh, and architectural resolution suitable for heirloom wall prints.
+                We shoot on full-frame Sony and Leica cameras for sharp detail, beautiful background blur and files large enough for wall prints.
               </p>
             </div>
 

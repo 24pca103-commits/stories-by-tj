@@ -6,7 +6,7 @@ import { BLOG_POSTS, STUDIO_INFO } from '@/data/studioData';
 
 export const metadata = {
   title: `The Journal & Guides | ${STUDIO_INFO.name}`,
-  description: 'Editorial insights, wedding planning masterclasses, lighting secrets, and destination guides by TJ.',
+  description: 'Photography tips, wedding planning advice and behind-the-scenes stories by TJ.',
 };
 
 export default function BlogPage() {
@@ -21,7 +21,7 @@ export default function BlogPage() {
           The Wedding <span className="gold-gradient-text">Journal</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          Behind-the-lens reflections, destination wedding blueprints, lighting philosophy, and heirloom curation guides by TJ.
+          Photography tips, planning advice and behind-the-scenes stories from our shoots.
         </p>
       </div>
 

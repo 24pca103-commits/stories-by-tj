@@ -1,27 +1,26 @@
-import { 
-  PortfolioItem, 
-  ServiceItem, 
-  PackageTier, 
-  Testimonial, 
-  WeddingStory, 
-  TeamMember, 
-  BlogPost 
+import {
+  PortfolioItem,
+  ServiceItem,
+  PackageTier,
+  Testimonial,
+  WeddingStory,
+  TeamMember,
+  BlogPost
 } from '@/types';
 
 export const STUDIO_INFO = {
   name: 'STORIES BY TJ',
   tagline: 'Where Every Frame Becomes Forever.',
   subtagline: 'Photography & Videography Studio',
-  address: 'Stories by TJ Studio Gallery • Coimbatore, Tamil Nadu 641001, India',
+  address: 'Stories by TJ Studio • Coimbatore, Tamil Nadu 641001, India',
   phone: '+91 76672 79175',
   whatsapp: '917667279175',
   whatsappDisplay: '+91 76672 79175',
   email: 'concierge@storiesbytj.com',
   workingHours: 'Mon - Sun: 09:00 AM – 09:00 PM',
   foundedYear: '2016',
-  awardsCount: '45+ Photography Awards',
   weddingsCaptured: '900+ Weddings',
-  countriesVisited: 'Tamil Nadu & Worldwide Destinations',
+  countriesVisited: 'Tamil Nadu & Destination Shoots',
   googleMapsUrl: 'https://www.google.com/maps/place/Stories+by+TJ/@11.0434,76.9214251,741m/data=!3m1!1e3!4m12!1m5!3m4!2zMTHCsDAyJzM2LjIiTiA3NsKwNTUnMjYuNCJF!8m2!3d11.0433889!4d76.924!3m5!1s0x3ba859fd63e1c783:0x260bf3421eb9ff35!8m2!3d11.0431464!4d76.9236625!16s%2Fg%2F11vm122tht',
   coordinates: '11.0431° N, 76.9237° E',
   city: 'Coimbatore, Tamil Nadu',
@@ -34,224 +33,258 @@ export const STUDIO_INFO = {
   }
 };
 
+// Main photography categories (home page cards, footer, booking form, portfolio filters)
 export const CATEGORIES_DATA = [
   {
     id: 'wedding',
-    title: 'Traditional & Royal Weddings',
-    subtitle: 'Sacred vows, vibrant mandapams & timeless heirloom celebrations.',
+    title: 'Wedding Photography',
+    subtitle: 'Candid and traditional coverage of your wedding day, from muhurtham to reception.',
     imageUrl: '/images/instagram/tj_insta_1.jpg',
     count: '380+ Weddings',
     path: '/portfolio?category=wedding'
   },
   {
     id: 'pre-wedding',
-    title: 'Pre-Wedding & Outdoor Romance',
-    subtitle: 'Intimate landscapes and golden-hour sunset chemistry.',
+    title: 'Pre-Wedding Photography',
+    subtitle: 'Relaxed couple shoots at outdoor locations, with natural light and candid moments.',
     imageUrl: '/images/instagram/tj_insta_3.jpg',
     count: '240+ Sessions',
     path: '/portfolio?category=pre-wedding'
   },
   {
     id: 'portrait',
-    title: 'Couture Bridal Portraits',
-    subtitle: 'Graceful Kanjeevaram silks, temple jewelry & regal poise.',
-    imageUrl: '/images/instagram/tj_insta_6.jpg',
+    title: 'Bridal Portraits',
+    subtitle: 'Studio and location portraits of the bride in her wedding outfit and jewellery.',
+    imageUrl: '/images/bridal-portrait-red-lehenga.png',
     count: '520+ Portraits',
     path: '/portfolio?category=portrait'
   },
   {
     id: 'fashion',
-    title: 'Festive & Haute Couture',
-    subtitle: 'Designer silhouettes, royal lehengas & editorial fashion.',
+    title: 'Fashion Photography',
+    subtitle: 'Saree, lehenga and designer outfit shoots for models, designers and boutiques.',
     imageUrl: '/images/instagram/tj_insta_5.jpg',
-    count: '150+ Editorials',
+    count: '150+ Shoots',
     path: '/portfolio?category=fashion'
   },
   {
     id: 'event',
-    title: 'Sacred Rituals & Haldi / Sangeet',
-    subtitle: 'Vibrant colors, emotional mangalyam rituals & joyful festivities.',
+    title: 'Ceremonies & Events',
+    subtitle: 'Haldi, mehndi, sangeet, seemantham and other family functions.',
     imageUrl: '/images/instagram/tj_insta_7_cropped.jpg',
-    count: '280+ Celebrations',
+    count: '280+ Events',
     path: '/portfolio?category=event'
   },
   {
     id: 'commercial',
-    title: 'Temple Jewelry & Heirloom Gold',
-    subtitle: 'Intricate antique gold, silk weaves & master craftsmanship.',
-    imageUrl: '/images/gold_jhumka.jpg',
-    count: '110+ Campaigns',
+    title: 'Product Photography',
+    subtitle: 'Clean, well-lit product photos for brands, catalogues and online stores.',
+    imageUrl: '/images/haldi-ceremony.png',
+    count: '110+ Projects',
     path: '/portfolio?category=commercial'
   }
+];
+
+// The 18 event types we photograph (Services page grid).
+// `image` is a studio photo from the Stories by TJ portfolio; where we don't have
+// a suitable photo yet, it is left empty and the card shows an icon instead.
+export interface EventCategory {
+  id: string;
+  title: string;
+  description: string;
+  icon: string;
+  image?: string;
+  imagePosition?: string;
+}
+
+export const EVENT_CATEGORIES: EventCategory[] = [
+  { id: 'wedding', title: 'Wedding Photography', description: 'Full coverage of rituals, family moments and portraits on your wedding day.', icon: 'Heart', image: '/images/instagram/tj_insta_7_cropped.jpg', imagePosition: 'center 20%' },
+  { id: 'pre-wedding', title: 'Pre-Wedding Photography', description: 'Outdoor couple shoots at a location of your choice before the wedding.', icon: 'MapPin', image: '/images/instagram/tj_insta_4.jpg', imagePosition: 'center top' },
+  { id: 'engagement', title: 'Engagement Photography', description: 'Ring exchange, family blessings and couple portraits.', icon: 'Gem', image: '/images/instagram/tj_insta_9.jpg', imagePosition: 'center 20%' },
+  { id: 'reception', title: 'Reception Photography', description: 'Stage portraits, guest greetings and evening celebrations.', icon: 'Sparkles', image: '/images/instagram/tj_insta_8.jpg', imagePosition: 'center 25%' },
+  { id: 'haldi', title: 'Haldi Ceremony', description: 'Colourful, candid coverage of the haldi and mangala snanam.', icon: 'Sun', image: '/images/haldi-ceremony.png', imagePosition: 'center 30%' },
+  { id: 'mehndi', title: 'Mehndi Ceremony', description: 'Close-up details of mehndi designs and the fun around it.', icon: 'Flower2', image: '/images/instagram/tj_insta_10.jpg', imagePosition: 'center 20%' },
+  { id: 'sangeet', title: 'Sangeet Ceremony', description: 'Music, dance performances and family celebrations.', icon: 'Music' },
+  { id: 'baby-shower', title: 'Baby Shower (Seemantham)', description: 'Traditional seemantham and valaikappu rituals with family.', icon: 'Gift', image: '/images/instagram/tj_insta_13.jpg', imagePosition: 'center 25%' },
+  { id: 'maternity', title: 'Maternity Photography', description: 'Elegant maternity portraits in studio or outdoors.', icon: 'HeartHandshake' },
+  { id: 'newborn', title: 'Newborn Photography', description: 'Safe, gentle newborn shoots with simple props and soft light.', icon: 'Baby' },
+  { id: 'birthday', title: 'Birthday Photography', description: 'Cake cutting, decorations, games and candid guest moments.', icon: 'Cake' },
+  { id: 'fashion', title: 'Fashion Photography', description: 'Model, designer and boutique shoots in studio or on location.', icon: 'Shirt', image: '/images/instagram/tj_insta_6.jpg', imagePosition: 'center 25%' },
+  { id: 'corporate', title: 'Corporate Event Photography', description: 'Conferences, launches, award nights and team photos.', icon: 'Briefcase' },
+  { id: 'traditional-portrait', title: 'Traditional Portrait Photography', description: 'Studio portraits in traditional sarees, silks and jewellery.', icon: 'User', image: '/images/instagram/tj_insta_12.jpg', imagePosition: 'center 20%' },
+  { id: 'graduation', title: 'Graduation Photography', description: 'Convocation day portraits with family and friends.', icon: 'GraduationCap' },
+  { id: 'anniversary', title: 'Anniversary Photography', description: 'Couple and family portraits to celebrate your milestone.', icon: 'CalendarHeart', image: '/images/instagram/tj_insta_1.jpg', imagePosition: 'center 25%' },
+  { id: 'housewarming', title: 'Housewarming Photography', description: 'Griha pravesam pooja, rituals and family gatherings.', icon: 'Home' },
+  { id: 'festival', title: 'Festival Photography', description: 'Festival celebrations, poojas and community events.', icon: 'PartyPopper', image: '/images/instagram/tj_insta_11.jpg', imagePosition: 'center 15%' },
 ];
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
     id: 'p1',
-    title: 'The Royal Kongu Heritage Vows',
+    title: 'Kongu Wedding in Coimbatore',
     category: 'wedding',
-    categoryLabel: 'Traditional & Royal Weddings',
+    categoryLabel: 'Wedding Photography',
     imageUrl: '/images/instagram/tj_insta_1.jpg',
     aspectRatio: 'portrait',
     location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Siddharth & Ananya',
-    description: 'An opulent celebration blending sacred South Indian traditions, pink silk drape, and golden hour blessings.',
-    tags: ['Coimbatore', 'Royal Wedding', 'South Indian', 'Kanjeevaram'],
+    description: 'A traditional South Indian wedding with silk sarees, family blessings and natural light portraits.',
+    tags: ['Coimbatore', 'Wedding', 'South Indian', 'Kanjeevaram'],
     featured: true
   },
   {
     id: 'p2',
-    title: 'Temple Heritage Bridal Poise',
+    title: 'Studio Saree Portrait',
     category: 'portrait',
-    categoryLabel: 'Couture Bridal Portraits',
+    categoryLabel: 'Bridal Portraits',
     imageUrl: '/images/instagram/tj_insta_5.jpg',
     aspectRatio: 'portrait',
-    location: 'Coimbatore Studio Gallery',
+    location: 'Stories by TJ Studio, Coimbatore',
     year: '2024',
     client: 'Pooja Sundaram',
-    description: 'Pure Kanjeevaram silk drape complemented by heirloom antique temple jewelry and dignified bridal radiance.',
-    tags: ['Bridal Portrait', 'Temple Jewelry', 'Silk Saree', 'Fine Art'],
+    description: 'A studio portrait with warm, directional lighting and a simple dark backdrop.',
+    tags: ['Portrait', 'Studio', 'Saree', 'Low-Key Lighting'],
     featured: true
   },
   {
     id: 'p3',
-    title: 'Kerala Sunset Nuptials & Romance',
+    title: 'Kerala Pre-Wedding Shoot',
     category: 'pre-wedding',
-    categoryLabel: 'Pre-Wedding & Outdoor Romance',
+    categoryLabel: 'Pre-Wedding Photography',
     imageUrl: '/images/instagram/tj_insta_3.jpg',
     aspectRatio: 'portrait',
-    location: 'Kerala Backwaters & Sunset',
+    location: 'Kerala Backwaters',
     year: '2024',
     client: 'Adithya & Meenakshi',
-    description: 'Love painted by the setting sun across tranquil waters, candid glances, and tender romance.',
-    tags: ['Pre-Wedding', 'Kerala', 'Outdoor', 'Sunset Nuptials'],
+    description: 'An outdoor couple shoot by the water with candid moments and soft evening light.',
+    tags: ['Pre-Wedding', 'Kerala', 'Outdoor', 'Couple'],
     featured: true
   },
   {
     id: 'p4',
-    title: 'Antique Temple Gold & Heirloom Gems',
+    title: 'Jewellery Product Shoot',
     category: 'commercial',
-    categoryLabel: 'Temple Jewelry & Heirloom Gold',
+    categoryLabel: 'Product Photography',
     imageUrl: '/images/gold_jhumka.jpg',
     aspectRatio: 'portrait',
     location: 'Cross Cut Road, Coimbatore',
     year: '2024',
-    client: 'Kongu Heritage Jewellers',
-    description: 'Intricate 22k handmade antique gold craftsmanship, uncut rubies, fresh jasmine, and temple motifs.',
-    tags: ['Commercial', 'Temple Jewelry', 'Heritage Gold', 'Macro'],
+    client: 'Kongu Jewellers',
+    description: 'Close-up product photos of gold jhumkas showing detail, texture and shine.',
+    tags: ['Product', 'Jewellery', 'Close-Up', 'Catalogue'],
     featured: true
   },
   {
     id: 'p5',
-    title: 'Sacred Mandapam & Cultural Rites',
+    title: 'Wedding Rituals at the Mandapam',
     category: 'event',
-    categoryLabel: 'Sacred Rituals & Haldi / Sangeet',
+    categoryLabel: 'Ceremonies & Events',
     imageUrl: '/images/instagram/tj_insta_7_cropped.jpg',
     aspectRatio: 'portrait',
-    location: 'Heritage Mandapam, Tamil Nadu',
+    location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Karthik & Deepa',
-    description: 'Deeply emotional wedding rituals rooted in centuries of culture, thali ceremony, and generational blessings.',
-    tags: ['Mangalyam', 'Mandap', 'Tradition', 'Culture'],
+    description: 'Candid photos of the thali ceremony, akshadhai blessings and family emotions.',
+    tags: ['Thali Ceremony', 'Mandapam', 'Rituals', 'Candid'],
     featured: true
   },
   {
     id: 'p6',
-    title: 'Festive Bridal Silks & Haute Couture',
+    title: 'Saree Fashion Shoot',
     category: 'fashion',
-    categoryLabel: 'Festive & Haute Couture',
-    imageUrl: '/images/instagram/tj_insta_5.jpg',
+    categoryLabel: 'Fashion Photography',
+    imageUrl: '/images/instagram/tj_insta_6.jpg',
     aspectRatio: 'portrait',
-    location: 'Coimbatore Atelier Gallery',
+    location: 'Stories by TJ Studio, Coimbatore',
     year: '2024',
-    client: 'Rhea & Gautham',
-    description: 'Grand Kanjeevaram silk drape and bespoke regal couture celebrating South Indian royal wedding opulence.',
-    tags: ['Couture', 'Silk Saree', 'South Indian', 'Editorial'],
+    client: 'Rhea',
+    description: 'A fashion shoot with dramatic light and shadow to highlight the saree fabric.',
+    tags: ['Fashion', 'Saree', 'Studio', 'Editorial'],
     featured: true
   },
   {
     id: 'p7',
-    title: 'Written in the Stars • Couple Harmony',
+    title: 'Couple Portraits',
     category: 'wedding',
-    categoryLabel: 'Traditional & Royal Weddings',
+    categoryLabel: 'Wedding Photography',
     imageUrl: '/images/instagram/tj_insta_2.jpg',
     aspectRatio: 'portrait',
     location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Siddharth & Ananya',
-    description: 'Tender glances and timeless connection captured in natural diffused morning sunlight.',
-    tags: ['Coimbatore', 'Candid', 'Romantic', 'Couple Portrait'],
+    description: 'Natural, candid couple portraits in soft morning light.',
+    tags: ['Coimbatore', 'Candid', 'Couple Portrait'],
     featured: true
   },
   {
     id: 'p8',
-    title: 'Golden Twilight Backwater Embrace',
+    title: 'Sunset Silhouette Shoot',
     category: 'pre-wedding',
-    categoryLabel: 'Pre-Wedding & Outdoor Romance',
+    categoryLabel: 'Pre-Wedding Photography',
     imageUrl: '/images/instagram/tj_insta_4.jpg',
     aspectRatio: 'portrait',
-    location: 'Kerala Scenic Backwaters',
+    location: 'Kerala Backwaters',
     year: '2024',
     client: 'Adithya & Meenakshi',
-    description: 'Serene water reflections and intimate conversation as dusk settles over coconut palms.',
-    tags: ['Kerala', 'Golden Hour', 'Romantic', 'Fine Art'],
+    description: 'Silhouette photos of the couple against the setting sun.',
+    tags: ['Kerala', 'Golden Hour', 'Silhouette'],
     featured: false
   },
   {
     id: 'p9',
-    title: 'Sacred Thali & Blessings Ceremony',
+    title: 'Reception Couple Portrait',
     category: 'event',
-    categoryLabel: 'Sacred Rituals & Haldi / Sangeet',
+    categoryLabel: 'Ceremonies & Events',
     imageUrl: '/images/instagram/tj_insta_8.jpg',
     aspectRatio: 'portrait',
-    location: 'Traditional Mandapam, Coimbatore',
+    location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Karthik & Deepa',
-    description: 'The sacred holy knot, shower of yellow akshadhai rice, and profound family emotional bonds.',
-    tags: ['Thali', 'Mangalyam', 'Tradition', 'Rituals'],
+    description: 'An evening couple portrait in front of the reception floral arch.',
+    tags: ['Reception', 'Couple', 'Evening'],
     featured: false
   },
   {
     id: 'p10',
-    title: 'A Promise for Eternity',
+    title: 'Engagement Portraits',
     category: 'wedding',
-    categoryLabel: 'Traditional & Royal Weddings',
+    categoryLabel: 'Wedding Photography',
     imageUrl: '/images/instagram/tj_insta_9.jpg',
     aspectRatio: 'portrait',
-    location: 'Coimbatore Heritage Lawns',
+    location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Varun & Swetha',
-    description: 'Under the open southern sky, exchanging lifelong vows amidst joy and joyous laughter.',
-    tags: ['Coimbatore', 'Vows', 'Wedding Nuptials', 'Eternity'],
+    description: 'Couple portraits from the engagement, in colour and black & white.',
+    tags: ['Coimbatore', 'Engagement', 'Couple'],
     featured: false
   },
   {
     id: 'p11',
-    title: 'Timeless Bridal Heirloom Portrait',
+    title: 'Traditional Studio Portrait',
     category: 'portrait',
-    categoryLabel: 'Couture Bridal Portraits',
+    categoryLabel: 'Bridal Portraits',
     imageUrl: '/images/instagram/tj_insta_12.jpg',
     aspectRatio: 'portrait',
     location: 'Stories by TJ Studio, Coimbatore',
     year: '2024',
-    client: 'Divya Nambiar',
-    description: 'Regal bridal gaze, antique maang tikka, and exquisite craftsmanship preserved for generations.',
-    tags: ['Bridal Portrait', 'Maang Tikka', 'Heirloom', 'Studio'],
+    client: 'Divya',
+    description: 'A traditional silk saree portrait with soft studio lighting.',
+    tags: ['Portrait', 'Silk Saree', 'Studio'],
     featured: false
   },
   {
     id: 'p12',
-    title: 'Annapoorna Wedding Heartbeats',
-    category: 'wedding',
-    categoryLabel: 'Traditional & Royal Weddings',
+    title: 'Seemantham Couple Shoot',
+    category: 'event',
+    categoryLabel: 'Ceremonies & Events',
     imageUrl: '/images/instagram/tj_insta_13.jpg',
     aspectRatio: 'portrait',
-    location: 'Annapoorna Heritage Hall, Coimbatore',
+    location: 'Coimbatore, Tamil Nadu',
     year: '2024',
     client: 'Arun & Kavitha',
-    description: 'Every frame holds a heartbeat — genuine South Indian celebration packed with warmth and love.',
-    tags: ['Coimbatore', 'Annapoorna', 'Heartbeats', 'Wedding'],
+    description: 'Couple portraits from a seemantham (baby shower) celebration.',
+    tags: ['Seemantham', 'Baby Shower', 'Couple'],
     featured: false
   }
 ];
@@ -259,212 +292,214 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
 export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'wedding-photography',
-    title: 'Luxury Wedding Photography',
+    title: 'Wedding Photography',
     category: 'wedding',
-    tagline: 'Preserving the reverence, emotions, and majesty of your sacred day.',
-    description: 'Every grand wedding possesses an innate poetry. Our master documentary approach weaves unobtrusive candid emotion with regal, editorial portraits designed to endure for generations.',
+    tagline: 'Every ritual, emotion and family moment from your wedding day.',
+    description: 'We cover your wedding from the morning rituals to the reception, mixing candid photos with posed family and couple portraits.',
     deliverables: [
-      'Comprehensive Multi-Day or Full-Day Master Coverage',
-      'Dual Master Photographers + Dedicated Aerial Drone Pilot',
-      'Hand-retouched High Resolution Heirlooms (800+ Deliverables)',
-      'Handcrafted Italian Leather Master Album (40 Spreads)',
-      'Private Encrypted Cloud Gallery with Unlimited 4K Downloads',
-      '48-Hour Signature Sneak Peek Preview (50 Curation Frames)'
+      'Full-day or multi-day coverage',
+      'Two photographers + drone (where permitted)',
+      '800+ edited high-resolution photos',
+      'Premium printed wedding album (40 pages)',
+      'Online gallery with full-resolution downloads',
+      'Sneak-peek photos within 48 hours'
     ],
     imageUrl: '/images/instagram/tj_insta_1.jpg',
     heroImage: '/images/instagram/tj_insta_1.jpg',
     startingPrice: '$4,500',
-    features: ['Custom Lighting Grid', 'Artisan Retouching', 'Film + Digital Dual Capture', 'Worldwide Travel Ready']
+    features: ['Candid + Traditional', 'Professional Editing', 'Drone Coverage', 'Travel Available']
   },
   {
     id: 'pre-wedding-cinematics',
-    title: 'Pre-Wedding & Destination Romance',
+    title: 'Pre-Wedding Photography',
     category: 'pre-wedding',
-    tagline: 'Cinematic destination love stories against the world’s most scenic wonders.',
-    description: 'Escape to iconic destinations — the canals of Venice, cliffs of Big Sur, or lavender fields of Provence. We curate custom itineraries ensuring effortless chemistry and magazine-worthy imagery.',
+    tagline: 'A relaxed couple shoot at a location you love.',
+    description: 'We help you choose a location, plan outfits and pick the best light, so your pre-wedding photos feel natural and fun.',
     deliverables: [
-      'Up to 8 Hours of Location Immersion & Styling Direction',
-      'Multiple Couture Wardrobe Changes & Moodboards',
-      'Drone Aerial Cinematic Stills & Landscape Framing',
-      '200+ Master Color-Graded Stills in Fine Art Profile',
-      'Deluxe Archival Linen Keepsake Box with 25 Fine-Art Matted Prints'
+      'Up to 8 hours on location',
+      'Multiple outfit changes',
+      'Drone photos (where permitted)',
+      '200+ edited high-resolution photos',
+      '25 printed photos in a keepsake box'
     ],
     imageUrl: '/images/instagram/tj_insta_3.jpg',
     heroImage: '/images/instagram/tj_insta_4.jpg',
     heroPosition: 'center 0%',
     startingPrice: '$2,800',
-    features: ['Location Scouting & Permits', 'Professional Makeup/Styling Partner', 'Sunset & Blue Hour Sessions']
+    features: ['Location Planning', 'Makeup Artist on Request', 'Sunset Sessions']
   },
   {
     id: 'fine-art-portraits',
-    title: 'Fine-Art Editorial Portraits',
+    title: 'Portrait Photography',
     category: 'portrait',
-    tagline: 'Soulful studio and location portraits celebrating identity, grace, and authority.',
-    description: 'Step into our Beverly Hills studio or bespoke location set. Using medium-format gear and master painterly lighting setups, we create portraits reminiscent of timeless European oil paintings.',
+    tagline: 'Bridal, traditional and personal portraits in studio or on location.',
+    description: 'Portrait sessions in our Coimbatore studio or at a location of your choice, with professional lighting and posing guidance.',
     deliverables: [
-      '3-Hour Private Studio or Location Session',
-      'Comprehensive Wardrobe & Creative Direction Consultation',
-      'Master Retouching with Natural Skin Micro-Texture Preservation',
-      '40 Exhibition-Grade High Resolution Digital Files',
-      'One 24x36 Museum Giclée Canvas Print with Archival Certificate'
+      '3-hour studio or location session',
+      'Outfit and styling guidance',
+      'Natural skin retouching',
+      '40 edited high-resolution photos',
+      'One large canvas print'
     ],
     imageUrl: '/images/instagram/tj_insta_12.jpg',
-    heroImage: '/images/instagram/tj_insta_14.jpg',
+    heroImage: '/images/bridal-portrait-red-lehenga.png',
+    heroPosition: 'center 15%',
     startingPrice: '$1,600',
-    features: ['Medium Format 100MP Sensor', 'Custom Broncolor Studio Strobes', 'Print Consultation']
+    features: ['Studio Lighting', 'Posing Guidance', 'Print Options']
   },
   {
     id: 'fashion-editorial',
-    title: 'Fashion & Haute Couture Campaigns',
+    title: 'Fashion Photography',
     category: 'fashion',
-    tagline: 'Defining visual narratives for designers, luxury houses, and style publications.',
-    description: 'We orchestrate runway lookbooks, editorial spreads, and brand billboards that command global attention. Our production team coordinates lighting, sets, model casting, and high-velocity digital workflow.',
+    tagline: 'Outfit and model shoots for designers, boutiques and brands.',
+    description: 'Lookbook, catalogue and social media shoots with planned lighting, styling and a fast editing workflow.',
     deliverables: [
-      'Full-Day Studio or Location Production Crew',
-      'Real-time Tethered Digital Tech Review for Art Directors',
-      'Commercial Usage Licensing & Worldwide Distribution Rights',
-      'Complete Color-Matched Deliverables in CMYK & RGB Color Profiles',
-      'Behind-The-Scenes 4K Video Vignettes for Social Launch'
+      'Full-day studio or location shoot',
+      'Live photo review during the shoot',
+      'Commercial usage rights',
+      'Print-ready and web-ready files',
+      'Behind-the-scenes video clips'
     ],
     imageUrl: '/images/instagram/tj_insta_5.jpg',
     heroImage: '/images/instagram/tj_insta_6.jpg',
     startingPrice: '$5,200',
-    features: ['Tethered Capture Station', 'Full Crew Coordination', 'Commercial Image Rights']
+    features: ['Live Review', 'Full Crew', 'Commercial Rights']
   },
   {
     id: 'luxury-events',
-    title: 'High-Profile Events & Galas',
+    title: 'Event Photography',
     category: 'event',
-    tagline: 'Discreet, polished documentation of prestigious galas and elite gatherings.',
-    description: 'Capturing VIP attendees, atmospheric architectural grandeur, and pivotal onstage speeches without interrupting the flow of your most discerning guests.',
+    tagline: 'Family functions, ceremonies and corporate events.',
+    description: 'Haldi, mehndi, sangeet, seemantham, birthdays and corporate events, covered quietly without interrupting your guests.',
     deliverables: [
-      'Discreet Multi-Photographer Coverage',
-      'Same-Night Press & Media Wire Express Edits (Within 2 Hours)',
-      'Step-and-Repeat VIP Red Carpet Precision Lighting',
-      'Full Archival Gallery with Instant QR Code Guest Access',
-      'Curated Executive Summary Presentation Book'
+      'One or more photographers',
+      'Quick edits of key photos on the same day',
+      'Group and stage photos',
+      'Online gallery with QR code for guests',
+      'Printed event photo book'
     ],
     imageUrl: '/images/instagram/tj_insta_7_cropped.jpg',
     heroImage: '/images/instagram/tj_insta_13.jpg',
     startingPrice: '$3,200',
-    features: ['Low-Light Specialists', 'Press Deliverables', 'Discreet Etiquette Protocol']
+    features: ['Low-Light Coverage', 'Same-Day Edits', 'Group Photos']
   },
   {
     id: 'commercial-product',
-    title: 'Commercial, Product & Architecture',
+    title: 'Product Photography',
     category: 'commercial',
-    tagline: 'Precision imagery for luxury timepieces, spirits, and flagship architectural spaces.',
-    description: 'Flawless focus stacking, controlled reflections, and chromatic balance designed to elevate product perceived value and brand prestige on print catalogues and global digital campaigns.',
+    tagline: 'Clear, detailed photos of your products for print and online.',
+    description: 'Jewellery, clothing and other product photos with controlled lighting, accurate colours and clean backgrounds.',
     deliverables: [
-      'Focus-Stacked High-Definition Composite Imagery',
-      'Clean Alpha Clipping Paths & Transparent Background Exports',
-      '3D-Grade Surface Polish and Micro-Dust Cleaning Retouching',
-      'Unrestricted Global Commercial Copyright Transfer',
-      'Multiple Crop Ratios for Omni-Channel E-Commerce & Billboard'
+      'High-detail product photos',
+      'White or transparent background versions',
+      'Dust and blemish clean-up',
+      'Full commercial usage rights',
+      'Crops for websites, marketplaces and print'
     ],
     imageUrl: '/images/gold_jhumka.jpg',
     heroImage: '/images/temple-jewelry-authentic.jpg',
     heroPosition: 'center 40%',
     startingPrice: '$2,500',
-    features: ['Macro Specialist Optics', 'Focus Stacking Technique', 'Worldwide Perpetual Rights']
+    features: ['Close-Up Detail', 'Accurate Colours', 'E-commerce Ready']
   }
 ];
 
 export const PACKAGES_DATA: PackageTier[] = [
   {
     id: 'silver',
-    name: 'Silver Heritage',
-    badge: 'Essential Elegance',
-    tagline: 'Ideal for intimate nuptials, boutique elopements & select portrait milestones.',
+    name: 'Silver',
+    badge: 'Essential',
+    tagline: 'For small weddings, receptions and single-day events.',
     price: '$2,900',
     originalPrice: '$3,400',
-    duration: '6 Hours Consecutive Coverage',
-    photographers: '1 Principal Master Photographer',
-    editedPhotos: '350+ Signature Color-Graded Stills',
-    turnaroundTime: '3-4 Weeks Final Delivery',
+    duration: '6 Hours Coverage',
+    photographers: '1 Lead Photographer',
+    editedPhotos: '350+ Edited Photos',
+    turnaroundTime: '3-4 Weeks Delivery',
     isPopular: false,
-    idealFor: 'Intimate Ceremonies, Receptions & Elopements',
+    idealFor: 'Small Ceremonies, Receptions & Engagements',
     includes: [
-      'Comprehensive 6 Hours of On-Location Coverage',
-      'One Lead Master Photographer with Dual Dual-Slot Cameras',
-      '350+ High-Resolution, Watermark-Free Heirlooms',
-      'Private Encrypted Online Gallery with 5-Year Hosting',
-      'Full Digital Print Release Rights (Personal Use)',
-      'Signature 48-Hour Highlight Preview (25 Curated Frames)',
-      'Pre-Event Timeline & Lighting Consultation'
+      '6 hours of coverage',
+      'One lead photographer',
+      '350+ edited high-resolution photos',
+      'Online gallery (5-year hosting)',
+      'Print rights for personal use',
+      '25 preview photos within 48 hours',
+      'Pre-event planning call'
     ]
   },
   {
     id: 'gold',
-    name: 'Gold Opulence',
-    badge: 'Most Revered',
-    tagline: 'The gold standard in luxury wedding and event visual storytelling.',
+    name: 'Gold',
+    badge: 'Most Popular',
+    tagline: 'Our most-booked package for full wedding days.',
     price: '$4,800',
     originalPrice: '$5,600',
-    duration: '10 Hours Comprehensive Coverage',
-    photographers: '2 Master Photographers + Drone Cinematographer',
-    editedPhotos: '650+ Master Hand-Retouched Stills',
-    turnaroundTime: '2-3 Weeks Final Delivery',
+    duration: '10 Hours Coverage',
+    photographers: '2 Photographers + Drone',
+    editedPhotos: '650+ Edited Photos',
+    turnaroundTime: '2-3 Weeks Delivery',
     isPopular: true,
-    idealFor: 'Full-Scale Grand Weddings & Gala Evenings',
+    idealFor: 'Full Wedding Days & Large Events',
     includes: [
-      '10 Hours of Uninterrupted Multi-Angle Coverage',
-      'Primary Creative Director + Associate Lead Photographer',
-      'FAA-Licensed Drone Aerial Stills (Weather & Venue Permitted)',
-      'Complimentary 2-Hour Golden Hour Pre-Wedding Session',
-      '650+ Meticulously Retouched Images in Signature Palette',
-      'Handmade 12x12 Italian Linen Heirloom Album (30 Spreads)',
-      'Two Matching 8x8 Parent Companion Albums',
-      'Encrypted Cloud Gallery with Unlimited High-Res Downloads',
-      'Express 48-Hour Preview Suite (50 Curated Stills)'
+      '10 hours of coverage',
+      'Lead photographer + second photographer',
+      'Drone photos (weather and venue permitting)',
+      'Free 2-hour pre-wedding shoot',
+      '650+ edited high-resolution photos',
+      '12x12 wedding album (30 pages)',
+      'Two 8x8 albums for parents',
+      'Online gallery with full-resolution downloads',
+      '50 preview photos within 48 hours'
     ]
   },
   {
     id: 'platinum',
-    name: 'Platinum Sovereign',
-    badge: 'The Royal Bespoke',
-    tagline: 'An all-inclusive visual empire capturing multi-day celebrations worldwide.',
+    name: 'Platinum',
+    badge: 'Complete Coverage',
+    tagline: 'Complete coverage for multi-day weddings and destination events.',
     price: '$8,500',
     originalPrice: '$10,200',
-    duration: 'Multi-Day / Unlimited Hours Coverage',
-    photographers: '3 Master Photographers + Aerial + Digital Retoucher',
-    editedPhotos: '1,100+ Gallery Masterworks',
-    turnaroundTime: '10-Day Priority Expedited Delivery',
+    duration: 'Multi-Day Coverage',
+    photographers: '3 Photographers + Drone + On-Site Editor',
+    editedPhotos: '1,100+ Edited Photos',
+    turnaroundTime: '10-Day Priority Delivery',
     isPopular: false,
-    idealFor: 'Destination Multi-Day Celebrations & Royal Weddings',
+    idealFor: 'Multi-Day & Destination Weddings',
     includes: [
-      'Full Multi-Day Coverage: Welcome Dinner, Wedding Day & Farewell Brunch',
-      'Entire Master Ensemble: Lead Director, 2 Photographers, Drone Pilot & On-Site Retoucher',
-      'Destination Travel Fees Included Worldwide',
-      'Complimentary Fine-Art Sunset Engagement Session (Any Global City)',
-      '1,100+ Museum-Grade Finished Stills with Advanced Beauty Retouching',
-      'Grand 14x14 Bespoke Italian Full-Grain Leather Master Album (50 Spreads)',
-      'Four Custom Hardcover Parent Albums + 10 Fine Art Matted Prints',
-      'Personalized Wooden Keepsake Box with Engraved 24K Gold USB Drive',
-      'Same-Day Evening Slideshow Preview for Gala Reception'
+      'Multi-day coverage: pre-wedding events, wedding day and reception',
+      'Full team: lead photographer, 2 photographers, drone pilot and on-site editor',
+      'Travel included for destination events',
+      'Free pre-wedding shoot at a location of your choice',
+      '1,100+ edited high-resolution photos',
+      '14x14 premium leather album (50 pages)',
+      'Four parent albums + 10 framed prints',
+      'Wooden keepsake box with USB drive',
+      'Same-day slideshow at the reception'
     ]
   }
 ];
 
+// NOTE: placeholder testimonials from the original template — replace with real client reviews.
 export const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: 't1',
-    clientName: 'Lady Genevieve & Lord Alistair Vance',
-    roleOrEvent: 'Grand Wedding at Villa d’Este, Lake Como',
+    clientName: 'Genevieve & Alistair Vance',
+    roleOrEvent: 'Wedding at Lake Como',
     date: 'September 2024',
     rating: 5,
-    quote: 'STORIES BY TJ did not just photograph our wedding — they immortalized our emotions into timeless Renaissance works of art. Looking through our Italian leather album brought us and our families to tears. Every frame feels effortless, regal, and deeply personal.',
+    quote: 'Stories by TJ captured every emotion of our wedding day. Looking through our album brought our families to tears. Every photo feels natural and personal.',
     avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
     weddingLocation: 'Lake Como, Italy',
     photoUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 't2',
-    clientName: 'Sophia Chen-Rothschild & Marcus Rothschild',
-    roleOrEvent: 'Château de Chantilly Nuptials',
+    clientName: 'Sophia & Marcus Rothschild',
+    roleOrEvent: 'Wedding in Chantilly',
     date: 'June 2024',
     rating: 5,
-    quote: 'From our first consultation in their Beverly Hills suite to the final delivery in Paris, the level of professionalism and artistic finesse was peerless. They handled our 400-guest gala with supreme discretion while capturing the most intimate glances.',
+    quote: 'From the first meeting to the final delivery, the team was professional and easy to work with. They handled our 400-guest wedding calmly and still caught all the small, candid moments.',
     avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
     weddingLocation: 'Chantilly, France',
     photoUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80'
@@ -472,23 +507,23 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: 't3',
     clientName: 'Alexander & Elena Montgomery',
-    roleOrEvent: 'Tuscan Estate Multi-Day Celebration',
+    roleOrEvent: 'Multi-Day Wedding Celebration',
     date: 'August 2024',
     rating: 5,
-    quote: 'The team’s mastery over natural light and composition is unmatched. We booked the Platinum Sovereign package and having the on-site retoucher produce a live preview at our dinner stunned all our international guests. Simply phenomenal.',
+    quote: 'Their use of natural light and composition is excellent. We booked the Platinum package, and the same-day slideshow at our reception surprised all our guests.',
     avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
-    weddingLocation: 'Val d’Orcia, Tuscany',
+    weddingLocation: 'Tuscany, Italy',
     photoUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 't4',
     clientName: 'Valerie K. Moreau',
-    roleOrEvent: 'Creative Director, Moreau Paris Haute Joaillerie',
+    roleOrEvent: 'Jewellery Brand Owner',
     date: 'November 2024',
     rating: 5,
-    quote: 'Capturing diamond jewelry and high-complication watches requires an almost surgical command of light and reflection. Stories by TJ delivered campaign visuals that helped our holiday collection sell out in 72 hours. Our permanent studio partner.',
+    quote: 'Photographing jewellery needs careful control of light and reflections. Stories by TJ delivered product photos that helped our festive collection sell out quickly.',
     avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
-    weddingLocation: 'Beverly Hills / Geneva',
+    weddingLocation: 'Product Shoot',
     photoUrl: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80'
   }
 ];
@@ -498,7 +533,7 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
     id: 'ws-1',
     slug: 'siddharth-and-ananya-coimbatore',
     couple: 'Siddharth & Ananya',
-    title: 'Written in the Stars • Kongu Heritage Wedding in Coimbatore',
+    title: 'A Kongu Wedding in Coimbatore',
     date: 'November 8, 2024',
     location: 'Coimbatore, Tamil Nadu',
     coverImage: '/images/instagram/tj_insta_1.jpg',
@@ -508,18 +543,18 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
       '/images/instagram/tj_insta_9.jpg',
       '/images/instagram/tj_insta_10.jpg',
     ],
-    synopsis: 'Adorned in bespoke pure Kanjeevaram silk drapes and white traditional veshti, Siddharth & Ananya exchanged sacred vows under floral garlands in Coimbatore, surrounded by warm familial blessings and golden hour radiance.',
-    ceremonyDetails: 'Traditional Kongu Wedding • 35mm Master Film Grade • Candid Family Emotions • 600 Guests',
-    quote: 'Stories by TJ captured our wedding not just as photos, but as pure poetry. Every laugh, prayer, and tear of happiness was documented with unforgettable warmth.',
-    vibe: 'Pure South Indian Heritage, Kanjeevaram Silks, Candid Emotions'
+    synopsis: 'Dressed in a Kanjeevaram silk saree and a white veshti, Siddharth & Ananya were married in Coimbatore, surrounded by family and friends.',
+    ceremonyDetails: 'Traditional Kongu Wedding • Candid & Traditional Photos • 600 Guests',
+    quote: 'Stories by TJ captured every laugh, prayer and happy tear. The photos are full of warmth and we love them.',
+    vibe: 'South Indian Tradition, Silk Sarees, Candid Moments'
   },
   {
     id: 'ws-2',
     slug: 'adithya-and-meenakshi-kerala-sunset',
     couple: 'Adithya & Meenakshi',
-    title: 'Love Painted by Sunset • Backwater Nuptials & Romance',
+    title: 'A Sunset Wedding in Kerala',
     date: 'July 8, 2024',
-    location: 'Kerala Scenic Backwaters',
+    location: 'Kerala Backwaters',
     coverImage: '/images/instagram/tj_insta_3.jpg',
     gallery: [
       '/images/instagram/tj_insta_3.jpg',
@@ -527,18 +562,18 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
       '/images/instagram/tj_insta_11.jpg',
       '/images/instagram/tj_insta_12.jpg',
     ],
-    synopsis: 'Surrounded by tranquil palm trees and shimmering waters, Adithya and Meenakshi celebrated their intimate vows bathed in the amber glow of sunset, with floating water lanterns and soulful acoustic melodies.',
-    ceremonyDetails: 'Sunset Mandapam • Golden Hour Aesthetics • Intimate Ceremony • 250 Guests',
-    quote: 'We wanted organic intimacy rather than stiff poses. TJ understood our love and delivered heirloom frames that our families will cherish forever.',
-    vibe: 'Sunset Romance, Kerala Waterways, Warm Ambient Film Tone'
+    synopsis: 'Adithya and Meenakshi had a small wedding by the backwaters, with palm trees, floating lamps and evening sunlight.',
+    ceremonyDetails: 'Outdoor Ceremony • Golden Hour Photos • 250 Guests',
+    quote: 'We wanted natural photos, not stiff poses. TJ understood us and gave us photos our families will treasure.',
+    vibe: 'Outdoor, Sunset Light, Warm Colours'
   },
   {
     id: 'ws-3',
     slug: 'karthik-and-deepa-mandapam-grandeur',
     couple: 'Karthik & Deepa',
-    title: 'Cultural Rites & Mangalyam Sutra • Temple Heritage Vows',
+    title: 'A Traditional Temple Wedding',
     date: 'November 20, 2024',
-    location: 'Coimbatore Heritage Mandapam',
+    location: 'Coimbatore, Tamil Nadu',
     coverImage: '/images/instagram/tj_insta_5.jpg',
     gallery: [
       '/images/instagram/tj_insta_5.jpg',
@@ -546,55 +581,56 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
       '/images/instagram/tj_insta_7.jpg',
       '/images/instagram/tj_insta_8.jpg',
     ],
-    synopsis: 'A celebration rooted in authentic Tamil culture, featuring ancient nadaswaram melodies, vibrant akshadhai blessings, handmade antique temple gold jewelry, and divine thali tying moments.',
-    ceremonyDetails: 'Sacred Temple Mandap • Nadaswaram Symphony • 400 Family & Friends • Authentic Kongu Cuisine',
-    quote: 'The bridal portraits and the exact second the Mangalyam was tied gave us chills. Stories by TJ are true masters of emotional visual storytelling.',
-    vibe: 'Sacred Mandapam Glow, Temple Jewelry, Royal Kongu Tradition'
+    synopsis: 'A traditional Tamil wedding with nadaswaram music, akshadhai blessings and the thali ceremony.',
+    ceremonyDetails: 'Temple Mandapam • Nadaswaram • 400 Guests',
+    quote: 'The bridal portraits and the thali-tying moment were captured perfectly. Stories by TJ are great at capturing real emotions.',
+    vibe: 'Temple Wedding, Traditional Jewellery, Kongu Customs'
   }
 ];
 
+// NOTE: team names, photos and bios are placeholders from the original template — replace with the real team.
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'tm-1',
     name: 'TJ',
-    role: 'Founder & Principal Visual Storyteller',
-    experience: '14+ Years in Wedding & Fine-Art Cinematics',
-    bio: 'Renowned for emotional documentary storytelling, natural sunlit portraits, and heartfelt candid intimacy. TJ has traveled across 22 countries capturing sacred vows and royal celebrations.',
+    role: 'Founder & Lead Photographer',
+    experience: '14+ Years in Wedding Photography',
+    bio: 'Known for candid storytelling, natural-light portraits and capturing real emotions. TJ has photographed weddings and events across 4 countries.',
     imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
-    specialty: ['Destination Weddings', 'Golden Hour Romances', 'Emotional Candids'],
-    favoriteGear: 'Sony A1 & Leica M11 with 35mm & 85mm G-Master',
-    instagram: '@storiesbytj'
+    specialty: ['Wedding Photography', 'Couple Portraits', 'Candid Moments'],
+    favoriteGear: 'Sony A1 & Leica M11 with 35mm & 85mm lenses',
+    instagram: '@stories_by_tj'
   },
   {
     id: 'tm-2',
     name: 'Valentina Rossi-Morales',
-    role: 'Senior Master Wedding Photographer',
-    experience: '12 Years Capturing Destination Nuptials',
-    bio: 'Former Vogue Italia photojournalist with an uncanny instinct for micro-expressions, tender glances, and the organic emotional pulse of celebratory gatherings.',
+    role: 'Senior Wedding Photographer',
+    experience: '12 Years in Wedding Photography',
+    bio: 'A photojournalist with a great eye for expressions, quiet glances and natural moments during celebrations.',
     imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
-    specialty: ['Emotional Candid Moments', 'Bridal Couture', 'Destination Scouting'],
-    favoriteGear: 'Sony A1 with 50mm f/1.2 GM & 85mm f/1.4 GM',
+    specialty: ['Candid Photography', 'Bridal Portraits', 'Location Scouting'],
+    favoriteGear: 'Sony A1 with 50mm f/1.2 & 85mm f/1.4',
     instagram: '@valentinarossi.lens'
   },
   {
     id: 'tm-3',
     name: 'Julian Thorne',
-    role: 'Lead Commercial & Fashion Director',
-    experience: '11 Years in High Fashion & Campaign Production',
-    bio: 'Renowned for his razor-sharp editorial geometry and dramatic lighting mastery, Julian orchestrates our luxury commercial campaigns and high-profile fashion editorials.',
+    role: 'Fashion & Product Photographer',
+    experience: '11 Years in Fashion & Product Photography',
+    bio: 'Specialises in studio lighting and clean compositions for fashion shoots and product photography.',
     imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80',
-    specialty: ['Haute Couture', 'High-Speed Strobe Sync', 'Architectural Stills'],
-    favoriteGear: 'Canon EOS R5C & Broncolor Para 222 Reflector',
+    specialty: ['Fashion Photography', 'Studio Lighting', 'Product Photography'],
+    favoriteGear: 'Canon EOS R5C & Broncolor studio lights',
     instagram: '@julianthorne.studio'
   },
   {
     id: 'tm-4',
     name: 'Seraphina Kovač',
-    role: 'Master Retoucher & Color Science Specialist',
-    experience: '9 Years in Fine Art Print & Color Grading',
-    bio: 'Every image that departs Stories by TJ passes through our color-calibrated digital atelier, ensuring natural skin luminescence and archival museum permanence.',
+    role: 'Photo Editor & Colour Specialist',
+    experience: '9 Years in Photo Editing & Colour Grading',
+    bio: 'Edits and colour-corrects every photo we deliver, keeping skin tones natural and colours accurate for print.',
     imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
-    specialty: ['Frequency Separation', 'Archival Color Matching', 'Custom LUTs'],
+    specialty: ['Retouching', 'Colour Correction', 'Print Preparation'],
     favoriteGear: 'EIZO ColorEdge 4K & Wacom Cintiq Pro 32',
     instagram: '@seraphina.retouch'
   }
@@ -604,9 +640,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'bp-1',
     slug: 'golden-hour-lighting-secrets-for-luxury-weddings',
-    title: 'The Alchemy of the Golden Hour: How We Sculpt Sunlight into Heirlooms',
-    excerpt: 'Discover why the 35 minutes surrounding dusk yield the most intoxicating wedding portraits, and how to structure your timeline for effortless romance.',
-    category: 'Masterclass & Tips',
+    title: 'Golden Hour: How to Get the Best Light for Your Wedding Photos',
+    excerpt: 'Why the hour before sunset gives the most flattering portraits, and how to plan your wedding schedule around it.',
+    category: 'Photography Tips',
     readTime: '6 min read',
     date: 'October 12, 2024',
     author: {
@@ -615,55 +651,55 @@ export const BLOG_POSTS: BlogPost[] = [
       avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80'
     },
     coverImage: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Golden Hour', 'Lighting Secrets', 'Wedding Timeline', 'Fine Art'],
+    tags: ['Golden Hour', 'Lighting', 'Wedding Schedule', 'Portraits'],
     content: [
-      'There is a brief, mystical window during each rotation of the Earth when the sun descends to twelve degrees above the horizon. The harshness of direct midday rays gives way to a honeyed, diffusion of atmospheric amber that wraps effortlessly around couture veils and silken trains.',
-      'At Stories by TJ Studio, we never leave this sublime window to chance. During our pre-wedding site curation, we map the solar azimuth and topographic contours using geospatial light calculators.',
-      'We advise couples to design a 45-minute pause between the sacred ceremony and the reception entrance. This becomes your sanctuary — away from the flurry of well-wishers, allowing you to breathe, connect, and let our lenses capture raw authentic adoration.',
-      'Combine this with gentle backlighting and a wide-open f/1.2 aperture, and the background melts into an impressionist wash of gold, rendering your love story genuinely eternal.'
+      'Shortly before sunset, the sun sits low in the sky. Harsh midday light turns soft and warm, which flatters skin tones and brings out the colours in silk sarees and jewellery.',
+      'At Stories by TJ, we plan for this light in advance. Before the wedding, we visit the venue and check where and when the best light will fall.',
+      'We suggest keeping a 30–45 minute break between the ceremony and the reception for couple portraits. It gives you time to relax away from the crowd while we take natural, unhurried photos.',
+      'With soft backlight and a wide aperture, the background blurs into a warm glow and the couple stands out clearly — simple, beautiful portraits you will love for years.'
     ]
   },
   {
     id: 'bp-2',
     slug: 'curating-your-heirloom-wedding-album',
-    title: 'Beyond the Digital Screen: The Indelible Magic of Handcrafted Italian Leather Albums',
-    excerpt: 'In an ephemeral digital world where files vanish into hard drives, tangible fine-art albums serve as the tactile soul of your family legacy.',
-    category: 'Heirlooms & Craft',
+    title: 'Why a Printed Wedding Album Is Still Worth It',
+    excerpt: 'Digital files are easy to lose. A well-made printed album keeps your wedding photos safe and easy to enjoy for years.',
+    category: 'Albums & Prints',
     readTime: '5 min read',
     date: 'September 28, 2024',
     author: {
       name: 'Seraphina Kovač',
-      role: 'Color Science Specialist',
+      role: 'Photo Editor',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80'
     },
     coverImage: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Heirloom Albums', 'Italian Leather', 'Archival Prints', 'Legacy'],
+    tags: ['Wedding Albums', 'Printing', 'Photo Storage'],
     content: [
-      'Digital cloud storage is magnificent for sharing instant teasers with distant friends, but it cannot replicate the weighty, sensory gravity of unboxing a 14x14 full-grain leather heirloom.',
-      'Each Stories by TJ album is hand-bound by master artisans using vegetable-tanned Italian calfskin, micro-stitched with bonded linen thread, and printed upon 100% cotton rag archival paper rated for 200+ years without fading.',
-      'When you turn thick lay-flat spreads with your children and grandchildren decades from now, the textures, contrast, and emotions of your vows will radiate with the exact brilliance they held on day one.',
-      'An album is not an expense — it is the inaugural heirloom of your dynasty.'
+      'Online galleries are great for sharing photos quickly with friends and family, but files on phones and hard drives are easy to forget or lose.',
+      'Our albums are printed on high-quality archival paper and bound with durable covers, so the photos keep their colour and detail for many years.',
+      'Sitting down with family and turning the pages of a printed album is a very different experience from scrolling on a screen.',
+      'An album is the simplest way to make sure your wedding photos are seen and enjoyed, not just stored.'
     ]
   },
   {
     id: 'bp-3',
     slug: 'destination-wedding-logistics-lake-como-to-paris',
-    title: 'The Destination Nuptials Blueprint: Effortless Logistics Across Europe',
-    excerpt: 'Essential advice for couples planning dream nuptials in Lake Como, the Amalfi Coast, Paris, or Santorini without logistical turbulence.',
-    category: 'Destination Guides',
+    title: 'Planning a Destination Wedding Shoot',
+    excerpt: 'Practical tips for couples planning a wedding or pre-wedding shoot away from home.',
+    category: 'Planning Guides',
     readTime: '8 min read',
     date: 'August 19, 2024',
     author: {
       name: 'Valentina Rossi-Morales',
-      role: 'Master Photographer',
+      role: 'Senior Photographer',
       avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80'
     },
     coverImage: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Destination Wedding', 'Lake Como', 'Travel Guide', 'European Venues'],
+    tags: ['Destination Wedding', 'Planning', 'Travel'],
     content: [
-      'Planning a celebration across oceans is exhilarating, but Italian and French historic heritage villas require specific permits, noise curfews, and dock reservation logistics.',
-      'We always recommend hiring a local destination planner fluent in both regional dialects and municipal regulations. In historic venues like Lake Como, water transfers are paramount — booking classic wooden motorboats like a Cantiere Ernesto Riva guarantees dramatic arrivals and effortless transit between hotels and reception lawns.',
-      'Furthermore, schedule an intimate rehearsal or pre-wedding shoot 48 hours prior. This allows you to acclimatize to local time zones, unwind, and familiarize yourselves with our unobtrusive shooting style before the main gala commences.'
+      'A wedding away from home is exciting, but venues, permits and travel need careful planning.',
+      'We recommend working with a local planner who knows the venues and rules. Check photography permissions and timing restrictions early.',
+      'Plan a short pre-wedding shoot a day or two before the event. It helps you get comfortable in front of the camera and gives us time to learn the location.'
     ]
   }
 ];
@@ -671,53 +707,53 @@ export const BLOG_POSTS: BlogPost[] = [
 export const PROCESS_STEPS = [
   {
     step: '01',
-    title: 'Private Consultation',
-    subtitle: 'Vision & Chemistry Alignment',
+    title: 'Consultation',
+    subtitle: 'Understanding Your Needs',
     imageUrl: '/images/instagram/tj_insta_10.jpg',
-    description: 'We convene at our Coimbatore gallery or virtual video session to understand your family traditions, temple timings, muhurtham schedules, and bespoke styling preferences.'
+    description: 'We meet at our Coimbatore studio or on a video call to discuss your event, family traditions, muhurtham timings and the style of photos you like.'
   },
   {
     step: '02',
-    title: 'Mandap & Light Scouting',
-    subtitle: 'Lighting Maps & Temple Prep',
+    title: 'Planning & Venue Check',
+    subtitle: 'Lighting & Shot Planning',
     imageUrl: '/images/instagram/tj_insta_3.jpg',
-    description: 'We coordinate with your event decor team, analyze mandap lighting angles, and craft customized camera plans for every auspicious ceremony.'
+    description: 'We coordinate with your decor team, check the venue lighting and plan the key shots for every ritual.'
   },
   {
     step: '03',
-    title: 'The Sacred Nuptials',
-    subtitle: 'Unobtrusive Master Direction',
+    title: 'The Event Day',
+    subtitle: 'Candid & Planned Coverage',
     imageUrl: '/images/instagram/tj_insta_1.jpg',
-    description: 'Our team captures your celebrations with fluid grace — guiding royal bridal portraits while letting genuine emotional moments and rituals unfold undisturbed.'
+    description: 'We capture the rituals and candid moments quietly, and guide you through couple and family portraits.'
   },
   {
     step: '04',
-    title: 'Artisan Heirloom Delivery',
-    subtitle: 'Fine-Art Grading & Handcrafted Albums',
+    title: 'Editing & Delivery',
+    subtitle: 'Edited Photos & Albums',
     imageUrl: '/images/instagram/tj_insta_6.jpg',
-    description: 'Every frame is individually color-graded with our signature film warmth and preserved in bespoke flush-mount handcrafted albums.'
+    description: 'Every photo is edited and colour-corrected, then delivered in an online gallery and a printed album.'
   }
 ];
 
 export const WHY_CHOOSE_US = [
   {
     icon: 'Camera',
-    title: 'Professional Mastery',
-    description: 'Over 16 years of international expertise with flagship medium-format sensors, dual backup protocols, and worldwide travel readiness.'
+    title: 'Experienced Photographers',
+    description: 'Years of wedding and event experience, professional cameras, backup equipment and travel-ready teams.'
   },
   {
     icon: 'Sparkles',
-    title: 'Creative Storytelling',
-    description: 'We transcend standard snapshots to author visual poetry — blending cinematic photojournalism with timeless haute-couture fashion framing.'
+    title: 'Candid Storytelling',
+    description: 'We go beyond posed photos and capture the real moments and emotions of your day.'
   },
   {
     icon: 'Sliders',
-    title: 'Premium Hand-Retouching',
-    description: 'Every deliverable receives bespoke micro-texture skin retouching and custom analog-inspired color calibration. Never harsh batch presets.'
+    title: 'Careful Editing',
+    description: 'Every photo is edited by hand with natural skin tones and consistent colours — no harsh filters.'
   },
   {
     icon: 'Gem',
-    title: 'Personalized VIP Experience',
-    description: 'Bespoke timelines, private concierge communication, Italian leather heirloom curation, and an experience crafted purely around your peace of mind.'
+    title: 'Personal Service',
+    description: 'A planned timeline, direct communication with the photographer and help with your album design.'
   }
 ];

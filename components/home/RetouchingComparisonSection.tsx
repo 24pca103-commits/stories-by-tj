@@ -38,8 +38,8 @@ export default function RetouchingComparisonSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
           kicker="The Alchemy of Color"
-          title="Master Retouching & Film Color Grading"
-          subtitle="Drag the slider to discover our proprietary European fine-art grading process: turning raw sensor captures into timeless, painterly heirlooms."
+          title="Photo Editing & Colour Correction"
+          subtitle="Drag the slider to compare an unedited photo with our final edit — balanced colours, natural skin tones and better contrast."
         />
 
         {/* Comparison Showcase Container */}
@@ -52,7 +52,7 @@ export default function RetouchingComparisonSection() {
             </div>
             <div className="flex items-center space-x-2 text-[#A5282C] font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Right: Stories by TJ 35mm Master Film Grade</span>
+              <span>Right: Final edited photo</span>
             </div>
           </div>
 
@@ -74,14 +74,14 @@ export default function RetouchingComparisonSection() {
 
             <div className="absolute top-3 right-3 sm:top-5 sm:right-5 z-30 px-2 sm:px-3.5 py-1 sm:py-1.5 bg-[#A5282C]/95 backdrop-blur-md border border-white/25 text-white text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-white" />
-              <span>TJ Master Film Grade</span>
+              <span>Edited Photo</span>
             </div>
 
             {/* Layer 1: "Graded" Masterpiece (Full Image Behind - Right Side Revealed) */}
             <div className="absolute inset-0">
               <Image
                 src="/images/instagram/tj_insta_1.jpg"
-                alt="Stories by TJ Signature Master Grade"
+                alt="Edited photo by Stories by TJ"
                 fill
                 priority
                 sizes="(max-width: 1200px) 100vw, 1100px"
@@ -139,7 +139,7 @@ export default function RetouchingComparisonSection() {
                 <h4 className="font-serif text-base text-[#171717] font-medium">Authentic Skin Tonality</h4>
               </div>
               <p className="text-xs text-[#5C5751] leading-relaxed">
-                Micro-contrast balancing and velvety skin tones inspired by traditional European darkroom chemistry.
+                Natural, even skin tones with gentle contrast.
               </p>
             </div>
 
@@ -156,10 +156,10 @@ export default function RetouchingComparisonSection() {
             <div className="p-6 bg-[#FAF8F5] border border-[#EAE4DC] space-y-2 hover:border-[#A5282C] transition-colors">
               <div className="flex items-center space-x-2 text-[#A5282C]">
                 <CheckCircle2 className="w-4 h-4" />
-                <h4 className="font-serif text-base text-[#171717] font-medium">Couture Magazine Polish</h4>
+                <h4 className="font-serif text-base text-[#171717] font-medium">Detailed Retouching</h4>
               </div>
               <p className="text-xs text-[#5C5751] leading-relaxed">
-                Every wedding story image receives bespoke frequency separation and non-destructive architectural straightening.
+                Every photo is cleaned up and straightened, keeping it natural and true to life.
               </p>
             </div>
           </div>

@@ -16,9 +16,9 @@ export default function CategoriesSection() {
         {/* Header */}
         <div className="mb-12">
           <SectionHeading
-            kicker="Disciplines of Mastery"
-            title="Curated Photography Collections"
-            subtitle="From traditional royal weddings to intimate pre-weddings, discover our signature storytelling disciplines."
+            kicker="What We Photograph"
+            title="Our Photography Services"
+            subtitle="Weddings, pre-weddings, portraits, events and more — photographed with care."
           />
         </div>
 
@@ -108,7 +108,7 @@ export default function CategoriesSection() {
                           href={category.path}
                           className="inline-flex items-center space-x-2 px-5 py-2.5 sm:px-6 sm:py-3 bg-[#FAF8F5] text-[#171717] hover:bg-[#A5282C] hover:text-white text-xs uppercase tracking-[0.22em] font-semibold transition-all shadow-lg group cursor-pointer"
                         >
-                          <span>Explore Discipline</span>
+                          <span>View Photos</span>
                           <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                         </Link>
                       </div>
@@ -118,6 +118,17 @@ export default function CategoriesSection() {
               </div>
             );
           })}
+        </div>
+
+        {/* Link to the full list of 18 event types on the Services page */}
+        <div className="mt-10 text-center">
+          <Link
+            href="/services#events"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-semibold transition-colors shadow-md"
+          >
+            View All 18 Photography Services
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
       </div>
     </section>

@@ -12,7 +12,7 @@ const HERO_SLIDES = [
   {
     image: '/images/instagram/tj_insta_1.jpg',
     focus: 'center 30%',
-    title: 'Written in the Stars • Sacred Vows',
+    title: 'Kongu Wedding',
     location: 'Coimbatore, Tamil Nadu',
     coordinates: '11.0434° N, 76.9214° E',
     genre: 'South Indian Wedding Stories',
@@ -20,26 +20,26 @@ const HERO_SLIDES = [
   {
     image: '/images/instagram/tj_insta_5.jpg',
     focus: 'center 38%',
-    title: 'The Royal Kongu Heritage Union',
+    title: 'Studio Portrait',
     location: 'Coimbatore, Tamil Nadu',
     coordinates: '11.0431° N, 76.9237° E',
-    genre: 'Couture Bridal Portrait',
+    genre: 'Portrait Photography',
   },
   {
     image: '/images/instagram/tj_insta_14.jpg',
     focus: 'center 8%',
     title: 'Bridal Mirror Moments',
-    location: 'Coimbatore Atelier Gallery',
+    location: 'Stories by TJ Studio',
     coordinates: '11.0431° N, 76.9237° E',
     genre: 'Traditional Bridal Story',
   },
   {
     image: '/images/instagram/tj_insta_6.jpg',
     focus: 'center 26%',
-    title: 'Ethereal Couture & Heirloom Silk',
-    location: 'Coimbatore Atelier Gallery',
+    title: 'Saree Fashion Shoot',
+    location: 'Stories by TJ Studio',
     coordinates: '11.0431° N, 76.9237° E',
-    genre: 'Couture South Indian Heirloom',
+    genre: 'Fashion Photography',
   },
 ];
 
@@ -143,7 +143,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.55 }}
           className="mt-4 sm:mt-8 px-1 sm:px-0 text-[13px] sm:text-base md:text-lg text-neutral-100 font-light max-w-2xl mx-auto leading-relaxed tracking-wide drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]"
         >
-          Every photograph tells an enduring story of human connection. We document intimate destination celebrations, sacred vows, and timeless family heirlooms across the world&apos;s most romantic landscapes.
+          Every photograph tells an enduring story of human connection. We photograph weddings, family functions and portraits across Tamil Nadu and beyond.
         </motion.p>
 
         {/* Classic Luxury Action Buttons */}

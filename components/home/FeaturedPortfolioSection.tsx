@@ -39,9 +39,9 @@ export default function FeaturedPortfolioSection() {
     <section className="py-14 md:py-20 bg-[#FAF8F5] relative border-b border-[#EAE4DC] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          kicker="Visual Archives"
-          title="Featured Stories & Fine Art Heirlooms"
-          subtitle="Explore our signature wedding and fine-art commissions through our curated editorial magazine lookbook."
+          kicker="Our Work"
+          title="Featured Photography"
+          subtitle="A selection of our recent wedding, portrait and event photography."
         />
 
         {/* Category Filters Bar & Lookbook Badge */}
@@ -96,7 +96,7 @@ export default function FeaturedPortfolioSection() {
               
               {/* Vintage Archival Stamp */}
               <div className="absolute top-6 left-6 z-10 px-3.5 py-1 bg-[#171717]/90 text-[#F5EAD9] text-[10px] uppercase tracking-[0.25em] font-mono border border-[#A5282C]/60">
-                ARCHIVE REF: #{currentLookbookItem.id.toUpperCase()}
+                PHOTO #{currentLookbookItem.id.toUpperCase()}
               </div>
 
               <div className="absolute bottom-6 left-6 right-6 z-10 flex items-center justify-between text-white">
@@ -127,7 +127,7 @@ export default function FeaturedPortfolioSection() {
                 </h4>
 
                 <p className="text-sm text-[#5C5751] font-light leading-relaxed">
-                  {currentLookbookItem.description || "Captured with timeless artistic intimacy and refined South Indian royal warmth, celebrating the authentic essence of this sacred milestone."}
+                  {currentLookbookItem.description || "Captured with natural light and candid moments, celebrating the real emotions of this sacred milestone."}
                 </p>
 
                 {/* Curated Details Box */}
@@ -142,11 +142,11 @@ export default function FeaturedPortfolioSection() {
                   </div>
                   <div>
                     <span className="text-neutral-400 block text-[10px] uppercase">Client Story</span>
-                    <span className="text-[#171717] font-medium">{currentLookbookItem.client || 'Private Commission'}</span>
+                    <span className="text-[#171717] font-medium">{currentLookbookItem.client || 'Private Client'}</span>
                   </div>
                   <div>
                     <span className="text-neutral-400 block text-[10px] uppercase">Aesthetic Tones</span>
-                    <span className="text-[#A5282C] font-medium">South Indian Royal Film</span>
+                    <span className="text-[#A5282C] font-medium">Natural, warm colours</span>
                   </div>
                 </div>
               </div>
@@ -154,7 +154,7 @@ export default function FeaturedPortfolioSection() {
               {/* Thumbnails of other works to quick-select */}
               <div className="pt-6 border-t border-[#EAE4DC] space-y-3">
                 <span className="text-[10px] uppercase tracking-widest text-neutral-400 font-mono">
-                  Select Archive Story ({lookbookIndex + 1} of {filteredItems.length}):
+                  Select Photo ({lookbookIndex + 1} of {filteredItems.length}):
                 </span>
                 <div className="grid grid-cols-4 gap-2">
                   {filteredItems.slice(0, 4).map((item, idx) => (
@@ -185,7 +185,7 @@ export default function FeaturedPortfolioSection() {
             href="/portfolio"
             className="inline-flex items-center space-x-2 px-10 py-4 border border-[#171717] bg-[#171717] text-white text-xs uppercase tracking-[0.24em] font-medium hover:bg-[#A5282C] hover:border-[#A5282C] transition-all duration-300 shadow-xl group"
           >
-            <span>View Full Portfolio Archive</span>
+            <span>View Full Portfolio</span>
             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
           </Link>
         </div>

@@ -44,7 +44,7 @@ export default function TestimonialsSection() {
         <SectionHeading
           kicker="Enduring Impressions"
           title="Love Letters from Our Couples"
-          subtitle="Honored reflections from international couples, aristocratic families, and luxury brand houses."
+          subtitle="What our couples and clients say about working with us."
         />
 
         {/* Testimonial card (auto-advances; pauses while a mouse hovers it) */}

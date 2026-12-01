@@ -3,7 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, Award, Globe, Heart } from 'lucide-react';
+import { ArrowUpRight, Globe } from 'lucide-react';
 import { STUDIO_INFO } from '@/data/studioData';
 
 export default function AboutSection() {
@@ -18,7 +18,7 @@ export default function AboutSection() {
               <div className="relative w-full h-full overflow-hidden">
                 <Image
                   src="/images/instagram/tj_insta_5.jpg"
-                  alt="Stories by TJ Master Photography"
+                  alt="Stories by TJ wedding photography"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -41,12 +41,12 @@ export default function AboutSection() {
                 <div>
                   <p className="text-xl sm:text-2xl font-serif text-[#171717] font-semibold">900+</p>
                   <p className="text-[8px] sm:text-[9px] uppercase tracking-widest text-[#5A5652] font-mono">
-                    Sacred Nuptials
+                    Weddings Covered
                   </p>
                 </div>
                 <div className="h-6 sm:h-8 w-[1px] bg-[#E2DBD1]" />
                 <div>
-                  <p className="text-xl sm:text-2xl font-serif text-[#A5282C] font-semibold">22</p>
+                  <p className="text-xl sm:text-2xl font-serif text-[#A5282C] font-semibold">4</p>
                   <p className="text-[8px] sm:text-[9px] uppercase tracking-widest text-[#5A5652] font-mono">
                     Global Destinations
                   </p>
@@ -65,36 +65,26 @@ export default function AboutSection() {
             </div>
 
             <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
-              Crafting Soulful Wedding & Fine-Art Heirlooms.
+              Wedding & Event Photography in Coimbatore.
             </h2>
 
             <p className="text-[#3A3836] text-sm sm:text-base leading-relaxed font-light">
-              Founded by master visual storyteller <strong className="text-[#171717] font-medium">TJ</strong>, <strong className="text-[#171717] font-medium">STORIES BY TJ</strong> is dedicated to capturing life's most sacred milestones with unfiltered honesty, romantic warmth, and editorial sophistication.
+              Founded by photographer <strong className="text-[#171717] font-medium">TJ</strong>, <strong className="text-[#171717] font-medium">STORIES BY TJ</strong> is a photography and videography studio that captures weddings, family functions and portraits with honesty and warmth.
             </p>
 
             <p className="text-[#5A5652] text-xs sm:text-sm leading-relaxed font-light">
-              We believe great wedding photography is about genuine emotion, not stiff choreography. Whether documenting a sacred traditional temple muhurtham in Coimbatore, an opulent palace celebration, or an intimate destination ceremony, TJ and our ensemble create an atmosphere of effortless ease.
+              We believe good photography is about real emotion, not stiff poses. Whether it is a temple muhurtham in Coimbatore, a grand reception or a small family function, our team keeps you relaxed so the photos feel natural.
             </p>
 
             {/* Core Pillars */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#EAE4DC]">
-              <div className="flex items-start space-x-3 p-3 bg-white border border-[#EAE4DC] shadow-sm">
-                <div className="p-2 bg-[#FAF8F5] text-[#A5282C] shrink-0 border border-[#EAE4DC]">
-                  <Award className="w-4 h-4" />
-                </div>
-                <div>
-                  <h4 className="text-xs uppercase tracking-wider text-[#171717] font-medium">45+ Honors</h4>
-                  <p className="text-[11px] text-[#5A5652]">Vogue & International Honors</p>
-                </div>
-              </div>
-
+            <div className="grid grid-cols-1 gap-4 pt-4 border-t border-[#EAE4DC]">
               <div className="flex items-start space-x-3 p-3 bg-white border border-[#EAE4DC] shadow-sm">
                 <div className="p-2 bg-[#FAF8F5] text-[#A5282C] shrink-0 border border-[#EAE4DC]">
                   <Globe className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-xs uppercase tracking-wider text-[#171717] font-medium">Worldwide Travel</h4>
-                  <p className="text-[11px] text-[#5A5652]">Available Across 22 Countries</p>
+                  <h4 className="text-xs uppercase tracking-wider text-[#171717] font-medium">Destination Shoots</h4>
+                  <p className="text-[11px] text-[#5A5652]">Available across 4 countries</p>
                 </div>
               </div>
             </div>

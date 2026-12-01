@@ -10,12 +10,12 @@ import { PortfolioItem, PhotographyCategory } from '@/types';
 
 const CATEGORY_TABS: { label: string; value: 'all' | PhotographyCategory }[] = [
   { label: 'All Stories', value: 'all' },
-  { label: 'Royal Weddings', value: 'wedding' },
+  { label: 'Weddings', value: 'wedding' },
   { label: 'Pre-Wedding', value: 'pre-wedding' },
-  { label: 'Bridal Portraits', value: 'portrait' },
-  { label: 'Festive Couture', value: 'fashion' },
-  { label: 'Sacred Rituals', value: 'event' },
-  { label: 'Heirloom Jewelry', value: 'commercial' },
+  { label: 'Portraits', value: 'portrait' },
+  { label: 'Fashion', value: 'fashion' },
+  { label: 'Events', value: 'event' },
+  { label: 'Product', value: 'commercial' },
 ];
 
 const VALID_CATEGORIES = CATEGORY_TABS.map((t) => t.value);
@@ -72,16 +72,16 @@ function PortfolioContent() {
         <div className="inline-flex items-center space-x-2 px-3 py-1 bg-[#A5282C]/10 border border-[#A5282C]/20 rounded-full mb-4">
           <Sparkles className="w-3.5 h-3.5 text-[#A5282C]" />
           <span className="text-[10px] font-mono uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#A5282C] font-semibold">
-            Stories by TJ Master Archives
+            Stories by TJ Portfolio
           </span>
         </div>
 
         <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl text-[#171717] font-normal uppercase tracking-tight">
-          Curated <span className="italic font-light text-[#A5282C]">Portfolio</span>
+          Our <span className="italic font-light text-[#A5282C]">Portfolio</span>
         </h1>
 
         <p className="mt-4 text-xs sm:text-sm md:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          An editorial tapestry of South Indian heritage celebrations, sacred rituals, and candid emotions documented on medium format & 35mm master film.
+          A selection of our wedding, pre-wedding, portrait, event and product photography.
         </p>
       </div>
 

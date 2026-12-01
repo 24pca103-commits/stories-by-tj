@@ -23,7 +23,7 @@ export default function TeamPage() {
           TJ & <span className="gold-gradient-text">Ensemble</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          A dedicated collective of passionate wedding photojournalists, aerial drone cinematographers, and color scientists devoted to your legacy.
+          Our team of photographers, drone operators and photo editors.
         </p>
       </div>
 
@@ -75,7 +75,7 @@ export default function TeamPage() {
                 {/* Specialties */}
                 <div className="pt-2">
                   <p className="text-[10px] uppercase tracking-widest text-[#7E1E22] font-mono font-medium mb-1.5">
-                    Disciplines & Specialties:
+                    Specialties:
                   </p>
                   <div className="flex flex-wrap justify-center xl:justify-start gap-1.5">
                     {member.specialty.map((sp) => (
@@ -111,14 +111,14 @@ export default function TeamPage() {
               The Gear of Enduring Storytelling
             </h3>
             <p className="text-xs sm:text-sm text-[#5A5652] font-light leading-relaxed">
-              We travel exclusively with dual high-speed full-frame cameras, prime 35mm and 85mm portrait lenses, cinema drones, and high-speed silent electronic shutters to ensure uninterrupted intimacy during vows.
+              We bring two full-frame cameras, 35mm and 85mm portrait lenses, drones and silent shutters to every event, so we never interrupt the ceremonycy during vows.
             </p>
             <div className="pt-4">
               <Link
                 href="/booking"
                 className="inline-flex items-center space-x-2 px-7 py-3 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-semibold transition-colors shadow-md"
               >
-                <span>Commission TJ & Team</span>
+                <span>Book TJ & Team</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>

@@ -35,14 +35,14 @@ import {
 const DEMO_CLIENT = {
   coupleName: 'Ananya & Karthik',
   eventDate: 'February 18, 2026',
-  location: 'The Leela Palace, Chennai & Coimbatore Atelier',
-  package: 'Signature Royal Heritage Commission',
+  location: 'The Leela Palace, Chennai',
+  package: 'Gold Wedding Package',
   status: 'Ready for High-Res Download',
   totalPhotos: 842,
   coverImage: '/images/instagram/tj_insta_1.jpg',
   highlights: [
-    { id: 1, title: 'Muhurtham & Sacred Vows', category: 'Ceremony', count: 240, image: '/images/instagram/tj_insta_1.jpg' },
-    { id: 2, title: 'Royal Bridal Portraits', category: 'Portraits', count: 185, image: '/images/instagram/tj_insta_2.jpg' },
+    { id: 1, title: 'Muhurtham & Wedding Rituals', category: 'Ceremony', count: 240, image: '/images/instagram/tj_insta_1.jpg' },
+    { id: 2, title: 'Bridal Portraits', category: 'Portraits', count: 185, image: '/images/instagram/tj_insta_2.jpg' },
     { id: 3, title: 'Grand Palace Reception', category: 'Reception', count: 260, image: '/images/instagram/tj_insta_3.jpg' },
     { id: 4, title: 'Vibrant Haldi & Sangeet', category: 'Celebration', count: 157, image: '/images/instagram/tj_insta_4.jpg' },
   ],
@@ -498,7 +498,7 @@ export default function ClientLoginPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 space-y-10">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-[#EAE4DC] gap-4">
           <div>
-            <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#A5282C] block">Private Heirlooms Vault</span>
+            <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#A5282C] block">Your Private Gallery</span>
             <h1 className="text-2xl sm:text-3xl font-serif text-[#171717]">{session.coupleName}</h1>
           </div>
 
@@ -509,7 +509,7 @@ export default function ClientLoginPage() {
               className="px-5 py-2.5 bg-[#A5282C] hover:bg-[#851D20] text-white text-xs uppercase tracking-[0.18em] font-semibold flex items-center gap-2 transition-all shadow-sm"
             >
               <FolderDown className="w-4 h-4" />
-              <span>Download Master ZIP</span>
+              <span>Download All Photos</span>
             </button>
             <button
               type="button"
@@ -526,7 +526,7 @@ export default function ClientLoginPage() {
           <div className="p-4 bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs flex items-center gap-3">
             <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
             <div>
-              <span className="font-semibold block">Preparing High-Resolution Archive</span>
+              <span className="font-semibold block">Preparing Your Download</span>
               <span>Generating your uncompressed ZIP package. Your download will start automatically.</span>
             </div>
           </div>
@@ -629,13 +629,13 @@ export default function ClientLoginPage() {
         <div className="bg-[#171717] text-white p-6 sm:p-10 border border-neutral-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2 max-w-xl text-center md:text-left">
             <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#FFD6D8]">Handcrafted in Coimbatore</span>
-            <h3 className="text-2xl font-serif text-white">Commission Your Heirloom Album</h3>
+            <h3 className="text-2xl font-serif text-white">Order Your Wedding Album</h3>
             <p className="text-xs text-neutral-300 font-light leading-relaxed">
               Choose your favourite 120 frames, printed on archival paper with a linen or leather binding.
             </p>
           </div>
           <a
-            href={`https://wa.me/917667279175?text=${encodeURIComponent('Hello TJ, we are reviewing our wedding gallery and would like to order our heirloom album.')}`}
+            href={`https://wa.me/917667279175?text=${encodeURIComponent('Hello TJ, we are reviewing our wedding gallery and would like to order our wedding album.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 bg-[#A5282C] hover:bg-[#851D20] text-white text-xs uppercase tracking-[0.2em] font-semibold whitespace-nowrap transition-all shadow-md flex items-center gap-2 shrink-0"

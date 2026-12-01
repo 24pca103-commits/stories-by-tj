@@ -37,7 +37,7 @@ export default function BookingCtaSection() {
         <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full border border-[#A5282C]/50 bg-black/60 backdrop-blur-md mb-6">
           <Sparkles className="w-3.5 h-3.5 text-[#E6CDA3]" />
           <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#F5E8D3]">
-            Limited Annual Commissions
+            Limited Dates Available
           </span>
         </div>
 
@@ -77,7 +77,7 @@ export default function BookingCtaSection() {
 
         {/* Guarantee Info */}
         <p className="mt-8 text-xs text-neutral-400 font-light tracking-wider font-mono">
-          Concierge responses guaranteed within 4 hours • Non-disclosure agreements honored
+          We reply within 4 hours • Your details are kept private
         </p>
       </div>
     </section>

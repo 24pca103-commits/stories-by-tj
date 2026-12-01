@@ -58,7 +58,7 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-8">
             <div className="p-6 sm:p-8 bg-white border border-[#EAE4DC] shadow-md space-y-6">
               <h3 className="text-center lg:text-left font-serif text-2xl text-[#171717] font-semibold">
-                Studio Atelier
+                Our Studio
               </h3>
 
               <div className="space-y-4 text-xs text-[#5A5652] font-light">
@@ -112,7 +112,7 @@ export default function ContactPage() {
                   Coimbatore, Tamil Nadu 641001
                 </p>
                 <p className="text-[10px] text-[#5A5652] mt-2 max-w-xs">
-                  Available for wedding and destination commissions across Tamil Nadu & worldwide.
+                  Available for weddings, events and destination shoots across Tamil Nadu and beyond.
                 </p>
                 <a
                   href="https://www.google.com/maps/place/Stories+by+TJ/@11.0434,76.9214251,741m/data=!3m1!1e3!4m12!1m5!3m4!2zMTHCsDAyJzM2LjIiTiA3NsKwNTUnMjYuNCJF!8m2!3d11.0433889!4d76.924!3m5!1s0x3ba859fd63e1c783:0x260bf3421eb9ff35!8m2!3d11.0431464!4d76.9236625!16s%2Fg%2F11vm122tht"
@@ -143,7 +143,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="font-serif text-2xl text-[#171717]">Message Dispatched</h3>
                   <p className="text-xs text-[#5A5652] font-light max-w-md mx-auto leading-relaxed">
-                    Thank you for reaching out to Stories by TJ. TJ or our Senior Concierge will respond to your inquiry via your preferred contact channel within 4 hours.
+                    Thank you for reaching out to Stories by TJ. TJ or our team will respond to your inquiry via your preferred contact channel within 4 hours.
                   </p>
                   <button
                     onClick={() => {

@@ -42,7 +42,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           className="inline-flex items-center space-x-2 text-xs uppercase tracking-[0.2em] text-[#C6A56B] hover:text-white transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Back to Journal Archives</span>
+          <span>Back to Blog</span>
         </Link>
       </div>
 
@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <p className="text-xs uppercase tracking-widest text-[#C6A56B] font-medium">Written By</p>
             <h4 className="font-serif text-lg text-white font-medium">{post.author.name}</h4>
             <p className="text-xs text-neutral-400 font-light leading-relaxed">
-              Contributing photographer and creative artist at Lumière Studio Beverly Hills, chronicling the intersection of European fine art, natural light, and sacred ceremonies.
+              Photographer at Stories by TJ, writing about lighting, planning and wedding photography.
             </p>
           </div>
         </div>
