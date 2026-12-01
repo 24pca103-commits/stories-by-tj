@@ -185,14 +185,14 @@ export default function Navbar() {
         onClick={() => setMobileMenuOpen(false)}
       >
         <div
-          className={`fixed top-0 right-0 bottom-0 w-full max-w-sm bg-[#FFFFFF] border-l border-[#EAE4DC] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] flex flex-col justify-between overflow-y-auto overscroll-contain transition-transform duration-500 ease-in-out shadow-2xl ${
+          className={`fixed top-0 right-0 h-[100dvh] w-full max-w-sm bg-[#FFFFFF] border-l border-[#EAE4DC] p-6 pb-[calc(env(safe-area-inset-bottom)+6rem)] flex flex-col overflow-y-auto overscroll-contain transition-transform duration-500 ease-in-out shadow-2xl ${
             mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
           onClick={(e) => e.stopPropagation()}
         >
           <div>
             {/* Header */}
-            <div className="flex items-center justify-between pb-6 border-b border-[#EAE4DC]">
+            <div className="flex items-center justify-between pb-4 border-b border-[#EAE4DC]">
               <div className="relative h-10 w-[170px]">
                 <Image
                   src="/images/logo-transparent.png"
@@ -212,14 +212,14 @@ export default function Navbar() {
             </div>
 
             {/* Links */}
-            <nav className="mt-8 flex flex-col space-y-4">
+            <nav className="mt-4 flex flex-col space-y-1">
               {navLinks.map((link) => {
                 const isActive = pathname === link.href;
                 return (
                   <Link
                     key={link.name}
                     href={link.href}
-                    className={`text-xs uppercase tracking-[0.22em] py-2 transition-all flex items-center justify-between ${
+                    className={`text-xs uppercase tracking-[0.22em] py-3 transition-all flex items-center justify-between ${
                       isActive
                         ? 'text-[#A5282C] border-l-2 border-[#A5282C] pl-3 font-semibold'
                         : 'text-[#4A4744] hover:text-[#A5282C] pl-1'
@@ -234,7 +234,7 @@ export default function Navbar() {
           </div>
 
           {/* Bottom Info & Contact */}
-          <div className="pt-6 border-t border-[#EAE4DC] space-y-4">
+          <div className="mt-5 pt-5 border-t border-[#EAE4DC] space-y-3">
             <Link
               href="/booking"
               className="w-full flex items-center justify-center py-3 bg-[#A5282C] text-white text-xs uppercase tracking-[0.25em] font-semibold hover:bg-[#851D20] transition-all shadow-md"
@@ -242,20 +242,20 @@ export default function Navbar() {
               Reserve A Session
             </Link>
 
-            <div className="space-y-2 text-xs text-[#5A5652]">
-              <div className="flex items-center space-x-2">
+            <div className="space-y-1 text-xs text-[#5A5652]">
+              <a href={`tel:${STUDIO_INFO.phone}`} className="flex items-center space-x-2 py-2 hover:text-[#A5282C]">
                 <Phone className="w-3.5 h-3.5 text-[#A5282C]" />
                 <span>{STUDIO_INFO.phone}</span>
-              </div>
-              <div className="flex items-center space-x-2">
+              </a>
+              <a href={`mailto:${STUDIO_INFO.email}`} className="flex items-center space-x-2 py-2 hover:text-[#A5282C]">
                 <Mail className="w-3.5 h-3.5 text-[#A5282C]" />
                 <span>{STUDIO_INFO.email}</span>
-              </div>
+              </a>
             </div>
 
             <div className="pt-2 flex items-center justify-between text-[11px] text-neutral-400">
               <span>{STUDIO_INFO.workingHours}</span>
-              <Link href="/login" className="text-[#A5282C] hover:underline font-medium flex items-center space-x-1">
+              <Link href="/login" className="py-2 text-[#A5282C] hover:underline font-medium flex items-center space-x-1">
                 <User className="w-3.5 h-3.5" />
                 <span>Login</span>
               </Link>
