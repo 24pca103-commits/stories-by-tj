@@ -51,7 +51,7 @@ export default function BookingCtaSection() {
 
         {/* Subtext */}
         <p className="mt-6 text-xs sm:text-sm md:text-base text-neutral-300 font-light max-w-2xl leading-relaxed">
-          Due to TJ's personalized hands-on creative direction and multi-day destination travel, we accept only 30 weddings and select campaigns each calendar year.
+          We take a limited number of weddings each year so every couple gets our full attention. Book early to secure your date.
         </p>
 
         {/* Buttons */}

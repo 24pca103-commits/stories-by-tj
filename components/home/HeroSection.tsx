@@ -10,36 +10,36 @@ import { motion, AnimatePresence } from 'framer-motion';
 // vertical focus keeps faces fully in view (upper part) instead of cropping through heads.
 const HERO_SLIDES = [
   {
-    image: '/images/instagram/tj_insta_1.jpg',
-    focus: 'center 30%',
-    title: 'Kongu Wedding',
+    image: '/images/hero/hero-1-wedding.jpg',
+    focus: 'center 10%',
+    title: 'Temple Wedding',
     location: 'Coimbatore, Tamil Nadu',
     coordinates: '11.0434° N, 76.9214° E',
     genre: 'South Indian Wedding Stories',
   },
   {
-    image: '/images/instagram/tj_insta_5.jpg',
-    focus: 'center 38%',
-    title: 'Studio Portrait',
+    image: '/images/hero/hero-2-couple.jpg',
+    focus: 'center 42%',
+    title: 'Evening Couple Shoot',
     location: 'Coimbatore, Tamil Nadu',
     coordinates: '11.0431° N, 76.9237° E',
-    genre: 'Portrait Photography',
+    genre: 'Pre-Wedding & Reception',
   },
   {
-    image: '/images/instagram/tj_insta_14.jpg',
-    focus: 'center 8%',
-    title: 'Bridal Mirror Moments',
+    image: '/images/hero/hero-3-baby.jpg',
+    focus: 'center 15%',
+    title: 'Kids & Family Portrait',
     location: 'Stories by TJ Studio',
     coordinates: '11.0431° N, 76.9237° E',
-    genre: 'Traditional Bridal Story',
+    genre: 'Baby & Family Photography',
   },
   {
-    image: '/images/instagram/tj_insta_6.jpg',
-    focus: 'center 26%',
-    title: 'Saree Fashion Shoot',
+    image: '/images/hero/hero-4-fashion.jpg',
+    focus: 'center 22%',
+    title: 'Studio Fashion Shoot',
     location: 'Stories by TJ Studio',
     coordinates: '11.0431° N, 76.9237° E',
-    genre: 'Fashion Photography',
+    genre: 'Fashion & Portrait Studio',
   },
 ];
 
@@ -54,7 +54,6 @@ export default function HeroSection() {
     return () => clearTimeout(timer);
   }, [activeSlide]);
 
-
   const current = HERO_SLIDES[activeSlide];
 
   return (
@@ -63,29 +62,29 @@ export default function HeroSection() {
     <section className="relative w-full flex flex-col justify-center overflow-hidden bg-[#121110] md:min-h-[100svh] md:flex-row md:items-end">
       {/* Photo: always the background, cropped to the section's height */}
       <div className="absolute inset-0">
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={activeSlide}
-          initial={{ opacity: 0, scale: 1.03 }}
-          animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 0.99 }}
-          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          className="absolute inset-0 z-0"
-        >
-          <Image
-            src={current.image}
-            alt={`${current.title} - ${current.genre}`}
-            fill
-            priority
-            sizes="100vw"
-            style={{ objectPosition: current.focus }}
-            className="object-cover filter brightness-[0.98] contrast-[1.02]"
-          />
-          {/* Subtle, Luminous Architectural Gradient for Maximum Clarity & Luxury */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/20" />
-          <div className="absolute inset-0 bg-black/10" />
-        </motion.div>
-      </AnimatePresence>
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={activeSlide}
+            initial={{ opacity: 0, scale: 1.03 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.99 }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute inset-0 z-0"
+          >
+            <Image
+              src={current.image}
+              alt={`${current.title} - ${current.genre}`}
+              fill
+              priority
+              sizes="100vw"
+              style={{ objectPosition: current.focus }}
+              className="object-cover filter brightness-[0.98] contrast-[1.02]"
+            />
+            {/* Subtle, Luminous Architectural Gradient for Maximum Clarity & Luxury */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/20" />
+            <div className="absolute inset-0 bg-black/10" />
+          </motion.div>
+        </AnimatePresence>
 
         {/* Mobile: extra tint so the text stays readable over any slide */}
         <div className="md:hidden absolute inset-0 bg-black/45 z-10" />
@@ -108,7 +107,6 @@ export default function HeroSection() {
 
       {/* Hero Central Content */}
       <div className="relative z-20 w-full max-w-5xl mx-auto px-5 sm:px-8 text-center flex flex-col items-center justify-end pt-28 pb-16 md:w-auto md:pt-28 md:pb-28">
-        
         {/* Classic Kicker Line */}
         <motion.div
           initial={{ opacity: 0, y: 14 }}
@@ -118,7 +116,7 @@ export default function HeroSection() {
         >
           <span className="w-5 sm:w-12 h-[1px] bg-[#A5282C] shrink-0" />
           <span className="text-[9px] sm:text-xs uppercase tracking-[0.22em] sm:tracking-[0.42em] whitespace-nowrap text-[#FFFFFF] font-medium drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
-            PHOTOGRAPHY & VIDEOGRAPHY STUDIO
+            PHOTOGRAPHY &amp; VIDEOGRAPHY STUDIO
           </span>
           <span className="w-5 sm:w-12 h-[1px] bg-[#A5282C] shrink-0" />
         </motion.div>
@@ -132,7 +130,7 @@ export default function HeroSection() {
         >
           Capturing <span className="font-serif italic font-light text-[#FFFFFF]">Moments</span>,
           <span className="block mt-2 sm:mt-3 font-serif font-normal text-white">
-            Curating <span className="font-serif italic font-light text-[#FFD6D8]">Legacies</span>.
+            Creating <span className="font-serif italic font-light text-[#FFD6D8]">Memories</span>.
           </span>
         </motion.h1>
 
@@ -143,7 +141,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.55 }}
           className="mt-4 sm:mt-8 px-1 sm:px-0 text-[13px] sm:text-base md:text-lg text-neutral-100 font-light max-w-2xl mx-auto leading-relaxed tracking-wide drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]"
         >
-          Every photograph tells an enduring story of human connection. We photograph weddings, family functions and portraits across Tamil Nadu and beyond.
+          Every photo tells a story. We photograph weddings, family functions and portraits across Tamil Nadu and beyond.
         </motion.p>
 
         {/* Classic Luxury Action Buttons */}

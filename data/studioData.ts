@@ -85,11 +85,14 @@ export const CATEGORIES_DATA = [
   }
 ];
 
-// The 18 event types we photograph (Services page grid).
+// The 17 event types we photograph (Services page grid).
 // `image` is a studio photo from the Stories by TJ portfolio; where we don't have
 // a suitable photo yet, it is left empty and the card shows an icon instead.
+export type EventGroup = 'weddings' | 'ceremonies' | 'family' | 'portraits';
+
 export interface EventCategory {
   id: string;
+  group: EventGroup;
   title: string;
   description: string;
   icon: string;
@@ -98,24 +101,23 @@ export interface EventCategory {
 }
 
 export const EVENT_CATEGORIES: EventCategory[] = [
-  { id: 'wedding', title: 'Wedding Photography', description: 'Full coverage of rituals, family moments and portraits on your wedding day.', icon: 'Heart', image: '/images/instagram/tj_insta_7_cropped.jpg', imagePosition: 'center 20%' },
-  { id: 'pre-wedding', title: 'Pre-Wedding Photography', description: 'Outdoor couple shoots at a location of your choice before the wedding.', icon: 'MapPin', image: '/images/instagram/tj_insta_4.jpg', imagePosition: 'center top' },
-  { id: 'engagement', title: 'Engagement Photography', description: 'Ring exchange, family blessings and couple portraits.', icon: 'Gem', image: '/images/instagram/tj_insta_9.jpg', imagePosition: 'center 20%' },
-  { id: 'reception', title: 'Reception Photography', description: 'Stage portraits, guest greetings and evening celebrations.', icon: 'Sparkles', image: '/images/instagram/tj_insta_8.jpg', imagePosition: 'center 25%' },
-  { id: 'haldi', title: 'Haldi Ceremony', description: 'Colourful, candid coverage of the haldi and mangala snanam.', icon: 'Sun', image: '/images/haldi-ceremony.png', imagePosition: 'center 30%' },
-  { id: 'mehndi', title: 'Mehndi Ceremony', description: 'Close-up details of mehndi designs and the fun around it.', icon: 'Flower2', image: '/images/categories/mehndi-ceremony.png', imagePosition: 'center' },
-  { id: 'sangeet', title: 'Sangeet Ceremony', description: 'Music, dance performances and family celebrations.', icon: 'Music', image: '/images/categories/sangeet-ceremony.png', imagePosition: '35% center' },
-  { id: 'baby-shower', title: 'Baby Shower (Seemantham)', description: 'Traditional seemantham and valaikappu rituals with family.', icon: 'Gift', image: '/images/instagram/tj_insta_13.jpg', imagePosition: 'center 25%' },
-  { id: 'maternity', title: 'Maternity Photography', description: 'Elegant maternity portraits in studio or outdoors.', icon: 'HeartHandshake', image: '/images/categories/maternity-photography.png', imagePosition: '72% center' },
-  { id: 'newborn', title: 'Newborn Photography', description: 'Safe, gentle newborn shoots with simple props and soft light.', icon: 'Baby', image: '/images/categories/newborn-photography.png', imagePosition: 'center 30%' },
-  { id: 'birthday', title: 'Birthday Photography', description: 'Cake cutting, decorations, games and candid guest moments.', icon: 'Cake', image: '/images/categories/birthday-photography.png', imagePosition: 'center 40%' },
-  { id: 'fashion', title: 'Fashion Photography', description: 'Model, designer and boutique shoots in studio or on location.', icon: 'Shirt', image: '/images/instagram/tj_insta_6.jpg', imagePosition: 'center 25%' },
-  { id: 'corporate', title: 'Corporate Event Photography', description: 'Conferences, launches, award nights and team photos.', icon: 'Briefcase', image: '/images/categories/corporate-event.png', imagePosition: 'center' },
-  { id: 'traditional-portrait', title: 'Traditional Portrait Photography', description: 'Studio portraits in traditional sarees, silks and jewellery.', icon: 'User', image: '/images/categories/traditional-portrait.png', imagePosition: 'center 20%' },
-  { id: 'graduation', title: 'Graduation Photography', description: 'Convocation day portraits with family and friends.', icon: 'GraduationCap' },
-  { id: 'anniversary', title: 'Anniversary Photography', description: 'Couple and family portraits to celebrate your milestone.', icon: 'CalendarHeart', image: '/images/instagram/tj_insta_1.jpg', imagePosition: 'center 25%' },
-  { id: 'housewarming', title: 'Housewarming Photography', description: 'Griha pravesam pooja, rituals and family gatherings.', icon: 'Home', image: '/images/categories/housewarming.png', imagePosition: 'center 35%' },
-  { id: 'festival', title: 'Festival Photography', description: 'Festival celebrations, poojas and community events.', icon: 'PartyPopper', image: '/images/instagram/tj_insta_11.jpg', imagePosition: 'center 15%' },
+  { id: 'wedding', group: 'weddings', title: 'Wedding Photography', description: 'Full coverage of rituals, family moments and portraits on your wedding day.', icon: 'Heart', image: '/images/instagram/tj_insta_7_cropped.jpg', imagePosition: 'center 20%' },
+  { id: 'pre-wedding', group: 'weddings', title: 'Pre-Wedding Photography', description: 'Outdoor couple shoots at a location of your choice before the wedding.', icon: 'MapPin', image: '/images/instagram/tj_insta_4.jpg', imagePosition: 'center top' },
+  { id: 'engagement', group: 'weddings', title: 'Engagement Photography', description: 'Ring exchange, family blessings and couple portraits.', icon: 'Gem', image: '/images/instagram/tj_insta_9.jpg', imagePosition: 'center 20%' },
+  { id: 'reception', group: 'weddings', title: 'Reception Photography', description: 'Stage portraits, guest greetings and evening celebrations.', icon: 'Sparkles', image: '/images/instagram/tj_insta_8.jpg', imagePosition: 'center 25%' },
+  { id: 'haldi', group: 'ceremonies', title: 'Haldi Ceremony', description: 'Colourful, candid coverage of the haldi and mangala snanam.', icon: 'Sun', image: '/images/haldi-ceremony.png', imagePosition: 'center 30%' },
+  { id: 'mehndi', group: 'ceremonies', title: 'Mehndi Ceremony', description: 'Close-up details of mehndi designs and the fun around it.', icon: 'Flower2', image: '/images/categories/mehndi-ceremony.png', imagePosition: 'center' },
+  { id: 'sangeet', group: 'ceremonies', title: 'Sangeet Ceremony', description: 'Music, dance performances and family celebrations.', icon: 'Music', image: '/images/categories/sangeet-ceremony.png', imagePosition: '35% center' },
+  { id: 'baby-shower', group: 'ceremonies', title: 'Baby Shower (Seemantham)', description: 'Traditional seemantham and valaikappu rituals with family.', icon: 'Gift', image: '/images/categories/baby-shower.png', imagePosition: 'center 30%' },
+  { id: 'maternity', group: 'family', title: 'Maternity Photography', description: 'Elegant maternity portraits in studio or outdoors.', icon: 'HeartHandshake', image: '/images/categories/maternity-photography.png', imagePosition: '38% center' },
+  { id: 'newborn', group: 'family', title: 'Newborn Photography', description: 'Safe, gentle newborn shoots with simple props and soft light.', icon: 'Baby', image: '/images/categories/newborn-photography.png', imagePosition: '45% center' },
+  { id: 'birthday', group: 'family', title: 'Birthday Photography', description: 'Cake cutting, decorations, games and candid guest moments.', icon: 'Cake', image: '/images/categories/birthday-photography.png', imagePosition: 'center 40%' },
+  { id: 'fashion', group: 'portraits', title: 'Fashion Photography', description: 'Model, designer and boutique shoots in studio or on location.', icon: 'Shirt', image: '/images/instagram/tj_insta_6.jpg', imagePosition: 'center 25%' },
+  { id: 'corporate', group: 'portraits', title: 'Corporate Event Photography', description: 'Conferences, launches, award nights and team photos.', icon: 'Briefcase', image: '/images/categories/corporate-event.png', imagePosition: 'center' },
+  { id: 'traditional-portrait', group: 'portraits', title: 'Traditional Portrait Photography', description: 'Studio portraits in traditional sarees, silks and jewellery.', icon: 'User', image: '/images/categories/traditional-portrait.png', imagePosition: 'center 20%' },
+  { id: 'anniversary', group: 'family', title: 'Anniversary Photography', description: 'Couple and family portraits to celebrate your milestone.', icon: 'CalendarHeart', image: '/images/instagram/tj_insta_1.jpg', imagePosition: 'center 25%' },
+  { id: 'housewarming', group: 'ceremonies', title: 'Housewarming Photography', description: 'Griha pravesam pooja, rituals and family gatherings.', icon: 'Home', image: '/images/categories/housewarming.png', imagePosition: 'center 35%' },
+  { id: 'festival', group: 'ceremonies', title: 'Festival Photography', description: 'Festival celebrations, poojas and community events.', icon: 'PartyPopper', image: '/images/instagram/tj_insta_11.jpg', imagePosition: 'center 15%' },
 ];
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
@@ -124,7 +126,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'Kongu Wedding in Coimbatore',
     category: 'wedding',
     categoryLabel: 'Wedding Photography',
-    imageUrl: '/images/instagram/tj_insta_1.jpg',
+    imageUrl: '/images/categories/kongu-wedding.jpg',
     aspectRatio: 'portrait',
     location: 'Coimbatore, Tamil Nadu',
     year: '2024',
@@ -163,16 +165,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   },
   {
     id: 'p4',
-    title: 'Jewellery Product Shoot',
+    title: 'Kids Wear Product Shoot',
     category: 'commercial',
     categoryLabel: 'Product Photography',
-    imageUrl: '/images/gold_jhumka.jpg',
+    imageUrl: '/images/categories/product-photography.png',
     aspectRatio: 'portrait',
-    location: 'Cross Cut Road, Coimbatore',
+    location: 'Stories by TJ Studio, Coimbatore',
     year: '2024',
-    client: 'Kongu Jewellers',
-    description: 'Close-up product photos of gold jhumkas showing detail, texture and shine.',
-    tags: ['Product', 'Jewellery', 'Close-Up', 'Catalogue'],
+    client: 'Kids Wear Brand',
+    description: 'Styled product photos of kids footwear and clothing with soft light and clean detail.',
+    tags: ['Product', 'Footwear', 'Kids Wear', 'Catalogue'],
     featured: true
   },
   {
@@ -306,7 +308,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     imageUrl: '/images/instagram/tj_insta_1.jpg',
     heroImage: '/images/instagram/tj_insta_1.jpg',
-    startingPrice: '$4,500',
+    startingPrice: '₹65,000',
     features: ['Candid + Traditional', 'Professional Editing', 'Drone Coverage', 'Travel Available']
   },
   {
@@ -325,7 +327,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     imageUrl: '/images/instagram/tj_insta_3.jpg',
     heroImage: '/images/instagram/tj_insta_4.jpg',
     heroPosition: 'center 0%',
-    startingPrice: '$2,800',
+    startingPrice: '₹25,000',
     features: ['Location Planning', 'Makeup Artist on Request', 'Sunset Sessions']
   },
   {
@@ -344,7 +346,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     imageUrl: '/images/instagram/tj_insta_12.jpg',
     heroImage: '/images/bridal-portrait-red-lehenga.png',
     heroPosition: 'center 15%',
-    startingPrice: '$1,600',
+    startingPrice: '₹12,000',
     features: ['Studio Lighting', 'Posing Guidance', 'Print Options']
   },
   {
@@ -362,7 +364,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     imageUrl: '/images/instagram/tj_insta_5.jpg',
     heroImage: '/images/instagram/tj_insta_6.jpg',
-    startingPrice: '$5,200',
+    startingPrice: '₹35,000',
     features: ['Live Review', 'Full Crew', 'Commercial Rights']
   },
   {
@@ -380,7 +382,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     imageUrl: '/images/instagram/tj_insta_7_cropped.jpg',
     heroImage: '/images/instagram/tj_insta_13.jpg',
-    startingPrice: '$3,200',
+    startingPrice: '₹28,000',
     features: ['Low-Light Coverage', 'Same-Day Edits', 'Group Photos']
   },
   {
@@ -388,7 +390,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: 'Product Photography',
     category: 'commercial',
     tagline: 'Clear, detailed photos of your products for print and online.',
-    description: 'Jewellery, clothing and other product photos with controlled lighting, accurate colours and clean backgrounds.',
+    description: 'Footwear, clothing and other product photos with controlled lighting, accurate colours and clean backgrounds.',
     deliverables: [
       'High-detail product photos',
       'White or transparent background versions',
@@ -396,10 +398,10 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Full commercial usage rights',
       'Crops for websites, marketplaces and print'
     ],
-    imageUrl: '/images/gold_jhumka.jpg',
-    heroImage: '/images/temple-jewelry-authentic.jpg',
-    heroPosition: 'center 40%',
-    startingPrice: '$2,500',
+    imageUrl: '/images/categories/product-photography.png',
+    heroImage: '/images/categories/product-photography.png',
+    heroPosition: 'center 60%',
+    startingPrice: '₹15,000',
     features: ['Close-Up Detail', 'Accurate Colours', 'E-commerce Ready']
   }
 ];
@@ -410,8 +412,8 @@ export const PACKAGES_DATA: PackageTier[] = [
     name: 'Silver',
     badge: 'Essential',
     tagline: 'For small weddings, receptions and single-day events.',
-    price: '$2,900',
-    originalPrice: '$3,400',
+    price: '₹65,000',
+    originalPrice: '₹78,000',
     duration: '6 Hours Coverage',
     photographers: '1 Lead Photographer',
     editedPhotos: '350+ Edited Photos',
@@ -433,8 +435,8 @@ export const PACKAGES_DATA: PackageTier[] = [
     name: 'Gold',
     badge: 'Most Popular',
     tagline: 'Our most-booked package for full wedding days.',
-    price: '$4,800',
-    originalPrice: '$5,600',
+    price: '₹1,25,000',
+    originalPrice: '₹1,45,000',
     duration: '10 Hours Coverage',
     photographers: '2 Photographers + Drone',
     editedPhotos: '650+ Edited Photos',
@@ -458,8 +460,8 @@ export const PACKAGES_DATA: PackageTier[] = [
     name: 'Platinum',
     badge: 'Complete Coverage',
     tagline: 'Complete coverage for multi-day weddings and destination events.',
-    price: '$8,500',
-    originalPrice: '$10,200',
+    price: '₹2,50,000',
+    originalPrice: '₹2,95,000',
     duration: 'Multi-Day Coverage',
     photographers: '3 Photographers + Drone + On-Site Editor',
     editedPhotos: '1,100+ Edited Photos',
@@ -518,10 +520,10 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: 't4',
     clientName: 'Valerie K. Moreau',
-    roleOrEvent: 'Jewellery Brand Owner',
+    roleOrEvent: 'Brand Owner',
     date: 'November 2024',
     rating: 5,
-    quote: 'Photographing jewellery needs careful control of light and reflections. Stories by TJ delivered product photos that helped our festive collection sell out quickly.',
+    quote: 'Photographing products needs careful control of light and reflections. Stories by TJ delivered product photos that helped our festive collection sell out quickly.',
     avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
     weddingLocation: 'Product Shoot',
     photoUrl: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80'
@@ -536,14 +538,14 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
     title: 'A Kongu Wedding in Coimbatore',
     date: 'November 8, 2024',
     location: 'Coimbatore, Tamil Nadu',
-    coverImage: '/images/instagram/tj_insta_1.jpg',
+    coverImage: '/images/categories/kongu-wedding.jpg',
     gallery: [
-      '/images/instagram/tj_insta_1.jpg',
+      '/images/categories/kongu-wedding.jpg',
       '/images/instagram/tj_insta_2.jpg',
       '/images/instagram/tj_insta_9.jpg',
       '/images/instagram/tj_insta_10.jpg',
     ],
-    synopsis: 'Dressed in a Kanjeevaram silk saree and a white veshti, Siddharth & Ananya were married in Coimbatore, surrounded by family and friends.',
+    synopsis: 'In a pink silk saree and a traditional cream outfit with turban and flower garlands, Siddharth & Ananya were married in Coimbatore, surrounded by family and friends.',
     ceremonyDetails: 'Traditional Kongu Wedding • Candid & Traditional Photos • 600 Guests',
     quote: 'Stories by TJ captured every laugh, prayer and happy tear. The photos are full of warmth and we love them.',
     vibe: 'South Indian Tradition, Silk Sarees, Candid Moments'
@@ -592,11 +594,11 @@ export const WEDDING_STORIES_DATA: WeddingStory[] = [
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'tm-1',
-    name: 'TJ',
-    role: 'Founder & Lead Photographer',
+    name: 'Gokulnath M',
+    role: 'Founder & CEO',
     experience: '14+ Years in Wedding Photography',
-    bio: 'Known for candid storytelling, natural-light portraits and capturing real emotions. TJ has photographed weddings and events across 4 countries.',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
+    bio: 'Founder of Stories by TJ, known for candid storytelling, natural-light portraits and capturing real emotions. He has photographed weddings and events across 4 countries.',
+    imageUrl: '/images/gokulnath-m.jpg',
     specialty: ['Wedding Photography', 'Couple Portraits', 'Candid Moments'],
     favoriteGear: 'Sony A1 & Leica M11 with 35mm & 85mm lenses',
     instagram: '@stories_by_tj'

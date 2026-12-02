@@ -17,13 +17,13 @@ export default function AboutPage() {
       <div className="relative pt-10 pb-12 md:pt-12 md:pb-14 border-b border-[#EAE4DC] overflow-hidden bg-white">
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
-            Stories by TJ • Heritage & Vision
+            Stories by TJ • Our Story
           </span>
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
             Where Moments Become <span className="gold-gradient-text">Forever</span>
           </h1>
           <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-            Founded by TJ, Stories by TJ has redefined modern wedding storytelling by treating life’s grandest milestones as emotional, heartfelt works of art.
+            Stories by TJ is a Coimbatore photography and videography studio that captures weddings, family functions and portraits with honesty and warmth.
           </p>
         </div>
       </div>
@@ -35,17 +35,18 @@ export default function AboutPage() {
             <div className="relative aspect-[4/5] w-full max-w-md mx-auto lg:max-w-none border border-[#E2DBD1] shadow-xl bg-white p-2">
               <div className="relative w-full h-full overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85"
-                  alt="TJ - Founder & Storyteller"
+                  src="/images/gokulnath-m.jpg"
+                  alt="Gokulnath M - Founder & CEO, Stories by TJ"
                   fill
-                  className="object-cover"
+                  sizes="(max-width: 1024px) 90vw, 45vw"
+                  className="object-cover object-top"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
               </div>
               <div className="absolute bottom-6 left-6 right-6 p-4 bg-white/95 backdrop-blur-md border border-[#E2DBD1] shadow-lg">
-                <p className="font-serif text-lg text-[#171717] font-semibold">TJ</p>
+                <p className="font-serif text-lg text-[#171717] font-semibold">Gokulnath M</p>
                 <p className="text-[10px] uppercase tracking-widest text-[#7E1E22] font-mono">
-                  Founder & Principal Storyteller
+                  Founder & CEO
                 </p>
               </div>
             </div>
@@ -114,9 +115,9 @@ export default function AboutPage() {
               <div className="w-12 h-12 bg-white border border-[#A5282C] flex items-center justify-center text-[#A5282C] shadow-sm">
                 <Sparkles className="w-6 h-6" />
               </div>
-              <h3 className="font-serif text-xl text-[#171717]">Artisan Color Grading</h3>
+              <h3 className="font-serif text-xl text-[#171717]">Careful Colour Editing</h3>
               <p className="text-xs text-[#5A5652] font-light leading-relaxed">
-                Every image is graded individually upon color-calibrated monitors. We preserve authentic skin tones and natural wedding florals without heavy fake filters.
+                Every photo is edited on colour-accurate screens, keeping skin tones and colours natural — no heavy filters.
               </p>
             </div>
 
@@ -124,9 +125,9 @@ export default function AboutPage() {
               <div className="w-12 h-12 bg-white border border-[#A5282C] flex items-center justify-center text-[#A5282C] shadow-sm">
                 <CheckCircle2 className="w-6 h-6" />
               </div>
-              <h3 className="font-serif text-xl text-[#171717]">Triple Redundancy Vault</h3>
+              <h3 className="font-serif text-xl text-[#171717]">Safe Photo Backup</h3>
               <p className="text-xs text-[#5A5652] font-light leading-relaxed">
-                Your precious memories are captured with dual-card in-camera backups, cloned to encrypted SSDs on site, and mirrored to secure cloud vaults that same evening.
+                Every photo is saved to two memory cards in the camera, copied to a backup drive at the event and uploaded to cloud storage the same day.
               </p>
             </div>
           </div>

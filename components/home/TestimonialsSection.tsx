@@ -42,8 +42,8 @@ export default function TestimonialsSection() {
     <section className="py-14 md:py-20 bg-[#FFFFFF] relative overflow-hidden border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          kicker="Enduring Impressions"
-          title="Love Letters from Our Couples"
+          kicker="Testimonials"
+          title="What Our Clients Say"
           subtitle="What our couples and clients say about working with us."
         />
 
@@ -91,7 +91,7 @@ export default function TestimonialsSection() {
                   alt={current.clientName}
                   fill
                   sizes="56px"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
               <div>

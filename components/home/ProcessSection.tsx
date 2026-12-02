@@ -11,9 +11,9 @@ export default function ProcessSection() {
     <section className="py-14 md:py-20 bg-[#FAF8F6] relative border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          kicker="Artisanal Methodology"
+          kicker="How We Work"
           title="Our Photography Process"
-          subtitle="From your initial private consultation to the delivery of your handcrafted Italian leather albums."
+          subtitle="From the first meeting to the delivery of your photos and album."
         />
 
         {/* 4 Step Visual Timeline with Cards and Images */}
@@ -30,7 +30,7 @@ export default function ProcessSection() {
                   alt={stepItem.title}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-108 filter brightness-[0.92]"
+                  className="object-cover object-top origin-top transition-transform duration-700 ease-out group-hover:scale-[1.04] filter brightness-[0.92]"
                 />
                 
                 {/* Dark Vignette */}
@@ -60,7 +60,7 @@ export default function ProcessSection() {
                 </div>
 
                 <div className="pt-4 border-t border-[#F2EDE7] flex items-center justify-between text-[11px] font-mono text-neutral-400">
-                  <span>PHASE 0{stepItem.step}</span>
+                  <span>STEP {stepItem.step}</span>
                   <span className="text-[#A5282C] group-hover:translate-x-1 transition-transform">→</span>
                 </div>
               </div>
@@ -70,7 +70,7 @@ export default function ProcessSection() {
 
         <div className="mt-10 text-center">
           <p className="text-xs text-[#5A5652] tracking-wider">
-            Have questions about our travel itinerary or turnaround schedules?{' '}
+            Have questions about travel or delivery times?{' '}
             <Link href="/contact" className="inline-block py-2 text-[#A5282C] hover:underline font-medium">
               Consult directly with TJ →
             </Link>

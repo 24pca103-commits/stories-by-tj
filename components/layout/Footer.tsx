@@ -56,7 +56,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-sm text-neutral-300 leading-relaxed max-w-md font-light">
-              "{STUDIO_INFO.tagline}" We specialize in timeless destination celebrations, romantic pre-weddings, and cinematic films crafted to endure for generations.
+              "{STUDIO_INFO.tagline}" Wedding, event and portrait photography and videography from our studio in Coimbatore.
             </p>
             
             {/* VIP Newsletter */}
@@ -64,7 +64,7 @@ export default function Footer() {
               <div className="flex items-center space-x-2 mb-2.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#A5282C]" />
                 <p className="text-xs uppercase tracking-[0.2em] text-neutral-200 font-medium">
-                  Request Annual Story Lookbook
+                  Get Our Photo Brochure
                 </p>
               </div>
 
@@ -113,7 +113,7 @@ export default function Footer() {
             <ul className="space-y-0.5 lg:space-y-2.5 text-sm lg:text-xs text-neutral-400">
               <li>
                 <Link href="/about" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-                  Meet TJ & Story
+                  About Us
                 </Link>
               </li>
               <li>
@@ -123,12 +123,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/wedding-stories" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-                  Real Wedding Stories
+                  Wedding Stories
                 </Link>
               </li>
               <li>
                 <Link href="/team" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-                  TJ & Ensemble
+                  Our Team
                 </Link>
               </li>
             </ul>
@@ -224,7 +224,7 @@ export default function Footer() {
                 href="/booking"
                 className="inline-flex items-center space-x-2 py-2 text-xs uppercase tracking-widest text-[#A5282C] hover:text-white font-medium group transition-colors"
               >
-                <span>Reserve VIP Consultation</span>
+                <span>Book a Consultation</span>
                 <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
@@ -236,12 +236,12 @@ export default function Footer() {
       <div className="border-t border-neutral-800 pt-6 pb-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400 font-mono">
           <div className="text-center sm:text-left">
-            © {new Date().getFullYear()} {STUDIO_INFO.name}. All rights reserved. Worldwide Copyright.
+            © {new Date().getFullYear()} {STUDIO_INFO.name}. All rights reserved.
           </div>
           <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2 text-center sm:pr-44">
             <span className="text-[#A5282C]">#WhereEveryFrameBecomesForever</span>
             <Link href="/contact" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
-              Privacy Protocol
+              Privacy Policy
             </Link>
             <Link href="/contact" className="inline-block py-2 lg:py-0 hover:text-white transition-colors">
               Terms of Service

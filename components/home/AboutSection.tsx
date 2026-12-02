@@ -21,7 +21,7 @@ export default function AboutSection() {
                   alt="Stories by TJ wedding photography"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover object-[center_30%] origin-top transition-transform duration-700 group-hover:scale-[1.03]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
               </div>
@@ -34,7 +34,7 @@ export default function AboutSection() {
                 <div>
                   <p className="text-xl sm:text-2xl font-serif text-[#A5282C] font-semibold">14+ Years</p>
                   <p className="text-[8px] sm:text-[9px] uppercase tracking-widest text-[#5A5652] font-mono">
-                    Visual Storytelling
+                    Experience
                   </p>
                 </div>
                 <div className="h-6 sm:h-8 w-[1px] bg-[#E2DBD1]" />
@@ -65,7 +65,7 @@ export default function AboutSection() {
             </div>
 
             <h2 className="text-center lg:text-left font-serif text-3xl sm:text-4xl md:text-5xl text-[#171717] font-normal leading-tight">
-              Wedding & Event Photography in Coimbatore.
+              Photography for Every Special Occasion
             </h2>
 
             <p className="text-[#3A3836] text-sm sm:text-base leading-relaxed font-light">
@@ -101,10 +101,10 @@ export default function AboutSection() {
 
               <div className="flex flex-col">
                 <span className="font-serif italic text-2xl text-[#A5282C]">
-                  TJ
+                  Gokulnath M
                 </span>
                 <span className="text-[10px] uppercase tracking-widest text-[#5A5652] font-mono">
-                  Founder & Principal Storyteller
+                  Founder & CEO
                 </span>
               </div>
             </div>

@@ -18,6 +18,21 @@ const FILTER_TABS: { label: string; value: 'all' | PhotographyCategory }[] = [
   { label: 'Commercial', value: 'commercial' },
 ];
 
+const PORTFOLIO_SAFE_POS: Record<string, string> = {
+  p1: 'center top',
+  p2: 'center 30%',
+  p3: 'center 15%',
+  p4: 'center center',
+  p5: 'center 8%',
+  p6: 'center top',
+  p7: 'center 15%',
+  p8: 'center top',
+  p9: 'center 8%',
+  p10: 'center 4%',
+  p11: 'center 15%',
+  p12: 'center 6%',
+};
+
 export default function FeaturedPortfolioSection() {
   const [activeCategory, setActiveCategory] = useState<'all' | PhotographyCategory>('all');
   const [selectedPhoto, setSelectedPhoto] = useState<PortfolioItem | null>(null);
@@ -79,18 +94,21 @@ export default function FeaturedPortfolioSection() {
         {/* ---------------- EDITORIAL LOOKBOOK SPREAD ---------------- */}
         <div className="bg-white border border-[#E2DBD1] shadow-xl p-6 sm:p-10 transition-all duration-500">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Big Masterpiece Photo */}
+            {/* Left Column: Portrait-Safe Masterpiece Photo */}
             <div 
               onClick={() => handleOpenLightbox(currentLookbookItem)}
-              className="lg:col-span-7 relative h-[450px] sm:h-[540px] border border-[#E2DBD1] overflow-hidden cursor-pointer group shadow-lg"
+              className="lg:col-span-6 relative aspect-[4/5] max-h-[580px] w-full mx-auto border border-[#E2DBD1] overflow-hidden cursor-pointer group shadow-lg bg-neutral-900"
             >
               <Image
                 src={currentLookbookItem.imageUrl}
                 alt={currentLookbookItem.title}
                 fill
                 priority
-                sizes="(max-width: 1024px) 100vw, 60vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                sizes="(max-width: 1024px) 100vw, 48vw"
+                style={{
+                  objectPosition: PORTFOLIO_SAFE_POS[currentLookbookItem.id] ?? 'center top',
+                }}
+                className="object-cover origin-top transition-transform duration-700 group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
               
@@ -115,11 +133,11 @@ export default function FeaturedPortfolioSection() {
             </div>
 
             {/* Right Column: Editorial Storytelling & Detail Carousel */}
-            <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
+            <div className="lg:col-span-6 flex flex-col justify-between space-y-6">
               <div className="space-y-4">
                 <div className="inline-flex items-center space-x-2 text-xs uppercase tracking-[0.25em] text-[#A5282C] font-semibold">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Editorial Lookbook Story</span>
+                  <span>Featured Photo</span>
                 </div>
 
                 <h4 className="font-serif text-3xl sm:text-4xl text-[#171717] font-normal leading-tight">
@@ -137,15 +155,15 @@ export default function FeaturedPortfolioSection() {
                     <span className="text-[#171717] font-medium">{currentLookbookItem.location || 'Coimbatore, Tamil Nadu'}</span>
                   </div>
                   <div>
-                    <span className="text-neutral-400 block text-[10px] uppercase">Commision Year</span>
+                    <span className="text-neutral-400 block text-[10px] uppercase">Year</span>
                     <span className="text-[#171717] font-medium">{currentLookbookItem.year || '2024'}</span>
                   </div>
                   <div>
-                    <span className="text-neutral-400 block text-[10px] uppercase">Client Story</span>
+                    <span className="text-neutral-400 block text-[10px] uppercase">Client</span>
                     <span className="text-[#171717] font-medium">{currentLookbookItem.client || 'Private Client'}</span>
                   </div>
                   <div>
-                    <span className="text-neutral-400 block text-[10px] uppercase">Aesthetic Tones</span>
+                    <span className="text-neutral-400 block text-[10px] uppercase">Style</span>
                     <span className="text-[#A5282C] font-medium">Natural, warm colours</span>
                   </div>
                 </div>
@@ -169,6 +187,9 @@ export default function FeaturedPortfolioSection() {
                         src={item.imageUrl}
                         alt={item.title}
                         fill
+                        style={{
+                          objectPosition: PORTFOLIO_SAFE_POS[item.id] ?? 'center top',
+                        }}
                         className="object-cover"
                       />
                     </div>

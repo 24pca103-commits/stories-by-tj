@@ -208,7 +208,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
 
           <div className="mb-10 text-center space-y-2">
             <span className="text-[10px] uppercase tracking-[0.3em] font-medium text-[#A5282C] font-mono">
-              Private Reservation
+              Booking Form
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#171717] font-normal">
               Book Your Session with TJ
@@ -229,7 +229,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
                 {/* Full Name */}
                 <div className="space-y-1.5">
                   <label htmlFor="fullName" className="text-xs text-[#3A3836] font-medium flex items-center justify-between">
-                    <span>Full Legal Name *</span>
+                    <span>Full Name *</span>
                     {errors.fullName && (
                       <span className="text-[11px] text-red-500 flex items-center space-x-1">
                         <AlertCircle className="w-3 h-3" />
@@ -398,12 +398,12 @@ Notes: ${formData.additionalRequirements || 'None'}`;
             {/* Section 3: Vision & Additional Notes */}
             <div className="space-y-4">
               <h3 className="text-xs uppercase tracking-[0.2em] text-[#171717] font-semibold border-b border-[#EAE4DC] pb-2">
-                3. Creative Vision & Additional Requirements
+                3. Additional Details
               </h3>
 
               <div className="space-y-1.5">
                 <label htmlFor="notes" className="text-xs text-[#3A3836] font-medium">
-                  Tell TJ about your celebration, styling dreams, or special requests:
+                  Tell us about your event or any special requests:
                 </label>
                 <textarea
                   id="notes"
@@ -435,7 +435,7 @@ Notes: ${formData.additionalRequirements || 'None'}`;
 
               <div className="flex items-center justify-center space-x-2 text-[11px] text-[#5A5652] font-mono">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#A5282C]" />
-                <span>Encrypted 256-bit submission • Non-disclosure agreement guaranteed</span>
+                <span>Your details are kept private and used only to reply to your enquiry</span>
               </div>
             </div>
           </form>
@@ -451,7 +451,7 @@ export default function BookingPage() {
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
-          Calendar Reservations
+          Book a Shoot
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
           Book <span className="gold-gradient-text">Stories by TJ</span>

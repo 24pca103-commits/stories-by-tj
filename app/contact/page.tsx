@@ -41,13 +41,13 @@ export default function ContactPage() {
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
-          Private Consultations
+          Get in Touch
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
-          Connect with <span className="gold-gradient-text">TJ</span>
+          Contact <span className="gold-gradient-text">Us</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
-          Schedule a private consultation with TJ at our gallery suite or arrange a confidential virtual meeting from anywhere in the world.
+          Visit our Coimbatore studio, call us, or book a video call to talk about your event.
         </p>
       </div>
 
@@ -96,7 +96,7 @@ export default function ContactPage() {
                   className="w-full px-4 py-3.5 bg-[#171717] text-white hover:bg-[#A5282C] text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.2em] font-semibold transition-colors flex items-center justify-center space-x-2 shadow-sm"
                 >
                   <MessageSquare className="w-4 h-4 text-[#A5282C]" />
-                  <span>Direct WhatsApp Line to TJ</span>
+                  <span>Chat on WhatsApp</span>
                 </a>
               </div>
             </div>
@@ -159,10 +159,10 @@ export default function ContactPage() {
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="text-center lg:text-left">
                     <span className="text-[10px] uppercase tracking-[0.25em] text-[#A5282C] font-mono font-medium block">
-                      General Inquiry & Consultation
+                      Send an Enquiry
                     </span>
                     <h3 className="font-serif text-2xl sm:text-3xl text-[#171717] font-normal mt-1">
-                      Send a Confidential Note
+                      Send Us a Message
                     </h3>
                   </div>
 
@@ -230,7 +230,7 @@ export default function ContactPage() {
 
                   <div className="space-y-1.5">
                     <label htmlFor="message" className="text-xs text-[#3A3836] font-medium">
-                      Your Message or Vision *
+                      Your Message *
                     </label>
                     <textarea
                       id="message"

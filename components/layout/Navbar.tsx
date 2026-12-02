@@ -123,15 +123,15 @@ export default function Navbar() {
 
               <Link
                 href="/login"
-                className={`text-[11px] uppercase tracking-wider transition-colors px-3 py-2 flex items-center space-x-1.5 border ${
+                aria-label="Client login"
+                className={`h-[38px] w-[38px] transition-colors flex items-center justify-center border ${
                   isScrolled || !isHome 
                     ? 'text-neutral-700 border-neutral-300 hover:text-[#A5282C] hover:border-[#A5282C]' 
                     : 'text-neutral-200 border-white/20 hover:text-white hover:border-white'
                 }`}
                 title="Login"
               >
-                <User className="w-3.5 h-3.5" />
-                <span className="text-[10px] tracking-[0.16em] font-medium">Login</span>
+                <User className="w-4 h-4" />
               </Link>
             </div>
 
@@ -144,18 +144,18 @@ export default function Navbar() {
                 Book
               </Link>
 
-              {/* Login — icon-only on small phones, icon + label from sm up */}
+              {/* Login — icon-only across all viewports */}
               <Link
                 href="/login"
                 aria-label="Client login"
-                className={`h-[35px] min-w-[35px] px-2 sm:px-3 flex items-center justify-center gap-1.5 border text-[10px] uppercase tracking-wider font-semibold transition-colors ${
+                title="Login"
+                className={`h-[35px] w-[35px] flex items-center justify-center border transition-colors ${
                   isScrolled || !isHome
                     ? 'text-neutral-700 border-neutral-300 hover:text-[#A5282C] hover:border-[#A5282C]'
                     : 'text-white border-white/40 hover:border-white'
                 }`}
               >
                 <User className="w-4 h-4" />
-                <span className="hidden sm:inline">Login</span>
               </Link>
 
               <button

@@ -37,7 +37,7 @@ export default function RetouchingComparisonSection() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          kicker="The Alchemy of Color"
+          kicker="Before & After"
           title="Photo Editing & Colour Correction"
           subtitle="Drag the slider to compare an unedited photo with our final edit — balanced colours, natural skin tones and better contrast."
         />
@@ -48,7 +48,7 @@ export default function RetouchingComparisonSection() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mb-4 px-2 text-xs uppercase tracking-[0.2em] font-mono text-[#7A746E]">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 rounded-full bg-neutral-400" />
-              <span>Left: Standard Raw Digital Capture</span>
+              <span>Left: Original photo</span>
             </div>
             <div className="flex items-center space-x-2 text-[#A5282C] font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
@@ -69,7 +69,7 @@ export default function RetouchingComparisonSection() {
             {/* Stationary Unclipped Badges (Always fully visible, never cut off) */}
             <div className="absolute top-3 left-3 sm:top-5 sm:left-5 z-30 px-2 sm:px-3.5 py-1 sm:py-1.5 bg-[#171717]/90 backdrop-blur-md border border-white/20 text-neutral-200 text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-neutral-400" />
-              <span>Raw Sensor Log</span>
+              <span>Original</span>
             </div>
 
             <div className="absolute top-3 right-3 sm:top-5 sm:right-5 z-30 px-2 sm:px-3.5 py-1 sm:py-1.5 bg-[#A5282C]/95 backdrop-blur-md border border-white/25 text-white text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.2em] font-medium shadow-xl pointer-events-none flex items-center space-x-1.5">
@@ -124,10 +124,10 @@ export default function RetouchingComparisonSection() {
           {/* Under-Viewer Guide Bar */}
           <div className="mt-4 flex items-center justify-between text-xs text-[#5A5652] bg-[#FAF8F5] px-5 py-3 border border-[#EAE4DC]">
             <span className="font-serif italic text-sm text-[#171717]">
-              "Where Every Frame Becomes Forever."
+              &ldquo;Where Every Frame Becomes Forever.&rdquo;
             </span>
             <span className="font-mono text-[10px] uppercase tracking-widest text-[#A5282C] font-medium">
-              Drag divider horizontally to inspect 35mm film tonality
+              Drag the slider to compare
             </span>
           </div>
 
@@ -146,10 +146,10 @@ export default function RetouchingComparisonSection() {
             <div className="p-6 bg-[#FAF8F5] border border-[#EAE4DC] space-y-2 hover:border-[#A5282C] transition-colors">
               <div className="flex items-center space-x-2 text-[#A5282C]">
                 <CheckCircle2 className="w-4 h-4" />
-                <h4 className="font-serif text-base text-[#171717] font-medium">35mm Kodak Portra Emulation</h4>
+                <h4 className="font-serif text-base text-[#171717] font-medium">35mm Warm, Natural Colours</h4>
               </div>
               <p className="text-xs text-[#5C5751] leading-relaxed">
-                Subtle halation in golden highlights, soft shadow rolloff, and organic cinematic grain structure.
+                Soft, warm tones that suit Indian skin and traditional outfits.
               </p>
             </div>
 

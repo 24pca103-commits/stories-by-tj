@@ -25,7 +25,7 @@ export default function WhyChooseUsSection() {
     <section className="py-14 md:py-20 bg-[#FFFFFF] relative border-b border-[#EAE4DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          kicker="The TJ Standard"
+          kicker="Why Stories by TJ"
           title="Why Couples Choose Us"
           subtitle="Professional photography, careful editing and friendly, personal service."
         />

@@ -15,7 +15,7 @@ export default function BlogPage() {
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
-          Stories by TJ Chronicles
+          Stories by TJ Blog
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
           The Wedding <span className="gold-gradient-text">Journal</span>

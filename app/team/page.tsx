@@ -7,7 +7,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 import { TEAM_MEMBERS, STUDIO_INFO } from '@/data/studioData';
 
 export const metadata = {
-  title: `Our Ensemble & Photographers | ${STUDIO_INFO.name}`,
+  title: `Our Team | ${STUDIO_INFO.name}`,
   description: 'Meet TJ and the visual storytellers, drone pilots, and colorists behind Stories by TJ.',
 };
 
@@ -17,10 +17,10 @@ export default function TeamPage() {
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-10 md:pb-12">
         <span className="text-[11px] uppercase tracking-[0.3em] font-medium text-[#A5282C]">
-          The Storytellers Behind the Lens
+          Meet the Team
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171717] font-normal mt-3 uppercase tracking-wide">
-          TJ & <span className="gold-gradient-text">Ensemble</span>
+          Our <span className="gold-gradient-text">Team</span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-[#5A5652] font-light max-w-2xl mx-auto leading-relaxed">
           Our team of photographers, drone operators and photo editors.
@@ -42,7 +42,7 @@ export default function TeamPage() {
                   alt={member.name}
                   fill
                   sizes="(max-width: 1280px) 50vw, 250px"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="object-cover object-top origin-top transition-transform duration-500 group-hover:scale-[1.03]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                 
@@ -105,13 +105,13 @@ export default function TeamPage() {
         <div className="mt-14 md:mt-16 p-8 sm:p-12 bg-white border border-[#A5282C]/40 shadow-sm">
           <div className="max-w-3xl mx-auto text-center space-y-4">
             <span className="text-[10px] uppercase tracking-[0.3em] font-medium text-[#A5282C] font-mono">
-              Stories by TJ Arsenal
+              Our Equipment
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#171717]">
-              The Gear of Enduring Storytelling
+              Professional Gear at Every Event
             </h3>
             <p className="text-xs sm:text-sm text-[#5A5652] font-light leading-relaxed">
-              We bring two full-frame cameras, 35mm and 85mm portrait lenses, drones and silent shutters to every event, so we never interrupt the ceremonycy during vows.
+              We bring two full-frame cameras, 35mm and 85mm portrait lenses, drones and silent shutters to every event, so we can photograph quietly without disturbing the ceremony.
             </p>
             <div className="pt-4">
               <Link

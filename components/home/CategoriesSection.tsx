@@ -43,8 +43,16 @@ export default function CategoriesSection() {
                   alt={category.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                  className={`object-cover transition-all duration-700 ${
-                    isExpanded ? 'brightness-[0.92] scale-100' : 'brightness-[0.75] hover:brightness-[0.88] scale-[1.02]'
+                  style={{
+                    objectPosition:
+                      category.id === 'portrait'
+                        ? 'center 8%'
+                        : category.id === 'fashion'
+                          ? 'center 30%'
+                          : 'center 15%',
+                  }}
+                  className={`object-cover origin-top transition-all duration-700 ${
+                    isExpanded ? 'brightness-[0.92] scale-100' : 'brightness-[0.75] hover:brightness-[0.88]'
                   }`}
                 />
 
@@ -120,13 +128,13 @@ export default function CategoriesSection() {
           })}
         </div>
 
-        {/* Link to the full list of 18 event types on the Services page */}
+        {/* Link to the full list of event types on the Services page */}
         <div className="mt-10 text-center">
           <Link
             href="/services#events"
             className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#171717] hover:bg-[#A5282C] text-white text-xs uppercase tracking-[0.2em] font-semibold transition-colors shadow-md"
           >
-            View All 18 Photography Services
+            View All 17 Photography Services
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
