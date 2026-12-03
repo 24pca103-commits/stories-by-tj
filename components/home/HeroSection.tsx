@@ -65,10 +65,10 @@ export default function HeroSection() {
         <AnimatePresence mode="wait">
           <motion.div
             key={activeSlide}
-            initial={{ opacity: 0, scale: 1.03 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.99 }}
-            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className="absolute inset-0 z-0"
           >
             <Image
@@ -76,21 +76,21 @@ export default function HeroSection() {
               alt={`${current.title} - ${current.genre}`}
               fill
               priority
+              unoptimized
               sizes="100vw"
               style={{ objectPosition: current.focus }}
-              className="object-cover filter brightness-[0.98] contrast-[1.02]"
+              className="object-cover contrast-[1.04]"
             />
-            {/* Subtle, Luminous Architectural Gradient for Maximum Clarity & Luxury */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/20" />
-            <div className="absolute inset-0 bg-black/10" />
+            {/* Clean bottom vignette only so upper subjects stay crisp HD */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
           </motion.div>
         </AnimatePresence>
 
         {/* Mobile: extra tint so the text stays readable over any slide */}
-        <div className="md:hidden absolute inset-0 bg-black/45 z-10" />
+        <div className="md:hidden absolute inset-0 bg-black/35 z-10 pointer-events-none" />
 
         {/* Slide progress dashes */}
-        <div className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 z-20 flex items-center space-x-2.5 pointer-events-auto">
+        <div className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 z-30 flex items-center space-x-2.5 pointer-events-auto">
           {HERO_SLIDES.map((slide, idx) => (
             <button
               key={slide.title}
